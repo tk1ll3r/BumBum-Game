@@ -115,11 +115,15 @@ private:
     bool connected_ = false;
 };
 
+}  // namespace bumchiu
+
 @implementation BumChiuStreamDelegate
 - (void)stream:(NSStream*)stream handleEvent:(NSStreamEvent)eventCode {
     if (self.owner) self.owner->streamEvent(stream, eventCode);
 }
 @end
+
+namespace bumchiu {
 
 std::shared_ptr<NetworkTransport> makeIOSNetworkTransport() {
     return std::make_shared<IOSNetworkTransport>();
