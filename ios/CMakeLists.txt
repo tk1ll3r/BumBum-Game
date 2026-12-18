@@ -41,6 +41,17 @@ if(APPLE)
         set(CMAKE_MODULE_PATH "${COCOS2DX_ROOT}/cmake/Modules" ${CMAKE_MODULE_PATH})
         include("${COCOS2DX_ROOT}/cmake/Modules/CocosBuildSet.cmake")
         add_subdirectory("${COCOS2DX_ROOT}/cocos" "${ENGINE_BINARY_PATH}/cocos/core")
+        if(IOS)
+            # Cocos2d-x 3.17 marks these .m files as C in its generic CMake
+            # list. They import Foundation and must use the Objective-C
+            # compiler on iOS.
+            set_source_files_properties(
+                "${COCOS2DX_ROOT}/cocos/audio/ios/CDAudioManager.m"
+                "${COCOS2DX_ROOT}/cocos/audio/ios/CDOpenALSupport.m"
+                "${COCOS2DX_ROOT}/cocos/audio/ios/CocosDenshion.m"
+                "${COCOS2DX_ROOT}/cocos/audio/ios/SimpleAudioEngine_objc.m"
+                PROPERTIES LANGUAGE OBJC)
+        endif()
     endif()
 
     add_executable(BumChiu
