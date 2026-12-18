@@ -51,8 +51,21 @@ if(APPLE)
     )
     file(GLOB_RECURSE BUMCHIU_RESOURCE_FILES CONFIGURE_DEPENDS
         "${CMAKE_CURRENT_SOURCE_DIR}/Resources/*")
-    set_source_files_properties(${BUMCHIU_RESOURCE_FILES}
-        PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
+    # Keep the APK's directory layout inside the iOS bundle. iOS bundles are
+    # flat at the top level, so CMake strips the leading Resources component
+    # while preserving the nested path below it.
+    foreach(resource_file IN LISTS BUMCHIU_RESOURCE_FILES)
+        file(RELATIVE_PATH resource_relative
+            "${CMAKE_CURRENT_SOURCE_DIR}/Resources" "${resource_file}")
+        get_filename_component(resource_directory "${resource_relative}" DIRECTORY)
+        if(resource_directory STREQUAL "." OR resource_directory STREQUAL "")
+            set(resource_location "Resources")
+        else()
+            set(resource_location "Resources/${resource_directory}")
+        endif()
+        set_source_files_properties("${resource_file}"
+            PROPERTIES MACOSX_PACKAGE_LOCATION "${resource_location}")
+    endforeach()
     target_sources(BumChiu PRIVATE ${BUMCHIU_RESOURCE_FILES})
     target_include_directories(BumChiu PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}/BumChiu/Classes/Core
