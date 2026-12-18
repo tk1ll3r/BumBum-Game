@@ -47,6 +47,16 @@ if(APPLE)
             string(REPLACE "PROPERTIES LANGUAGE C" "PROPERTIES LANGUAGE OBJC"
                 COCOS_AUDIO_CMAKE_TEXT "${COCOS_AUDIO_CMAKE_TEXT}")
             file(WRITE "${COCOS_AUDIO_CMAKE}" "${COCOS_AUDIO_CMAKE_TEXT}")
+
+            # Newer iOS SDKs expose iconv_t as an opaque pointer type while
+            # Cocos2d-x 3.17 stores the handle as void*.
+            set(COCOS_FONT_ATLAS_CPP "${COCOS2DX_ROOT}/cocos/2d/CCFontAtlas.cpp")
+            file(READ "${COCOS_FONT_ATLAS_CPP}" COCOS_FONT_ATLAS_TEXT)
+            string(REPLACE "iconv_close(_iconv)" "iconv_close((iconv_t)_iconv)"
+                COCOS_FONT_ATLAS_TEXT "${COCOS_FONT_ATLAS_TEXT}")
+            string(REPLACE "iconv(_iconv," "iconv((iconv_t)_iconv,"
+                COCOS_FONT_ATLAS_TEXT "${COCOS_FONT_ATLAS_TEXT}")
+            file(WRITE "${COCOS_FONT_ATLAS_CPP}" "${COCOS_FONT_ATLAS_TEXT}")
         endif()
         include("${COCOS2DX_ROOT}/cmake/Modules/CocosBuildSet.cmake")
         add_subdirectory("${COCOS2DX_ROOT}/cocos" "${ENGINE_BINARY_PATH}/cocos/core")
