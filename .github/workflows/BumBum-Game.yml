@@ -66,6 +66,14 @@ jobs:
         run: |
           git clone --depth 1 --branch cocos2d-x-3.17 \
             https://github.com/cocos2d/cocos2d-x.git "$RUNNER_TEMP/cocos2d-x"
+          curl --fail --location --retry 3 \
+            https://github.com/cocos2d/cocos2d-x-3rd-party-libs-bin/archive/refs/tags/v3-deps-142.zip \
+            --output "$RUNNER_TEMP/cocos2d-x-deps.zip"
+          unzip -q "$RUNNER_TEMP/cocos2d-x-deps.zip" -d "$RUNNER_TEMP/cocos2d-x-deps"
+          rsync -a \
+            "$RUNNER_TEMP/cocos2d-x-deps/cocos2d-x-3rd-party-libs-bin-3-deps-142/" \
+            "$RUNNER_TEMP/cocos2d-x/external/"
+          test -f "$RUNNER_TEMP/cocos2d-x/external/freetype2/prebuilt/ios/libfreetype.a"
 
       - name: Configure Cocos2d-x iOS game
         run: |
