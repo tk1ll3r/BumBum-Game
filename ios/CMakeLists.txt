@@ -24,7 +24,7 @@ target_include_directories(BumChiuCore PUBLIC
 )
 
 if(APPLE)
-    enable_language(OBJCXX)
+    enable_language(OBJC OBJCXX)
     # Cocos2d-x 3.17 still uses std::binary_function, which libc++ hides
     # when compiling as C++17 on modern Xcode toolchains.
     add_compile_definitions(_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION=1)
