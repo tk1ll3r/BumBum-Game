@@ -25,6 +25,9 @@ target_include_directories(BumChiuCore PUBLIC
 
 if(APPLE)
     enable_language(OBJCXX)
+    # Cocos2d-x 3.17 still uses std::binary_function, which libc++ hides
+    # when compiling as C++17 on modern Xcode toolchains.
+    add_compile_definitions(_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION=1)
     if(NOT BUMCHIU_STANDALONE_IOS AND NOT COCOS2DX_ROOT)
         message(FATAL_ERROR "Set COCOS2DX_ROOT to a Cocos2d-x 3.17 compatible source tree")
     endif()
