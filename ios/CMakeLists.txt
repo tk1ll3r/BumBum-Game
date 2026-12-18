@@ -57,6 +57,12 @@ if(APPLE)
             string(REPLACE "iconv(_iconv," "iconv((iconv_t)_iconv,"
                 COCOS_FONT_ATLAS_TEXT "${COCOS_FONT_ATLAS_TEXT}")
             file(WRITE "${COCOS_FONT_ATLAS_CPP}" "${COCOS_FONT_ATLAS_TEXT}")
+
+            set(COCOS_AUDIO_CACHE_H "${COCOS2DX_ROOT}/cocos/audio/apple/AudioCache.h")
+            file(READ "${COCOS_AUDIO_CACHE_H}" COCOS_AUDIO_CACHE_TEXT)
+            string(REPLACE "#include <vector>" "#include <vector>\n#include <functional>"
+                COCOS_AUDIO_CACHE_TEXT "${COCOS_AUDIO_CACHE_TEXT}")
+            file(WRITE "${COCOS_AUDIO_CACHE_H}" "${COCOS_AUDIO_CACHE_TEXT}")
         endif()
         include("${COCOS2DX_ROOT}/cmake/Modules/CocosBuildSet.cmake")
         add_subdirectory("${COCOS2DX_ROOT}/cocos" "${ENGINE_BINARY_PATH}/cocos/core")
