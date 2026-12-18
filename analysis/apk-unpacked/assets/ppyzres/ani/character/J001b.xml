@@ -1,0 +1,31 @@
+<skeleton name="J001b" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="J001b">
+      <b name="Eff_J001b" x="163" y="175" kX="0" kY="0" cX="1" cY="1" pX="163" pY="175" z="0">
+        <d name="J001b_baozha" pX="8.5" pY="8.5"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="J001b">
+      <mov name="daiji" dr="30" to="6" drTW="30" lp="0" twE="NaN">
+        <b name="Eff_J001b" sc="1" dl="0">
+          <f x="163" y="175" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="163" pY="175" z="0" dI="0" dr="30"/>
+        </b>
+      </mov>
+      <mov name="beiji" dr="12" to="6" drTW="12" lp="0" twE="NaN">
+        <b name="Eff_J001b" sc="1" dl="0">
+          <f x="163" y="175" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="163" pY="175" z="0" dI="0" dr="18"/>
+        </b>
+      </mov>
+      <mov name="death" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="Eff_J001b" sc="1" dl="0">
+          <f x="163" y="175" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="163" pY="175" z="0" dI="0" dr="6"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="J001b" width="32" height="32">
+    <SubTexture name="J001b_baozha" width="21" height="18" cocos2d_pX="8.5" cocos2d_pY="8.5" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

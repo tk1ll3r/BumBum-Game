@@ -1,0 +1,499 @@
+# Asset inventory
+
+The unpacked source is under `analysis/apk-unpacked/`. Structured records are
+in `analysis/asset-catalog.json`.
+
+## Counts by category
+
+- `ani` 3298
+- `avatar` 137
+- `cocomap` 670
+- `cocouinew` 1124
+- `equipitems` 581
+- `explode` 62
+- `guide` 40
+- `hud` 46
+- `icon` 573
+- `mapJson.plist` 1
+- `music` 12
+- `npc` 1
+- `script` 543
+- `sound` 403
+- `view_a_i.json` 1
+- `view_b_p_i.json` 1
+- `view_b_p_t.json` 1
+- `view_b_r.json` 1
+- `view_c.json` 1
+- `view_c_c_f.json` 1
+- `view_c_c_t.json` 1
+- `view_c_p_s.json` 1
+- `view_c_r_i.json` 1
+- `view_c_r_m.json` 1
+- `view_c_re_i.json` 1
+- `view_c_s_b.json` 1
+- `view_c_s_n.json` 1
+- `view_c_s_p.json` 1
+- `view_c_v_i.json` 1
+- `view_e_a.json` 1
+- `view_e_a_a.json` 1
+- `view_e_a_i.json` 1
+- `view_e_s_i.json` 1
+- `view_g.json` 1
+- `view_l.txt` 1
+- `view_m.json` 1
+- `view_m_e.json` 1
+- `view_m_g.json` 1
+- `view_p_b_i.json` 1
+- `view_p_h.json` 1
+- `view_p_s.json` 1
+- `view_p_s_r.json` 1
+- `view_p_t_r.json` 1
+- `view_r_a.json` 1
+- `view_r_s.json` 1
+- `view_rn.json` 1
+- `view_s_g.json` 1
+- `view_s_i_d.txt` 1
+- `view_s_i_p.json` 1
+- `view_s_m_p.json` 1
+- `view_s_n.txt` 1
+- `view_s_r.json` 1
+- `view_s_s.json` 1
+- `view_s_t.json` 1
+- `view_si.json` 1
+- `view_t.json` 1
+- `view_tk.json` 1
+- `view_ws.json` 1
+- `view_zh_s.json` 1
+
+## Audio and font files
+
+- `assets/ppyzres/ani/effect/texture/fnt_comic.fnt` 5332 bytes
+- `assets/ppyzres/ani/effect/texture/hit_shu01.fnt` 1975 bytes
+- `assets/ppyzres/ani/effect/texture/hit_shu02.fnt` 1975 bytes
+- `assets/ppyzres/ani/effect/texture/hnl_01.fnt` 1593 bytes
+- `assets/ppyzres/ani/effect/texture/hnv_01.fnt` 1593 bytes
+- `assets/ppyzres/ani/effect/texture/hsm_01.fnt` 1593 bytes
+- `assets/ppyzres/ani/effect/texture/number.fnt` 1304 bytes
+- `assets/ppyzres/ani/effect/texture/shu_txt_li.fnt` 1508 bytes
+- `assets/ppyzres/cocouinew/fnt/fntGoldsz.fnt` 2035 bytes
+- `assets/ppyzres/cocouinew/fnt/fntLoadhero_gold.fnt` 35536 bytes
+- `assets/ppyzres/cocouinew/fnt/fntZhcn_01.fnt` 35980 bytes
+- `assets/ppyzres/cocouinew/fnt/fntZhcn_02_white.fnt` 22952 bytes
+- `assets/ppyzres/cocouinew/fnt/fntZhcn_03_title.fnt` 35536 bytes
+- `assets/ppyzres/cocouinew/fnt/fntZhen_03_white.fnt` 8817 bytes
+- `assets/ppyzres/cocouinew/fnt/txtEnniu_01.fnt` 8174 bytes
+- `assets/ppyzres/music/bg_anhei.mp3` 520601 bytes
+- `assets/ppyzres/music/bg_dayu.mp3` 520810 bytes
+- `assets/ppyzres/music/bg_jiuguan.mp3` 305770 bytes
+- `assets/ppyzres/music/bg_juedou.mp3` 241195 bytes
+- `assets/ppyzres/music/bg_rongyan.mp3` 525407 bytes
+- `assets/ppyzres/music/bg_senlinday.mp3` 562188 bytes
+- `assets/ppyzres/music/bg_senlinnight.mp3` 567412 bytes
+- `assets/ppyzres/music/bg_siwangta.mp3` 233463 bytes
+- `assets/ppyzres/music/bg_tiankong.mp3` 491761 bytes
+- `assets/ppyzres/music/bg_wangzuo.mp3` 700532 bytes
+- `assets/ppyzres/music/login.mp3` 171605 bytes
+- `assets/ppyzres/music/main.mp3` 521437 bytes
+- `assets/ppyzres/sound/Sound_AL_Beiji_1.mp3` 15585 bytes
+- `assets/ppyzres/sound/Sound_AL_Beiji_2.mp3` 10887 bytes
+- `assets/ppyzres/sound/Sound_AL_Dazhao_Show.mp3` 18978 bytes
+- `assets/ppyzres/sound/Sound_AL_Dazhao_Star.mp3` 15846 bytes
+- `assets/ppyzres/sound/Sound_AL_Dianji_1.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_AL_Dianji_2.mp3` 15585 bytes
+- `assets/ppyzres/sound/Sound_AL_Help.mp3` 14802 bytes
+- `assets/ppyzres/sound/Sound_AL_Jineng_1.mp3` 18195 bytes
+- `assets/ppyzres/sound/Sound_AL_Jineng_2.mp3` 18978 bytes
+- `assets/ppyzres/sound/Sound_AL_Jineng_3.mp3` 5145 bytes
+- `assets/ppyzres/sound/Sound_AL_No_Daoju.mp3` 21849 bytes
+- `assets/ppyzres/sound/Sound_AL_No_Jingli.mp3` 21643 bytes
+- `assets/ppyzres/sound/Sound_AL_No_Nuqi.mp3` 20283 bytes
+- `assets/ppyzres/sound/Sound_AL_Shengli_1.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_AL_Siwang_1.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_AL_Xuanren.mp3` 35454 bytes
+- `assets/ppyzres/sound/Sound_AS_Beiji_1.mp3` 17934 bytes
+- `assets/ppyzres/sound/Sound_AS_Beiji_2.mp3` 5145 bytes
+- `assets/ppyzres/sound/Sound_AS_Dazhao_Show.mp3` 14541 bytes
+- `assets/ppyzres/sound/Sound_AS_Dazhao_Star.mp3` 29940 bytes
+- `assets/ppyzres/sound/Sound_AS_Dianji_1.mp3` 16890 bytes
+- `assets/ppyzres/sound/Sound_AS_Dianji_2.mp3` 23154 bytes
+- `assets/ppyzres/sound/Sound_AS_Help.mp3` 16107 bytes
+- `assets/ppyzres/sound/Sound_AS_Jineng_1.mp3` 18978 bytes
+- `assets/ppyzres/sound/Sound_AS_Jineng_2.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_AS_Jineng_3.mp3` 3373 bytes
+- `assets/ppyzres/sound/Sound_AS_No_Daoju.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_AS_No_Jingli.mp3` 18978 bytes
+- `assets/ppyzres/sound/Sound_AS_No_Nuqi.mp3` 19500 bytes
+- `assets/ppyzres/sound/Sound_AS_Shengli_1.mp3` 34116 bytes
+- `assets/ppyzres/sound/Sound_AS_Siwang_1.mp3` 25764 bytes
+- `assets/ppyzres/sound/Sound_AS_Xuanren.mp3` 45277 bytes
+- `assets/ppyzres/sound/Sound_BFX_Beiji_1.mp3` 26286 bytes
+- `assets/ppyzres/sound/Sound_BFX_Beiji_2.mp3` 3057 bytes
+- `assets/ppyzres/sound/Sound_BFX_Dazhao_Show.mp3` 17151 bytes
+- `assets/ppyzres/sound/Sound_BFX_Dazhao_Star.mp3` 18717 bytes
+- `assets/ppyzres/sound/Sound_BFX_Dianji_1.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_BFX_Dianji_2.mp3` 23415 bytes
+- `assets/ppyzres/sound/Sound_BFX_Help.mp3` 15846 bytes
+- `assets/ppyzres/sound/Sound_BFX_Jineng_1.mp3` 20860 bytes
+- `assets/ppyzres/sound/Sound_BFX_Jineng_2.mp3` 18717 bytes
+- `assets/ppyzres/sound/Sound_BFX_Jineng_3.mp3` 2590 bytes
+- `assets/ppyzres/sound/Sound_BFX_No_Daoju.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_BFX_No_Jingli.mp3` 27330 bytes
+- `assets/ppyzres/sound/Sound_BFX_No_Nuqi.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_BFX_Shengli_1.mp3` 19500 bytes
+- `assets/ppyzres/sound/Sound_BFX_Siwang_1.mp3` 22632 bytes
+- `assets/ppyzres/sound/Sound_BFX_Xuanren.mp3` 37332 bytes
+- `assets/ppyzres/sound/Sound_BN_Beiji_1.mp3` 16890 bytes
+- `assets/ppyzres/sound/Sound_BN_Beiji_2.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_BN_Dazhao_Show.mp3` 16368 bytes
+- `assets/ppyzres/sound/Sound_BN_Dazhao_Star.mp3` 17673 bytes
+- `assets/ppyzres/sound/Sound_BN_Dianji_1.mp3` 30723 bytes
+- `assets/ppyzres/sound/Sound_BN_Dianji_2.mp3` 12975 bytes
+- `assets/ppyzres/sound/Sound_BN_Help.mp3` 20544 bytes
+- `assets/ppyzres/sound/Sound_BN_Jineng_1.mp3` 9843 bytes
+- `assets/ppyzres/sound/Sound_BN_Jineng_2.mp3` 9321 bytes
+- `assets/ppyzres/sound/Sound_BN_Jineng_3.mp3` 12192 bytes
+- `assets/ppyzres/sound/Sound_BN_No_Daoju.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_BN_No_Jingli.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_BN_No_Nuqi.mp3` 24981 bytes
+- `assets/ppyzres/sound/Sound_BN_Shengli_1.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_BN_Siwang_1.mp3` 17673 bytes
+- `assets/ppyzres/sound/Sound_BN_Xuanren.mp3` 43083 bytes
+- `assets/ppyzres/sound/Sound_CK_Beiji_1.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_CK_Beiji_2.mp3` 2535 bytes
+- `assets/ppyzres/sound/Sound_CK_Dazhao_Show.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_CK_Dazhao_Star.mp3` 18195 bytes
+- `assets/ppyzres/sound/Sound_CK_Dianji_1.mp3` 29418 bytes
+- `assets/ppyzres/sound/Sound_CK_Help.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_CK_Jineng_1.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_CK_Jineng_2.mp3` 19239 bytes
+- `assets/ppyzres/sound/Sound_CK_Jineng_3.mp3` 3579 bytes
+- `assets/ppyzres/sound/Sound_CK_No_Daoju.mp3` 26341 bytes
+- `assets/ppyzres/sound/Sound_CK_No_Jingli.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_CK_No_Nuqi.mp3` 16107 bytes
+- `assets/ppyzres/sound/Sound_CK_Shengli_1.mp3` 33072 bytes
+- `assets/ppyzres/sound/Sound_CK_Siwang_1.mp3` 26808 bytes
+- `assets/ppyzres/sound/Sound_CK_Xuanren.mp3` 43592 bytes
+- `assets/ppyzres/sound/Sound_CY_Beiji_1.mp3` 13497 bytes
+- `assets/ppyzres/sound/Sound_CY_Beiji_2.mp3` 24981 bytes
+- `assets/ppyzres/sound/Sound_CY_Dazhao_Show.mp3` 18717 bytes
+- `assets/ppyzres/sound/Sound_CY_Dazhao_Star.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_CY_Dianji_1.mp3` 6711 bytes
+- `assets/ppyzres/sound/Sound_CY_Dianji_2.mp3` 23154 bytes
+- `assets/ppyzres/sound/Sound_CY_Help.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_CY_Jineng_1.mp3` 15063 bytes
+- `assets/ppyzres/sound/Sound_CY_Jineng_2.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_CY_Jineng_3.mp3` 9321 bytes
+- `assets/ppyzres/sound/Sound_CY_No_Daoju.mp3` 21849 bytes
+- `assets/ppyzres/sound/Sound_CY_No_Jingli.mp3` 23154 bytes
+- `assets/ppyzres/sound/Sound_CY_No_Nuqi.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_CY_Shengli_1.mp3` 18195 bytes
+- `assets/ppyzres/sound/Sound_CY_Siwang_1.mp3` 18978 bytes
+- `assets/ppyzres/sound/Sound_CY_Xuanren.mp3` 65966 bytes
+- `assets/ppyzres/sound/Sound_C_Beiji_3.mp3` 5686 bytes
+- `assets/ppyzres/sound/Sound_C_Dazhao_Show.mp3` 12769 bytes
+- `assets/ppyzres/sound/Sound_Chongwu_1.mp3` 19239 bytes
+- `assets/ppyzres/sound/Sound_Chongwu_2.mp3` 17673 bytes
+- `assets/ppyzres/sound/Sound_Choujiang_1.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_Choujiang_2.mp3` 31506 bytes
+- `assets/ppyzres/sound/Sound_DD_Beiji_1.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_DD_Beiji_2.mp3` 6972 bytes
+- `assets/ppyzres/sound/Sound_DD_Dazhao_Show.mp3` 22632 bytes
+- `assets/ppyzres/sound/Sound_DD_Dazhao_Star.mp3` 25503 bytes
+- `assets/ppyzres/sound/Sound_DD_Dianji_1.mp3` 23154 bytes
+- `assets/ppyzres/sound/Sound_DD_Dianji_2.mp3` 32289 bytes
+- `assets/ppyzres/sound/Sound_DD_Help.mp3` 19761 bytes
+- `assets/ppyzres/sound/Sound_DD_Jineng_1.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_DD_Jineng_2.mp3` 14074 bytes
+- `assets/ppyzres/sound/Sound_DD_Jineng_3.mp3` 10942 bytes
+- `assets/ppyzres/sound/Sound_DD_No_Daoju.mp3` 27852 bytes
+- `assets/ppyzres/sound/Sound_DD_No_Jingli.mp3` 23415 bytes
+- `assets/ppyzres/sound/Sound_DD_No_Nuqi.mp3` 21849 bytes
+- `assets/ppyzres/sound/Sound_DD_Shengli_1.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_DD_Siwang_1.mp3` 30984 bytes
+- `assets/ppyzres/sound/Sound_DD_Xuanren.mp3` 21369 bytes
+- `assets/ppyzres/sound/Sound_Dijing_1.mp3` 25503 bytes
+- `assets/ppyzres/sound/Sound_Dijing_2.mp3` 31245 bytes
+- `assets/ppyzres/sound/Sound_F_Dazhao_Show.mp3` 15063 bytes
+- `assets/ppyzres/sound/Sound_F_J_Beiji_1.mp3` 5406 bytes
+- `assets/ppyzres/sound/Sound_F_J_Beiji_2.mp3` 6189 bytes
+- `assets/ppyzres/sound/Sound_F_J_Dazhao_Show.mp3` 20338 bytes
+- `assets/ppyzres/sound/Sound_F_J_Dazhao_Star.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_F_J_Dianji_1.mp3` 21849 bytes
+- `assets/ppyzres/sound/Sound_F_J_Dianji_2.mp3` 14280 bytes
+- `assets/ppyzres/sound/Sound_F_J_Jineng_1.mp3` 8016 bytes
+- `assets/ppyzres/sound/Sound_F_J_Jineng_2.mp3` 10887 bytes
+- `assets/ppyzres/sound/Sound_F_J_No_Jingli.mp3` 16107 bytes
+- `assets/ppyzres/sound/Sound_F_J_No_Nuqi.mp3` 17151 bytes
+- `assets/ppyzres/sound/Sound_F_J_Shengli_1.mp3` 14802 bytes
+- `assets/ppyzres/sound/Sound_F_J_Siwang_1.mp3` 17412 bytes
+- `assets/ppyzres/sound/Sound_F_J_Siwang_2.mp3` 11670 bytes
+- `assets/ppyzres/sound/Sound_F_J_Xuanren.mp3` 52487 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Beiji_1.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Beiji_2.mp3` 6972 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Beiji_3.mp3` 4362 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Dazhao_Show.mp3` 14857 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Dazhao_Star.mp3` 19761 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Dianji_1.mp3` 9321 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Dianji_2.mp3` 14019 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Jineng_1.mp3` 10626 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Jineng_2.mp3` 8799 bytes
+- `assets/ppyzres/sound/Sound_F_Q_No_Jingli.mp3` 19761 bytes
+- `assets/ppyzres/sound/Sound_F_Q_No_Nuqi.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Shengli_1.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Shengli_2.mp3` 21066 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Siwang_1.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Siwang_2.mp3` 25242 bytes
+- `assets/ppyzres/sound/Sound_F_Q_Xuanren.mp3` 66907 bytes
+- `assets/ppyzres/sound/Sound_GTX_Beiji_1.mp3` 21066 bytes
+- `assets/ppyzres/sound/Sound_GTX_Beiji_2.mp3` 8277 bytes
+- `assets/ppyzres/sound/Sound_GTX_Dazhao_Show.mp3` 14280 bytes
+- `assets/ppyzres/sound/Sound_GTX_Dazhao_Star.mp3` 19761 bytes
+- `assets/ppyzres/sound/Sound_GTX_Dianji_1.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_GTX_Dianji_2.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_GTX_Help.mp3` 13758 bytes
+- `assets/ppyzres/sound/Sound_GTX_Jineng_1.mp3` 19500 bytes
+- `assets/ppyzres/sound/Sound_GTX_Jineng_2.mp3` 24459 bytes
+- `assets/ppyzres/sound/Sound_GTX_Jineng_3.mp3` 7233 bytes
+- `assets/ppyzres/sound/Sound_GTX_No_Daoju.mp3` 10887 bytes
+- `assets/ppyzres/sound/Sound_GTX_No_Jingli.mp3` 16107 bytes
+- `assets/ppyzres/sound/Sound_GTX_No_Nuqi.mp3` 27852 bytes
+- `assets/ppyzres/sound/Sound_GTX_Shengli_1.mp3` 20283 bytes
+- `assets/ppyzres/sound/Sound_GTX_Siwang_1.mp3` 19239 bytes
+- `assets/ppyzres/sound/Sound_GTX_Xuanren.mp3` 18772 bytes
+- `assets/ppyzres/sound/Sound_Gonghui_1.mp3` 13552 bytes
+- `assets/ppyzres/sound/Sound_Gonghui_2.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_HW_Beiji_1.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_HW_Beiji_2.mp3` 9843 bytes
+- `assets/ppyzres/sound/Sound_HW_Dazhao_Show.mp3` 14541 bytes
+- `assets/ppyzres/sound/Sound_HW_Dazhao_Star.mp3` 13497 bytes
+- `assets/ppyzres/sound/Sound_HW_Dianji_1.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_HW_Dianji_2.mp3` 26547 bytes
+- `assets/ppyzres/sound/Sound_HW_Help.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_HW_Jineng_1.mp3` 12192 bytes
+- `assets/ppyzres/sound/Sound_HW_Jineng_2.mp3` 14541 bytes
+- `assets/ppyzres/sound/Sound_HW_Jineng_3.mp3` 6972 bytes
+- `assets/ppyzres/sound/Sound_HW_No_Daoju.mp3` 15324 bytes
+- `assets/ppyzres/sound/Sound_HW_No_Jingli.mp3` 16890 bytes
+- `assets/ppyzres/sound/Sound_HW_No_Nuqi.mp3` 20283 bytes
+- `assets/ppyzres/sound/Sound_HW_Shengli_1.mp3` 25764 bytes
+- `assets/ppyzres/sound/Sound_HW_Siwang_1.mp3` 23154 bytes
+- `assets/ppyzres/sound/Sound_HW_Xuanren.mp3` 60951 bytes
+- `assets/ppyzres/sound/Sound_JW_Beiji_1.mp3` 26547 bytes
+- `assets/ppyzres/sound/Sound_JW_Beiji_2.mp3` 12453 bytes
+- `assets/ppyzres/sound/Sound_JW_Dazhao_Show.mp3` 12453 bytes
+- `assets/ppyzres/sound/Sound_JW_Dazhao_Star.mp3` 15585 bytes
+- `assets/ppyzres/sound/Sound_JW_Dianji_1.mp3` 26286 bytes
+- `assets/ppyzres/sound/Sound_JW_Dianji_2.mp3` 27069 bytes
+- `assets/ppyzres/sound/Sound_JW_Help.mp3` 18772 bytes
+- `assets/ppyzres/sound/Sound_JW_Jineng_1.mp3` 21588 bytes
+- `assets/ppyzres/sound/Sound_JW_Jineng_2.mp3` 17412 bytes
+- `assets/ppyzres/sound/Sound_JW_Jineng_3.mp3` 14074 bytes
+- `assets/ppyzres/sound/Sound_JW_No_Daoju.mp3` 16368 bytes
+- `assets/ppyzres/sound/Sound_JW_No_Jingli.mp3` 19500 bytes
+- `assets/ppyzres/sound/Sound_JW_No_Nuqi.mp3` 25242 bytes
+- `assets/ppyzres/sound/Sound_JW_Shengli_1.mp3` 23937 bytes
+- `assets/ppyzres/sound/Sound_JW_Siwang_1.mp3` 40119 bytes
+- `assets/ppyzres/sound/Sound_JW_Xuanren.mp3` 55935 bytes
+- `assets/ppyzres/sound/Sound_Jiehun_1.mp3` 35943 bytes
+- `assets/ppyzres/sound/Sound_Jiehun_2.mp3` 33855 bytes
+- `assets/ppyzres/sound/Sound_Jinjishop_1.mp3` 26808 bytes
+- `assets/ppyzres/sound/Sound_Jinjishop_2.mp3` 17206 bytes
+- `assets/ppyzres/sound/Sound_MN_Beiji_1.mp3` 12714 bytes
+- `assets/ppyzres/sound/Sound_MN_Beiji_2.mp3` 8277 bytes
+- `assets/ppyzres/sound/Sound_MN_Dazhao_Show.mp3` 14596 bytes
+- `assets/ppyzres/sound/Sound_MN_Dazhao_Star.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_MN_Dianji_1.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_MN_Dianji_2.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_MN_Help.mp3` 23937 bytes
+- `assets/ppyzres/sound/Sound_MN_Jineng_1.mp3` 16890 bytes
+- `assets/ppyzres/sound/Sound_MN_Jineng_2.mp3` 10626 bytes
+- `assets/ppyzres/sound/Sound_MN_Jineng_3.mp3` 16629 bytes
+- `assets/ppyzres/sound/Sound_MN_No_Daoju.mp3` 14019 bytes
+- `assets/ppyzres/sound/Sound_MN_No_Jingli.mp3` 20805 bytes
+- `assets/ppyzres/sound/Sound_MN_No_Nuqi.mp3` 27069 bytes
+- `assets/ppyzres/sound/Sound_MN_Shengli_1.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_MN_Siwang_1.mp3` 21588 bytes
+- `assets/ppyzres/sound/Sound_MN_Xuanren.mp3` 55935 bytes
+- `assets/ppyzres/sound/Sound_MR_Beiji_1.mp3` 35943 bytes
+- `assets/ppyzres/sound/Sound_MR_Beiji_2.mp3` 2535 bytes
+- `assets/ppyzres/sound/Sound_MR_Dazhao_Show.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_MR_Dazhao_Star.mp3` 31767 bytes
+- `assets/ppyzres/sound/Sound_MR_Dianji_1.mp3` 25503 bytes
+- `assets/ppyzres/sound/Sound_MR_Dianji_2.mp3` 34899 bytes
+- `assets/ppyzres/sound/Sound_MR_Help.mp3` 16107 bytes
+- `assets/ppyzres/sound/Sound_MR_Jineng_1.mp3` 9321 bytes
+- `assets/ppyzres/sound/Sound_MR_Jineng_2.mp3` 16368 bytes
+- `assets/ppyzres/sound/Sound_MR_Jineng_3.mp3` 18195 bytes
+- `assets/ppyzres/sound/Sound_MR_No_Daoju.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_MR_No_Jingli.mp3` 20283 bytes
+- `assets/ppyzres/sound/Sound_MR_No_Nuqi.mp3` 28374 bytes
+- `assets/ppyzres/sound/Sound_MR_Shengli_1.mp3` 23415 bytes
+- `assets/ppyzres/sound/Sound_MR_Siwang_1.mp3` 16890 bytes
+- `assets/ppyzres/sound/Sound_MR_Xuanren.mp3` 40775 bytes
+- `assets/ppyzres/sound/Sound_M_J_Beiji_1.mp3` 11931 bytes
+- `assets/ppyzres/sound/Sound_M_J_Beiji_2.mp3` 5928 bytes
+- `assets/ppyzres/sound/Sound_M_J_Beiji_3.mp3` 4101 bytes
+- `assets/ppyzres/sound/Sound_M_J_Dazhao_Show.mp3` 20544 bytes
+- `assets/ppyzres/sound/Sound_M_J_Dazhao_Star.mp3` 27069 bytes
+- `assets/ppyzres/sound/Sound_M_J_Dianji_1.mp3` 26025 bytes
+- `assets/ppyzres/sound/Sound_M_J_Dianji_2.mp3` 18456 bytes
+- `assets/ppyzres/sound/Sound_M_J_Jineng_1.mp3` 14802 bytes
+- `assets/ppyzres/sound/Sound_M_J_Jineng_2.mp3` 14019 bytes
+- `assets/ppyzres/sound/Sound_M_J_No_Jingli.mp3` 15063 bytes
+- `assets/ppyzres/sound/Sound_M_J_No_Nuqi.mp3` 11409 bytes
+- `assets/ppyzres/sound/Sound_M_J_Shengli_1.mp3` 12453 bytes
+- `assets/ppyzres/sound/Sound_M_J_Shengli_2.mp3` 16368 bytes
+- `assets/ppyzres/sound/Sound_M_J_Siwang_1.mp3` 20283 bytes
+- `assets/ppyzres/sound/Sound_M_J_Siwang_2.mp3` 14541 bytes
+- `assets/ppyzres/sound/Sound_M_J_Xuanren.mp3` 33576 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Beiji_1.mp3` 3318 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Beiji_2.mp3` 8799 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Beiji_3.mp3` 6450 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Dazhao_Show.mp3` 26808 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Dazhao_Star.mp3` 33333 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Dianji_1.mp3` 27069 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Dianji_2.mp3` 32811 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Jineng_1.mp3` 23470 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Jineng_2.mp3` 13497 bytes
+- `assets/ppyzres/sound/Sound_M_Q_No_Jingli.mp3` 20022 bytes
+- `assets/ppyzres/sound/Sound_M_Q_No_Nuqi.mp3` 19500 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Shengli_1.mp3` 12453 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Shengli_2.mp3` 94984 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Siwang_1.mp3` 25242 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Siwang_2.mp3` 23676 bytes
+- `assets/ppyzres/sound/Sound_M_Q_Xuanren.mp3` 29820 bytes
+- `assets/ppyzres/sound/Sound_PHL_Beiji_1.mp3` 20544 bytes
+- `assets/ppyzres/sound/Sound_PHL_Beiji_2.mp3` 23415 bytes
+- `assets/ppyzres/sound/Sound_PHL_Dazhao_Show.mp3` 15901 bytes
+- `assets/ppyzres/sound/Sound_PHL_Dazhao_Star.mp3` 21588 bytes
+- `assets/ppyzres/sound/Sound_PHL_Dianji_1.mp3` 24198 bytes
+- `assets/ppyzres/sound/Sound_PHL_Dianji_2.mp3` 19500 bytes
+- `assets/ppyzres/sound/Sound_PHL_Help.mp3` 17412 bytes
+- `assets/ppyzres/sound/Sound_PHL_Jineng_1.mp3` 9843 bytes
+- `assets/ppyzres/sound/Sound_PHL_Jineng_2.mp3` 28635 bytes
+- `assets/ppyzres/sound/Sound_PHL_Jineng_3.mp3` 9115 bytes
+- `assets/ppyzres/sound/Sound_PHL_No_Daoju.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_PHL_No_Jingli.mp3` 32289 bytes
+- `assets/ppyzres/sound/Sound_PHL_No_Nuqi.mp3` 23937 bytes
+- `assets/ppyzres/sound/Sound_PHL_Shengli_1.mp3` 22893 bytes
+- `assets/ppyzres/sound/Sound_PHL_Siwang_1.mp3` 26286 bytes
+- `assets/ppyzres/sound/Sound_PHL_Xuanren.mp3` 36500 bytes
+- `assets/ppyzres/sound/Sound_Putongshop_1.mp3` 28635 bytes
+- `assets/ppyzres/sound/Sound_Putongshop_2.mp3` 17467 bytes
+- `assets/ppyzres/sound/Sound_Tiejiang_1.mp3` 20283 bytes
+- `assets/ppyzres/sound/Sound_Tiejiang_2.mp3` 16423 bytes
+- `assets/ppyzres/sound/Sound_ZS_Beiji_1.mp3` 23154 bytes
+- `assets/ppyzres/sound/Sound_ZS_Beiji_2.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_ZS_Beiji_3.mp3` 24720 bytes
+- `assets/ppyzres/sound/Sound_ZS_Dazhao_Show.mp3` 27330 bytes
+- `assets/ppyzres/sound/Sound_ZS_Dazhao_Star.mp3` 13497 bytes
+- `assets/ppyzres/sound/Sound_ZS_Dianji_1.mp3` 22371 bytes
+- `assets/ppyzres/sound/Sound_ZS_Help.mp3` 11931 bytes
+- `assets/ppyzres/sound/Sound_ZS_Jineng_1.mp3` 21327 bytes
+- `assets/ppyzres/sound/Sound_ZS_Jineng_2.mp3` 8016 bytes
+- `assets/ppyzres/sound/Sound_ZS_Jineng_3.mp3` 8799 bytes
+- `assets/ppyzres/sound/Sound_ZS_No_Daoju.mp3` 22893 bytes
+- `assets/ppyzres/sound/Sound_ZS_No_Jingli.mp3` 28113 bytes
+- `assets/ppyzres/sound/Sound_ZS_No_Nuqi.mp3` 26808 bytes
+- `assets/ppyzres/sound/Sound_ZS_Shengli_1.mp3` 34693 bytes
+- `assets/ppyzres/sound/Sound_ZS_Siwang_1.mp3` 32811 bytes
+- `assets/ppyzres/sound/Sound_ZS_Xuanren.mp3` 52043 bytes
+- `assets/ppyzres/sound/battle/bigskill.mp3` 22460 bytes
+- `assets/ppyzres/sound/battle/broken.mp3` 15195 bytes
+- `assets/ppyzres/sound/battle/drawhole.mp3` 10160 bytes
+- `assets/ppyzres/sound/battle/drawline.mp3` 5049 bytes
+- `assets/ppyzres/sound/battle/fight_pet.mp3` 2969 bytes
+- `assets/ppyzres/sound/battle/lose.mp3` 28244 bytes
+- `assets/ppyzres/sound/battle/nu_fire.mp3` 11924 bytes
+- `assets/ppyzres/sound/battle/qie_juese.mp3` 9448 bytes
+- `assets/ppyzres/sound/battle/timer.mp3` 10221 bytes
+- `assets/ppyzres/sound/battle/ui_star.mp3` 21150 bytes
+- `assets/ppyzres/sound/battle/ui_vs.mp3` 17807 bytes
+- `assets/ppyzres/sound/battle/useitem.mp3` 12916 bytes
+- `assets/ppyzres/sound/battle/win.mp3` 46340 bytes
+- `assets/ppyzres/sound/battle/yourturn.mp3` 25348 bytes
+- `assets/ppyzres/sound/battle/zui_daoju.mp3` 12582 bytes
+- `assets/ppyzres/sound/battle/zui_icon.mp3` 3596 bytes
+- `assets/ppyzres/sound/battle/zui_nu.mp3` 11955 bytes
+- `assets/ppyzres/sound/btnAddDiamond.mp3` 7149 bytes
+- `assets/ppyzres/sound/btnAddGold.mp3` 5895 bytes
+- `assets/ppyzres/sound/btnAddPower.mp3` 6522 bytes
+- `assets/ppyzres/sound/btnBoss.mp3` 16109 bytes
+- `assets/ppyzres/sound/btnChuang.mp3` 12374 bytes
+- `assets/ppyzres/sound/btnClose.mp3` 4205 bytes
+- `assets/ppyzres/sound/btnHuodong.mp3` 16402 bytes
+- `assets/ppyzres/sound/btnJingJi.mp3` 12373 bytes
+- `assets/ppyzres/sound/btnMail.mp3` 2760 bytes
+- `assets/ppyzres/sound/btnMaoXian.mp3` 19871 bytes
+- `assets/ppyzres/sound/btnMiJing.mp3` 14733 bytes
+- `assets/ppyzres/sound/btnNormal.mp3` 2256 bytes
+- `assets/ppyzres/sound/btnQue.mp3` 18841 bytes
+- `assets/ppyzres/sound/btnShop.mp3` 13627 bytes
+- `assets/ppyzres/sound/btnTieJiangPu.mp3` 5477 bytes
+- `assets/ppyzres/sound/btnZcHuodong.mp3` 11746 bytes
+- `assets/ppyzres/sound/btnZcQiandao.mp3` 18225 bytes
+- `assets/ppyzres/sound/btnZcbb.mp3` 4850 bytes
+- `assets/ppyzres/sound/btnZchy.mp3` 6104 bytes
+- `assets/ppyzres/sound/btnZcjn.mp3` 3178 bytes
+- `assets/ppyzres/sound/btnZcjs.mp3` 4432 bytes
+- `assets/ppyzres/sound/btnZcrw.mp3` 10701 bytes
+- `assets/ppyzres/sound/monster/C1_G001_Attack.mp3` 9960 bytes
+- `assets/ppyzres/sound/monster/C1_G001_Dead.mp3` 9960 bytes
+- `assets/ppyzres/sound/monster/C1_G001_Hurted.mp3` 7348 bytes
+- `assets/ppyzres/sound/monster/C1_G001_Speak.mp3` 6564 bytes
+- `assets/ppyzres/sound/monster/C1_G001_Walk.mp3` 9960 bytes
+- `assets/ppyzres/sound/monster/boss_baozha.mp3` 23002 bytes
+- `assets/ppyzres/sound/monster/boss_chuchang.mp3` 15756 bytes
+- `assets/ppyzres/sound/monster/boss_zhaohuan.mp3` 13572 bytes
+- `assets/ppyzres/sound/normal/gift_bao.mp3` 6940 bytes
+- `assets/ppyzres/sound/normal/gift_open.mp3` 8612 bytes
+- `assets/ppyzres/sound/normal/onBreak.mp3` 17797 bytes
+- `assets/ppyzres/sound/normal/onDress.mp3` 3952 bytes
+- `assets/ppyzres/sound/normal/onGetCoin.mp3` 13878 bytes
+- `assets/ppyzres/sound/normal/onInlay.mp3` 4213 bytes
+- `assets/ppyzres/sound/normal/onLianhua.mp3` 14401 bytes
+- `assets/ppyzres/sound/normal/onStrengthen.mp3` 23805 bytes
+- `assets/ppyzres/sound/normal/shejian1.mp3` 7956 bytes
+- `assets/ppyzres/sound/normal/shejian10.mp3` 17472 bytes
+- `assets/ppyzres/sound/normal/ui_bird.mp3` 7663 bytes
+- `assets/ppyzres/sound/normal/ui_huo.mp3` 10075 bytes
+- `assets/ppyzres/sound/normal/ui_js_huo.mp3` 9918 bytes
+- `assets/ppyzres/sound/normal/ui_js_sao.mp3` 5111 bytes
+- `assets/ppyzres/sound/normal/ui_zh_cheng.mp3` 16402 bytes
+- `assets/ppyzres/sound/normal/ui_zh_shengji.mp3` 27269 bytes
+- `assets/ppyzres/sound/normal/ui_zh_shuijing.mp3` 6104 bytes
+- `assets/ppyzres/sound/normal/ui_zh_shuijing2.mp3` 7149 bytes
+- `assets/ppyzres/sound/normal/ui_zh_shuijingbao.mp3` 4850 bytes
+- `assets/ppyzres/sound/normal/ui_zhanli.mp3` 8612 bytes
+- `assets/ppyzres/sound/normal/zhaohuan1.mp3` 13728 bytes
+- `assets/ppyzres/sound/normal/zhaohuan10.mp3` 20592 bytes
+- `assets/ppyzres/sound/weapon/B_explode.mp3` 3922 bytes
+- `assets/ppyzres/sound/weapon/B_shoot.mp3` 5220 bytes
+- `assets/ppyzres/sound/weapon/J_explode.mp3` 3922 bytes
+- `assets/ppyzres/sound/weapon/J_shoot.mp3` 23040 bytes
+- `assets/ppyzres/sound/weapon/Q_explode.mp3` 17811 bytes
+- `assets/ppyzres/sound/weapon/Q_shoot.mp3` 18830 bytes
+- `assets/ppyzres/sound/weapon/Z_explode.mp3` 6625 bytes
+- `assets/ppyzres/sound/weapon/Z_shoot.mp3` 7535 bytes
+- `assets/ppyzres/sound/weapon/explode_bow.mp3` 10772 bytes
+- `assets/ppyzres/sound/weapon/explode_du.mp3` 5928 bytes
+- `assets/ppyzres/sound/weapon/explode_fire.mp3` 5616 bytes
+- `assets/ppyzres/sound/weapon/explode_ice.mp3` 11636 bytes
+- `assets/ppyzres/sound/weapon/explode_jiguang.mp3` 6240 bytes
+- `assets/ppyzres/sound/weapon/explode_lei.mp3` 5928 bytes
+- `assets/ppyzres/sound/weapon/explode_qq.mp3` 4524 bytes
+- `assets/ppyzres/sound/weapon/explode_quan.mp3` 5304 bytes
+- `assets/ppyzres/sound/weapon/explode_rush.mp3` 8777 bytes
+- `assets/ppyzres/sound/weapon/explode_water.mp3` 4412 bytes
+- `assets/ppyzres/sound/weapon/explode_yao.mp3` 2905 bytes
+- `assets/ppyzres/sound/weapon/shoot_bow.mp3` 4752 bytes
+- `assets/ppyzres/sound/weapon/shoot_du.mp3` 5772 bytes
+- `assets/ppyzres/sound/weapon/shoot_fire.mp3` 7020 bytes
+- `assets/ppyzres/sound/weapon/shoot_ice.mp3` 8632 bytes
+- `assets/ppyzres/sound/weapon/shoot_jiguang.mp3` 5304 bytes
+- `assets/ppyzres/sound/weapon/shoot_lei.mp3` 6552 bytes
+- `assets/ppyzres/sound/weapon/shoot_qq.mp3` 4368 bytes
+- `assets/ppyzres/sound/weapon/shoot_quan.mp3` 5304 bytes
+- `assets/ppyzres/sound/weapon/shoot_rush.mp3` 8948 bytes
+- `assets/ppyzres/sound/weapon/shoot_water.mp3` 4836 bytes
+- `assets/ppyzres/sound/weapon/shoot_yao.mp3` 5926 bytes

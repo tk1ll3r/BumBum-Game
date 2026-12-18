@@ -1,0 +1,66 @@
+{
+  "prefix": "com.wsg",
+  "count": 12,
+  "manifest": [
+    {
+      "class_name": "com.wsg.dnd.AndroidHelper",
+      "file": "analysis/decompiled/com/wsg/dnd/AndroidHelper.java",
+      "bytes": 7073
+    },
+    {
+      "class_name": "com.wsg.dnd.CrashHandler",
+      "file": "analysis/decompiled/com/wsg/dnd/CrashHandler.java",
+      "bytes": 3862
+    },
+    {
+      "class_name": "com.wsg.dnd.PlayVideo",
+      "file": "analysis/decompiled/com/wsg/dnd/PlayVideo.java",
+      "bytes": 2270
+    },
+    {
+      "class_name": "com.wsg.dnd.VideoView",
+      "file": "analysis/decompiled/com/wsg/dnd/VideoView.java",
+      "bytes": 5579
+    },
+    {
+      "class_name": "com.wsg.dnd.dnd",
+      "file": "analysis/decompiled/com/wsg/dnd/dnd.java",
+      "bytes": 8369
+    },
+    {
+      "class_name": "com.wsg.dnd.error.CryptionUtil",
+      "file": "analysis/decompiled/com/wsg/dnd/error/CryptionUtil.java",
+      "bytes": 5515
+    },
+    {
+      "class_name": "com.wsg.dnd.error.ErrorHelper",
+      "file": "analysis/decompiled/com/wsg/dnd/error/ErrorHelper.java",
+      "bytes": 2549
+    },
+    {
+      "class_name": "com.wsg.dnd.sdk.AbstractSdk",
+      "file": "analysis/decompiled/com/wsg/dnd/sdk/AbstractSdk.java",
+      "bytes": 6224
+    },
+    {
+      "class_name": "com.wsg.dnd.sdk.impl.DefaultSDK",
+      "file": "analysis/decompiled/com/wsg/dnd/sdk/impl/DefaultSDK.java",
+      "bytes": 2734
+    },
+    {
+      "class_name": "com.wsg.dnd.sdk.impl.VnSdk",
+      "file": "analysis/decompiled/com/wsg/dnd/sdk/impl/VnSdk.java",
+      "bytes": 8861
+    },
+    {
+      "class_name": "com.wsg.dnd.sdkutils.SdkUtil",
+      "file": "analysis/decompiled/com/wsg/dnd/sdkutils/SdkUtil.java",
+      "bytes": 374
+    },
+    {
+      "class_name": "com.wsg.dnd.trackingsdk.AbstractTrackingSdk",
+      "file": "analysis/decompiled/com/wsg/dnd/trackingsdk/AbstractTrackingSdk.java",
+      "bytes": 4108
+    }
+  ]
+}

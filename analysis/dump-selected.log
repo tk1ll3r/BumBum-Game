@@ -1,0 +1,257 @@
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "status"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "status"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "load_apk"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "load_apk"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "unload_apk"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "unload_apk"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_app_info"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_app_info"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_android_manifest"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_android_manifest"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_main_activity_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_main_activity_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "list_classes"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "list_classes"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_main_application_classes_names"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_main_application_classes_names"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_class_source"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_class_source"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_class_summary"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_class_summary"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_smali_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_smali_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_fields_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_fields_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_inner_classes"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_inner_classes"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "resolve_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "resolve_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_methods_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_methods_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_body"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_body"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_smali"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_smali"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "search_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "search_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "search_classes_by_keyword"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "search_classes_by_keyword"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_method"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_method"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_field"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_field"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_strings"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_strings"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "list_resource_files"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "list_resource_files"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_resource_file"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_resource_file"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO io.modelcontextprotocol.kotlin.sdk.shared.Protocol - Starting transport
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.ServerSessionRegistry - Adding session: 7068700a-3166-4b5b-a640-ec066d7b37a3
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.FeatureNotificationService - Subscribing session for notifications sessionId: 7068700a-3166-4b5b-a640-ec066d7b37a3
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.SessionNotificationJob - Starting notification job from timestamp 1797567074181 for sessionId: 7068700a-3166-4b5b-a640-ec066d7b37a3 
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.FeatureNotificationService - Subscribed session for notifications sessionId: 7068700a-3166-4b5b-a640-ec066d7b37a3
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "load_apk"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "load_apk"
+[jhmcp] loading APK: /home/tk1ll3r/Thuong/BumBum/Bùm+Chíu_1.0.0_APKPure.apk (threads=1 resources=full)
+[DefaultDispatcher-worker-2] INFO jadx.api.JadxDecompiler - loading ...
+[DefaultDispatcher-worker-2] INFO jadx.core.dex.nodes.RootNode - Loaded classes: 4519, methods: 29976, instructions: 653599
+[jhmcp] loaded in 3510ms, classes=2625
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+dumped defpackage.mu
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.mw
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.mt
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ms
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.mx
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.cc
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.al
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.am
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.an
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ao
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ap
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.aq
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ar
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.as
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.at
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.au
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.av
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.aw
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ax
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ay
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.az
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bb
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bc
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bd
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.be
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bf
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bh
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bi
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bj
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bk
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bn
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bo
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bp
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bq
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.br
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bs
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bt
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bu
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bv
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bw
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bx
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.by
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.bz
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.ca
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.cb
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.cc
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.d
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.pp
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.qn
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.qv
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.qx
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.oa
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped defpackage.pz

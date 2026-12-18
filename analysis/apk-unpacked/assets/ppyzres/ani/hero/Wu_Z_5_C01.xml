@@ -1,0 +1,21 @@
+<skeleton name="Wu_Z_5_C01" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Wu_Z_5_C01">
+      <b name="FX00" x="93.28" y="12.06" kX="0" kY="0" cX="1" cY="1" pX="107.33" pY="107.62" z="0">
+        <d name="Wu_Z_5_C" pX="0" pY="-61.31"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Wu_Z_5_C01">
+      <mov name="F" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="93.28" y="12.06" cocos2d_x="-14" cocos2d_y="-95" kX="0" kY="0" cX="1" cY="1" pX="107.33" pY="107.62" z="0" dI="0" dr="5"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Wu_Z_5_C01" width="256" height="128">
+    <SubTexture name="Wu_Z_5_C" width="215" height="92" cocos2d_pX="0" cocos2d_pY="-61" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

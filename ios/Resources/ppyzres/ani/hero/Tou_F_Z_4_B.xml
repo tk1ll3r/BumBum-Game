@@ -1,0 +1,63 @@
+<skeleton name="Tou_F_Z_4_B" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Tou_F_Z_4_B">
+      <b name="FX00" x="64" y="119.04" kX="0" kY="0" cX="1" cY="1" pX="64" pY="119.04" z="0">
+        <d name="qiangshou_yuanjian-Tou_F_Q_4_B_maozi01" pX="18.53" pY="16"/>
+        <d name="Tou_F_Q_4_B_qmaozi" pX="0" pY="0"/>
+        <d name="Tou_F_Q_4_B_hmaozi" pX="0" pY="0"/>
+        <d name="Tou_F_Q_4_B_maoziwei" pX="0" pY="0"/>
+        <d name="Tou_F_Q_4_B_er1" pX="0" pY="0"/>
+        <d name="Tou_F_Q_4_B_er2" pX="0" pY="0"/>
+        <d name="Tou_F_Q_4_B_maozi1" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Tou_F_Z_4_B">
+      <mov name="maozi" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="64" y="119.04" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="64" pY="119.04" z="0" dI="0" dr="5"/>
+        </b>
+      </mov>
+      <mov name="qmaozi" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="1" dr="6"/>
+        </b>
+      </mov>
+      <mov name="hmaozi" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="2" dr="6"/>
+        </b>
+      </mov>
+      <mov name="maoziwei" dr="7" to="6" drTW="7" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="3" dr="7"/>
+        </b>
+      </mov>
+      <mov name="er1" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="4" dr="4"/>
+        </b>
+      </mov>
+      <mov name="er2" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="5" dr="5"/>
+        </b>
+      </mov>
+      <mov name="maozi1" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="6" dr="5"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Tou_F_Z_4_B" width="256" height="128">
+    <SubTexture name="Tou_F_Q_4_B_maozi1" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="149" y="0"/>
+    <SubTexture name="Tou_F_Q_4_B_er2" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="147" y="0"/>
+    <SubTexture name="Tou_F_Q_4_B_er1" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="151" y="0"/>
+    <SubTexture name="Tou_F_Q_4_B_maoziwei" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="141" y="0"/>
+    <SubTexture name="Tou_F_Q_4_B_hmaozi" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="143" y="0"/>
+    <SubTexture name="Tou_F_Q_4_B_qmaozi" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="145" y="0"/>
+    <SubTexture name="qiangshou_yuanjian-Tou_F_Q_4_B_maozi01" width="139" height="84" cocos2d_pX="19" cocos2d_pY="16" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

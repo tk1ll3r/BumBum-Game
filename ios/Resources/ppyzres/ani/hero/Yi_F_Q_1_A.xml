@@ -1,0 +1,154 @@
+<skeleton name="Yi_F_Q_1_A" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Yi_F_Q_1_A">
+      <b name="FX00" x="19.2" y="30.08" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="30.08" z="0">
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_shen" pX="-0.32" pY="0"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qjian" pX="-23.84" pY="-2.56"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qbi" pX="-5.76" pY="6.08"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qwan" pX="-14.24" pY="0.48"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qshou" pX="-2.08" pY="-0.16"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hjian" pX="0.48" pY="-2.88"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hbi" pX="6.82" pY="8.16"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hwan" pX="0.8" pY="0"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hshou" pX="-0.8" pY="-1.28"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qun3" pX="3.36" pY="-1.28"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qun2" pX="-7.2" pY="-7.52"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qun1" pX="-7.68" pY="-11.68"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qtui1" pX="-1.12" pY="6.88"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qjiao" pX="-1.76" pY="-4.32"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_qxie" pX="-5.44" pY="0.32"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_htui" pX="1.28" pY="6.24"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hjiao" pX="-4" pY="-4.64"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hxie" pX="-4.32" pY="0.64"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hqun1" pX="0" pY="0"/>
+        <d name="qiangshou_yuanjian-Yi_F_Q_1_A_hqun2" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Yi_F_Q_1_A">
+      <mov name="shen" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="19.2" y="30.08" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="30.08" z="0" dI="0" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qjian" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="36.48" y="8.32" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="36.48" pY="8.32" z="0" dI="1" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qbi" dr="3" to="6" drTW="3" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="24.16" y="1.76" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="24.16" pY="1.76" z="0" dI="2" dr="3"/>
+        </b>
+      </mov>
+      <mov name="qwan" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="30.72" y="2.56" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="30.72" pY="2.56" z="0" dI="3" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qshou" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="8.64" y="2.88" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="8.64" pY="2.88" z="0" dI="4" dr="5"/>
+        </b>
+      </mov>
+      <mov name="hjian" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="2.08" y="5.12" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="2.08" pY="5.12" z="0" dI="5" dr="4"/>
+        </b>
+      </mov>
+      <mov name="hbi" dr="3" to="6" drTW="3" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="1.44" y="1.76" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="1.44" pY="1.76" z="0" dI="6" dr="3"/>
+        </b>
+      </mov>
+      <mov name="hwan" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="1.44" y="0.64" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="1.44" pY="0.64" z="0" dI="7" dr="4"/>
+        </b>
+      </mov>
+      <mov name="hshou" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="4.96" y="1.28" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="4.96" pY="1.28" z="0" dI="8" dr="5"/>
+        </b>
+      </mov>
+      <mov name="qun1" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="15.04" y="1.28" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="15.04" pY="1.28" z="0" dI="9" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qun2" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="28.48" y="4.48" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="28.48" pY="4.48" z="0" dI="10" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qun3" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="10.56" y="3.2" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="10.56" pY="3.2" z="0" dI="11" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qtui" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="12.64" y="0.32" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="12.64" pY="0.32" z="0" dI="12" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qjiao" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="11.36" y="4.32" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="11.36" pY="4.32" z="0" dI="13" dr="4"/>
+        </b>
+      </mov>
+      <mov name="qxie" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="5.12" y="2.24" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="5.12" pY="2.24" z="0" dI="14" dr="4"/>
+        </b>
+      </mov>
+      <mov name="htui" dr="3" to="6" drTW="3" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="8.64" y="1.28" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="8.64" pY="1.28" z="0" dI="15" dr="3"/>
+        </b>
+      </mov>
+      <mov name="hjiao" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="13.12" y="4.96" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="13.12" pY="4.96" z="0" dI="16" dr="4"/>
+        </b>
+      </mov>
+      <mov name="hxie" dr="3" to="6" drTW="3" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="7.68" y="3.52" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="7.68" pY="3.52" z="0" dI="17" dr="3"/>
+        </b>
+      </mov>
+      <mov name="hqun1" dr="4" to="6" drTW="4" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="18" dr="4"/>
+        </b>
+      </mov>
+      <mov name="hqun2" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="19" dr="6"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Yi_F_Q_1_A" width="128" height="128">
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hqun2" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="61" y="29"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hqun1" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="59" y="29"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hxie" width="10" height="6" cocos2d_pX="-4" cocos2d_pY="1" x="44" y="65"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hjiao" width="14" height="25" cocos2d_pX="-4" cocos2d_pY="-4" x="110" y="30"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_htui" width="19" height="31" cocos2d_pX="2" cocos2d_pY="7" x="89" y="0"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qxie" width="10" height="7" cocos2d_pX="-5" cocos2d_pY="1" x="44" y="56"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qjiao" width="16" height="28" cocos2d_pX="-1" cocos2d_pY="-4" x="110" y="0"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qtui1" width="20" height="33" cocos2d_pX="-1" cocos2d_pY="7" x="67" y="0"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qun1" width="14" height="18" cocos2d_pX="-7" cocos2d_pY="-11" x="76" y="57"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qun2" width="23" height="20" cocos2d_pX="-7" cocos2d_pY="-7" x="59" y="35"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qun3" width="32" height="27" cocos2d_pX="4" cocos2d_pY="-1" x="33" y="0"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hshou" width="15" height="16" cocos2d_pX="0" cocos2d_pY="-1" x="92" y="57"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hwan" width="18" height="21" cocos2d_pX="1" cocos2d_pY="0" x="56" y="57"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hbi" width="20" height="21" cocos2d_pX="7" cocos2d_pY="9" x="0" y="36"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_hjian" width="14" height="9" cocos2d_pX="1" cocos2d_pY="-2" x="0" y="59"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qshou" width="20" height="20" cocos2d_pX="-2" cocos2d_pY="0" x="22" y="56"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qwan" width="19" height="22" cocos2d_pX="-14" cocos2d_pY="1" x="89" y="33"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qbi" width="24" height="25" cocos2d_pX="-5" cocos2d_pY="7" x="33" y="29"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_qjian" width="16" height="11" cocos2d_pX="-23" cocos2d_pY="-2" x="109" y="57"/>
+    <SubTexture name="qiangshou_yuanjian-Yi_F_Q_1_A_shen" width="31" height="34" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

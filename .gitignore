@@ -1,0 +1,9 @@
+third_party/cocos2d-x/
+.agents/
+.aws/
+.codex/
+analysis/__pycache__/
+ios/build/
+build-core/
+DerivedData/
+*.xcuserstate

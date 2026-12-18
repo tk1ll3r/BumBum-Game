@@ -1,0 +1,23 @@
+{
+  "package": "com.vtcmobile.genkihero",
+  "version_name": "1.0.0",
+  "version_code": "7",
+  "min_sdk": "11",
+  "target_sdk": "",
+  "permissions": [
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.INTERNET",
+    "android.permission.READ_LOGS",
+    "android.permission.MOUNT_UNMOUNT_FILESYSTEMS",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.GET_TASKS",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.USE_CREDENTIALS",
+    "android.permission.GET_ACCOUNTS",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "com.android.vending.BILLING",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.genkihero.mobile.permission.C2D_MESSAGE"
+  ]
+}

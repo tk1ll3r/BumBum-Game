@@ -1,0 +1,21 @@
+<skeleton name="Wu_MN_All" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Wu_MN_All">
+      <b name="FX00" x="58.94" y="124.8" kX="0" kY="0" cX="1" cY="1" pX="71.87" pY="43.62" z="0">
+        <d name="Wai_MN_All_A_wuqi" pX="-60.48" pY="-8.67"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Wu_MN_All">
+      <mov name="MN" dr="9" to="6" drTW="9" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="58.94" y="124.8" cocos2d_x="-12" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="71.87" pY="43.62" z="0" dI="0" dr="9"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Wu_MN_All" width="128" height="128">
+    <SubTexture name="Wai_MN_All_A_wuqi" width="120" height="93" cocos2d_pX="-60" cocos2d_pY="-8" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

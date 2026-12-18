@@ -1,0 +1,42 @@
+<skeleton name="Tou_M_Q_3_B" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Tou_M_Q_3_B">
+      <b name="FX00" x="57.92" y="94.4" kX="0" kY="0" cX="1" cY="1" pX="57.92" pY="94.4" z="0">
+        <d name="yuanjian-Tou_M_Q_3_B_maozi" pX="17.89" pY="17.28"/>
+        <d name="Tou_M_Q_3_B_maozi1" pX="0" pY="0"/>
+        <d name="Tou_M_Q_3_B_maozi2" pX="0" pY="0"/>
+        <d name="Tou_M_Q_3_B_maozi3" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Tou_M_Q_3_B">
+      <mov name="maozi" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="57.92" y="94.4" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="57.92" pY="94.4" z="0" dI="0" dr="5"/>
+        </b>
+      </mov>
+      <mov name="maozi1" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="1" dr="6"/>
+        </b>
+      </mov>
+      <mov name="maozi2" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="2" dr="6"/>
+        </b>
+      </mov>
+      <mov name="maozi3" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="0" y="0" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="3" dr="5"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Tou_M_Q_3_B" width="256" height="128">
+    <SubTexture name="Tou_M_Q_3_B_maozi3" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="149" y="0"/>
+    <SubTexture name="Tou_M_Q_3_B_maozi2" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="147" y="0"/>
+    <SubTexture name="Tou_M_Q_3_B_maozi1" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="145" y="0"/>
+    <SubTexture name="yuanjian-Tou_M_Q_3_B_maozi" width="143" height="96" cocos2d_pX="18" cocos2d_pY="18" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

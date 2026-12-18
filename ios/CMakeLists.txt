@@ -1,0 +1,100 @@
+cmake_minimum_required(VERSION 3.20)
+project(BumChiuIOS LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+option(BUMCHIU_BUILD_TESTS "Build the platform-independent core smoke test" ON)
+option(BUMCHIU_STANDALONE_IOS "Build an unsigned UIKit iOS shell without Cocos2d-x" OFF)
+set(COCOS2DX_ROOT "" CACHE PATH "Path to the pinned Cocos2d-x source tree")
+set(COCOS2DX_LIBRARIES "" CACHE STRING "Cocos2d-x libraries or targets for the iOS app")
+
+set(BUMCHIU_CORE_SOURCES
+    BumChiu/Classes/Core/GameRuntime.cpp
+    BumChiu/Classes/Core/IOSAssetProvider.cpp
+    BumChiu/Classes/Core/LuaRuntime.cpp
+    BumChiu/Classes/Core/BackendConfig.cpp
+    BumChiu/Classes/Core/BattleEngine.cpp
+)
+
+add_library(BumChiuCore STATIC ${BUMCHIU_CORE_SOURCES})
+target_include_directories(BumChiuCore PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/BumChiu/Classes/Core
+)
+
+if(APPLE)
+    enable_language(OBJCXX)
+    if(NOT BUMCHIU_STANDALONE_IOS AND NOT COCOS2DX_ROOT)
+        message(FATAL_ERROR "Set COCOS2DX_ROOT to a Cocos2d-x 3.17 compatible source tree")
+    endif()
+
+    if(COCOS2DX_ROOT AND NOT BUMCHIU_STANDALONE_IOS)
+        set(COCOS2DX_ROOT_PATH "${COCOS2DX_ROOT}" CACHE PATH "Cocos2d-x root" FORCE)
+        set(ENGINE_BINARY_PATH "${CMAKE_BINARY_DIR}/cocos-engine" CACHE PATH "Cocos2d-x build directory" FORCE)
+        set(BUILD_LUA_LIBS ON CACHE BOOL "Build Cocos2d-x Lua bindings" FORCE)
+        set(BUILD_JS_LIBS OFF CACHE BOOL "Build Cocos2d-x JavaScript bindings" FORCE)
+        set(BUILD_TESTS OFF CACHE BOOL "Skip Cocos2d-x test targets" FORCE)
+        set(CMAKE_MODULE_PATH "${COCOS2DX_ROOT}/cmake/Modules" ${CMAKE_MODULE_PATH})
+        include("${COCOS2DX_ROOT}/cmake/Modules/CocosBuildSet.cmake")
+        add_subdirectory("${COCOS2DX_ROOT}/cocos" "${ENGINE_BINARY_PATH}/cocos/core")
+    endif()
+
+    add_executable(BumChiu
+        BumChiu/Classes/App/main.mm
+        BumChiu/Classes/App/AppDelegate.mm
+        BumChiu/Classes/App/GameViewController.mm
+        BumChiu/Classes/App/CocosBootstrap.mm
+        BumChiu/Classes/Platform/IOSPlatformBridge.mm
+        BumChiu/Classes/Platform/IOSProviders.mm
+        BumChiu/Classes/Platform/IOSNetworkTransport.mm
+    )
+    file(GLOB_RECURSE BUMCHIU_RESOURCE_FILES CONFIGURE_DEPENDS
+        "${CMAKE_CURRENT_SOURCE_DIR}/Resources/*")
+    set_source_files_properties(${BUMCHIU_RESOURCE_FILES}
+        PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
+    target_sources(BumChiu PRIVATE ${BUMCHIU_RESOURCE_FILES})
+    target_include_directories(BumChiu PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}/BumChiu/Classes/Core
+        ${CMAKE_CURRENT_SOURCE_DIR}/BumChiu/Classes/Platform
+    )
+    if(COCOS2DX_ROOT)
+        target_include_directories(BumChiu PRIVATE
+            ${COCOS2DX_ROOT}/cocos
+            ${COCOS2DX_ROOT}/external
+        )
+    endif()
+    target_link_libraries(BumChiu PRIVATE BumChiuCore
+        "-framework Foundation"
+        "-framework UIKit"
+        "-framework StoreKit"
+    )
+    if(COCOS2DX_LIBRARIES)
+        target_link_libraries(BumChiu PRIVATE ${COCOS2DX_LIBRARIES})
+    elseif(COCOS2DX_ROOT AND NOT BUMCHIU_STANDALONE_IOS)
+        target_link_libraries(BumChiu PRIVATE cocos2d luacocos2d)
+    endif()
+    if(COCOS2DX_ROOT AND NOT BUMCHIU_STANDALONE_IOS)
+        target_compile_definitions(BumChiu PRIVATE BUMCHIU_HAS_COCOS2DX=1)
+    endif()
+    if(BUMCHIU_STANDALONE_IOS)
+        target_compile_definitions(BumChiu PRIVATE BUMCHIU_STANDALONE_IOS=1)
+    endif()
+    set_target_properties(BumChiu PROPERTIES CLANG_ENABLE_OBJC_ARC YES)
+    set_target_properties(BumChiu PROPERTIES
+        MACOSX_BUNDLE TRUE
+        OUTPUT_NAME "BumBum-Game"
+        MACOSX_BUNDLE_BUNDLE_NAME "BumBum-Game"
+        MACOSX_BUNDLE_GUI_IDENTIFIER "vn.bumchiu.game"
+        MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/Config/Info.plist"
+    )
+endif()
+
+if(BUMCHIU_BUILD_TESTS)
+    enable_testing()
+    add_executable(bumchiu_core_smoke tests/core_smoke.cpp)
+    target_link_libraries(bumchiu_core_smoke PRIVATE BumChiuCore)
+    add_test(NAME bumchiu_core_smoke
+        COMMAND bumchiu_core_smoke
+            "${CMAKE_CURRENT_SOURCE_DIR}/../analysis/apk-unpacked/assets/ppyzres")
+endif()

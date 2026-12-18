@@ -1,0 +1,42 @@
+<skeleton name="Tou_M_Q_5_A" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Tou_M_Q_5_A">
+      <b name="FX00" x="57.92" y="94.4" kX="0" kY="0" cX="1" cY="1" pX="57.92" pY="94.4" z="0">
+        <d name="yuanjian-Tou_M_Q_5_A_maozi" pX="0" pY="0"/>
+        <d name="yuanjian-Tou_M_Q_5_A_maozi1" pX="0" pY="0"/>
+        <d name="yuanjian-Tou_M_Q_5_A_maozi2" pX="0" pY="0"/>
+        <d name="yuanjian-Tou_M_Q_5_A_maozi3" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Tou_M_Q_5_A">
+      <mov name="maozi" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="57.92" y="94.4" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="57.92" pY="94.4" z="0" dI="0" dr="6"/>
+        </b>
+      </mov>
+      <mov name="maozi1" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="81.92" y="8.96" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="81.92" pY="8.96" z="0" dI="1" dr="6"/>
+        </b>
+      </mov>
+      <mov name="maozi2" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="57.28" y="56.64" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="57.28" pY="56.64" z="0" dI="2" dr="6"/>
+        </b>
+      </mov>
+      <mov name="maozi3" dr="6" to="6" drTW="6" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="25.6" y="64.96" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="25.6" pY="64.96" z="0" dI="3" dr="6"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Tou_M_Q_5_A" width="256" height="128">
+    <SubTexture name="yuanjian-Tou_M_Q_5_A_maozi3" width="35" height="59" cocos2d_pX="0" cocos2d_pY="0" x="204" y="0"/>
+    <SubTexture name="yuanjian-Tou_M_Q_5_A_maozi2" width="57" height="63" cocos2d_pX="0" cocos2d_pY="0" x="119" y="46"/>
+    <SubTexture name="yuanjian-Tou_M_Q_5_A_maozi1" width="83" height="44" cocos2d_pX="0" cocos2d_pY="0" x="119" y="0"/>
+    <SubTexture name="yuanjian-Tou_M_Q_5_A_maozi" width="117" height="95" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

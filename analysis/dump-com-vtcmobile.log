@@ -1,0 +1,266 @@
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "status"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "status"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "load_apk"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "load_apk"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "unload_apk"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "unload_apk"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_app_info"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_app_info"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_android_manifest"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_android_manifest"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_main_activity_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_main_activity_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "list_classes"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "list_classes"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_main_application_classes_names"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_main_application_classes_names"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_class_source"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_class_source"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_class_summary"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_class_summary"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_smali_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_smali_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_fields_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_fields_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_inner_classes"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_inner_classes"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "resolve_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "resolve_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_methods_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_methods_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_body"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_body"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_smali"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_smali"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "search_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "search_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "search_classes_by_keyword"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "search_classes_by_keyword"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_method"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_method"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_field"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_field"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_strings"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_strings"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "list_resource_files"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "list_resource_files"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_resource_file"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_resource_file"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO io.modelcontextprotocol.kotlin.sdk.shared.Protocol - Starting transport
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.ServerSessionRegistry - Adding session: bdaa5df0-859c-4fe8-8808-18158fda103d
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.FeatureNotificationService - Subscribing session for notifications sessionId: bdaa5df0-859c-4fe8-8808-18158fda103d
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.SessionNotificationJob - Starting notification job from timestamp 1797566970110 for sessionId: bdaa5df0-859c-4fe8-8808-18158fda103d 
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.FeatureNotificationService - Subscribed session for notifications sessionId: bdaa5df0-859c-4fe8-8808-18158fda103d
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "load_apk"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "load_apk"
+[jhmcp] loading APK: /home/tk1ll3r/Thuong/BumBum/Bùm+Chíu_1.0.0_APKPure.apk (threads=1 resources=full)
+[DefaultDispatcher-worker-2] INFO jadx.api.JadxDecompiler - loading ...
+[DefaultDispatcher-worker-2] INFO jadx.core.dex.nodes.RootNode - Loaded classes: 4519, methods: 29976, instructions: 653599
+[jhmcp] loaded in 3629ms, classes=2625
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "list_classes"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "list_classes"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.AddIDActivity
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.AddPhoneActivity
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.AdvanceSecurityActivity
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.AuthenActivity
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.ComposeSupportActivity
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.CreateAccB4RemoveOpenIdAccActivity
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+dumped com.vtcmobile.gamesdk.FloatActivity
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.ListSupportChatActivity
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.PaymentActivity
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.QuickLoginUserUpdateActivity
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.R
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.RemoveOpenIdAccActivity
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.SDKBaseActivity
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.UnusedStub
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.UpdatePassActivity
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.UpdatePhoneActivity
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.UserInfoActivity
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnGetGameRatingListener
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnGetGameReminderListener
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnGetGameStateListener
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnGetUserBalanceListener
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnInviteFBListener
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnPublishFBFeedListener
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.OnUploadImageListener
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.callback.TransactionStatusCallback
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.common.ScoinAction
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.core.InstallReceiver
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+[jhmcp-decompile] WARN jadx.core.dex.trycatch.ExceptionHandler - No support yet for finding bottom block of try body with multipe inner trys
+dumped com.vtcmobile.gamesdk.core.ScoinGameSDK
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.core.ScoinGameSDKVersion
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.core.ScoinReceiver
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.models.NotificationModel
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.models.QuestModel
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.models.ScoinSession
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.models.ScoinTransResult
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.notification.GcmBroadcastReceiver
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.notification.GcmIntentService
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.BadgeView
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.CircularImageView
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.CustomProgressBar
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.FloatButton
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.IcsLinearLayout
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.PhotoImageView
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.RelativeTimeTextView
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.ScoinActionEditText
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.ScoinButton
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.ScoinCheckedTextView
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.ScoinEditText
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.ScoinSwipeRefreshLayout
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.ScoinTextView
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.TExpandableTextView
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.gamesdk.widgets.TabPageIndicator
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.genkihero.BuildConfig
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.genkihero.Manifest
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.vtcmobile.genkihero.R

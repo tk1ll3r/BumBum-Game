@@ -1,0 +1,13 @@
+{
+  "state": "LOADED",
+  "apk_path": "/home/tk1ll3r/Thuong/BumBum/Bùm+Chíu_1.0.0_APKPure.apk",
+  "class_count": 2625,
+  "raw_class_count": 2625,
+  "resource_count": 8415,
+  "load_duration_ms": 3564,
+  "loaded_at_epoch_ms": 1797566630301,
+  "decompile_timeout_ms": 90000,
+  "threads": 1,
+  "code_cache_size": 128,
+  "resources": "full"
+}

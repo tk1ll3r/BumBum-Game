@@ -1,0 +1,1291 @@
+<skeleton name="C4_G006" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="C4_G006">
+      <b name="C4_G006_f5" x="162.52" y="126.84" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0">
+        <d name="C4_G006_f5" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_f4" x="147.4" y="119.6" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1">
+        <d name="C4_G006_f4" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_f3" x="138.76" y="101.28" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2">
+        <d name="C4_G006_f3" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_f2" x="117.24" y="83.8" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3">
+        <d name="C4_G006_f2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_f1" x="107.96" y="56.4" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4">
+        <d name="C4_G006_f1" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_e4" x="129.04" y="117.96" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5">
+        <d name="C4_G006_e4" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_e3" x="139.4" y="98.4" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6">
+        <d name="C4_G006_e3" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_e2" x="122.04" y="82.32" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7">
+        <d name="C4_G006_e2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_e1" x="107" y="57.8" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8">
+        <d name="C4_G006_e1" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_d4" x="102" y="141.96" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9">
+        <d name="C4_G006_d4" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_d3" x="66.36" y="124.96" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10">
+        <d name="C4_G006_d3" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_d2" x="52.2" y="93.16" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11">
+        <d name="C4_G006_d2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_d1" x="69.16" y="66.8" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12">
+        <d name="C4_G006_d1" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_c4" x="129.56" y="147.4" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13">
+        <d name="C4_G006_c4" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_c3" x="115.96" y="128.76" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14">
+        <d name="C4_G006_c3" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_c2" x="115.16" y="93.2" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15">
+        <d name="C4_G006_c2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_c1" x="87.76" y="62.2" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16">
+        <d name="C4_G006_c1" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_b5" x="101.44" y="165.16" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17">
+        <d name="C4_G006_b5" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_b4" x="81.96" y="153.8" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18">
+        <d name="C4_G006_b4" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_b3" x="70.96" y="132.16" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19">
+        <d name="C4_G006_b3" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_b2" x="77.76" y="102.6" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20">
+        <d name="C4_G006_b2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_b1" x="78.96" y="63.4" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21">
+        <d name="C4_G006_b1" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_a4" x="57.96" y="147.8" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22">
+        <d name="C4_G006_a4" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_a3" x="45.16" y="128.36" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23">
+        <d name="C4_G006_a3" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_a2" x="51.96" y="96.36" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24">
+        <d name="C4_G006_a2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_a1" x="72.56" y="63.48" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25">
+        <d name="C4_G006_a1" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_tou" x="83.6" y="36.4" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26">
+        <d name="C4_G006_tou" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_yan1" x="83.2" y="20.36" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27">
+        <d name="C4_G006_yan1" pX="0" pY="0"/>
+        <d name="C4_G006_yan2" pX="0" pY="0"/>
+      </b>
+      <b name="C4_G006_zui" x="68.4" y="46.8" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28">
+        <d name="C4_G006_zui" pX="0" pY="0"/>
+        <d name="C4_G006_zui3" pX="0" pY="0"/>
+        <d name="C4_G006_zui2" pX="0" pY="0"/>
+      </b>
+      <b name="Eff_C4_G006_Daiji" x="67.96" y="46.48" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29">
+        <d name="Eff_C4_G006_Daiji" pX="0" pY="0"/>
+      </b>
+      <b name="deathpoint" x="78.4" y="159.6" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="30">
+        <d name="Eff_C4_G006_deathpoint" pX="0" pY="0"/>
+      </b>
+      <b name="talkpoint" x="80" y="14.72" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="31">
+        <d name="C1_G001_talkpoint" pX="0" pY="0"/>
+      </b>
+      <b name="Eff_Beiji" x="93.56" y="73.68" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="30">
+        <d name="C4_G006_Eff_Beiji" pX="0" pY="0"/>
+      </b>
+      <b name="shootpoint" x="3.2" y="52.32" kX="0" kY="0" cX="1.08" cY="0.96" pX="0" pY="0" z="32">
+        <d name="shootpoint" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="C4_G006">
+      <mov name="daiji" dr="43" to="6" drTW="43" lp="1" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="162.52" y="126.84" cocos2d_x="161" cocos2d_y="115" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0" dI="0" twE="0" dr="13"/>
+          <f x="152.68" y="130.96" cocos2d_x="153" cocos2d_y="120" kX="7.41" kY="6.35" cX="1.05" cY="0.97" pX="1.6" pY="12.16" z="0" dI="0" twE="0" dr="16"/>
+          <f x="146.88" y="128.2" cocos2d_x="151" cocos2d_y="116" kX="24.98" kY="30.1" cX="0.98" cY="1.04" pX="1.64" pY="12.16" z="0" dI="0" twE="0" dr="13"/>
+          <f x="162.52" y="126.84" cocos2d_x="161" cocos2d_y="115" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="147.4" y="119.6" cocos2d_x="145" cocos2d_y="117" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" twE="0" dr="13"/>
+          <f x="139.6" y="120.36" cocos2d_x="138" cocos2d_y="117" kX="15.17" kY="13.07" cX="1.04" cY="0.97" pX="2.92" pY="3.16" z="1" dI="0" twE="0" dr="16"/>
+          <f x="136.96" y="118.6" cocos2d_x="136" cocos2d_y="115" kX="15.98" kY="19.61" cX="0.96" cY="1.05" pX="3" pY="3.04" z="1" dI="0" twE="0" dr="13"/>
+          <f x="147.4" y="119.6" cocos2d_x="145" cocos2d_y="117" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="138.76" y="101.28" cocos2d_x="136" cocos2d_y="98" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" twE="0" dr="13"/>
+          <f x="134.2" y="106" cocos2d_x="131" cocos2d_y="103" kX="0.12" kY="0.11" cX="1.05" cY="0.97" pX="3.76" pY="3.68" z="2" dI="0" twE="0" dr="16"/>
+          <f x="132.36" y="98.88" cocos2d_x="130" cocos2d_y="95" kX="9.61" kY="11.9" cX="0.96" cY="1.06" pX="3.64" pY="3.68" z="2" dI="0" twE="0" dr="13"/>
+          <f x="138.76" y="101.28" cocos2d_x="136" cocos2d_y="98" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="117.24" y="83.8" cocos2d_x="114" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3" dI="0" twE="0" dr="13"/>
+          <f x="118.52" y="83.64" cocos2d_x="116" cocos2d_y="80" kX="18.9" kY="16.33" cX="1.04" cY="0.98" pX="3.76" pY="2.76" z="3" dI="0" twE="0" dr="16"/>
+          <f x="116.84" y="75.04" cocos2d_x="114" cocos2d_y="72" kX="13.23" kY="16.3" cX="0.96" cY="1.06" pX="3.76" pY="2.64" z="3" dI="0" twE="0" dr="13"/>
+          <f x="117.24" y="83.8" cocos2d_x="114" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="107.96" y="56.4" cocos2d_x="102" cocos2d_y="54" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4" dI="0" twE="0" dr="13"/>
+          <f x="120.48" y="55.64" cocos2d_x="116" cocos2d_y="51" kX="23.92" kY="20.79" cX="1.04" cY="0.98" pX="6" pY="3.04" z="4" dI="0" twE="0" dr="16"/>
+          <f x="111.76" y="44.8" cocos2d_x="107" cocos2d_y="41" kX="7.16" kY="8.88" cX="0.95" cY="1.06" pX="5.96" pY="2.96" z="4" dI="0" twE="0" dr="13"/>
+          <f x="107.96" y="56.4" cocos2d_x="102" cocos2d_y="54" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="129.04" y="117.96" cocos2d_x="106" cocos2d_y="106" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" twE="0" dr="13"/>
+          <f x="126.44" y="126" cocos2d_x="100" cocos2d_y="120" kX="-14.65" kY="-12.61" cX="1.04" cY="0.97" pX="23.4" pY="12.32" z="5" dI="0" twE="0" dr="16"/>
+          <f x="135.36" y="108.8" cocos2d_x="112" cocos2d_y="99" kX="-5.15" kY="-6.4" cX="0.95" cY="1.06" pX="23.48" pY="12.48" z="5" dI="0" twE="0" dr="13"/>
+          <f x="129.04" y="117.96" cocos2d_x="106" cocos2d_y="106" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="139.4" y="98.4" cocos2d_x="122" cocos2d_y="95" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6" dI="0" twE="0" dr="13"/>
+          <f x="135.84" y="109.4" cocos2d_x="118" cocos2d_y="105" kX="3.14" kY="2.69" cX="1.05" cY="0.97" pX="17.56" pY="4.08" z="6" dI="0" twE="0" dr="16"/>
+          <f x="141.48" y="86.92" cocos2d_x="125" cocos2d_y="86" kX="-7.41" kY="-9.19" cX="0.95" cY="1.06" pX="17.64" pY="4" z="6" dI="0" twE="0" dr="13"/>
+          <f x="139.4" y="98.4" cocos2d_x="122" cocos2d_y="95" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="122.04" y="82.32" cocos2d_x="119" cocos2d_y="80" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" twE="0" dr="13"/>
+          <f x="121.92" y="90.64" cocos2d_x="119" cocos2d_y="88" kX="13.06" kY="11.23" cX="1.04" cY="0.97" pX="3.72" pY="2.92" z="7" dI="0" twE="0" dr="16"/>
+          <f x="122.08" y="72.48" cocos2d_x="119" cocos2d_y="71" kX="-10.07" kY="-12.46" cX="0.96" cY="1.06" pX="3.68" pY="2.88" z="7" dI="0" twE="0" dr="13"/>
+          <f x="122.04" y="82.32" cocos2d_x="119" cocos2d_y="80" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="107" y="57.8" cocos2d_x="102" cocos2d_y="55" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8" dI="0" twE="0" dr="13"/>
+          <f x="108.44" y="65.2" cocos2d_x="104" cocos2d_y="62" kX="7.79" kY="6.68" cX="1.05" cY="0.97" pX="5.44" pY="3.4" z="8" dI="0" twE="0" dr="16"/>
+          <f x="103.68" y="51.28" cocos2d_x="98" cocos2d_y="50" kX="-12.08" kY="-14.91" cX="0.96" cY="1.06" pX="5.4" pY="3.4" z="8" dI="0" twE="0" dr="13"/>
+          <f x="107" y="57.8" cocos2d_x="102" cocos2d_y="55" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="102" y="141.96" cocos2d_x="98" cocos2d_y="139" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" twE="0" dr="13"/>
+          <f x="85.8" y="142.16" cocos2d_x="83" cocos2d_y="138" kX="14.79" kY="12.74" cX="1.04" cY="0.97" pX="4.16" pY="3.4" z="9" dI="0" twE="0" dr="16"/>
+          <f x="103.2" y="129.04" cocos2d_x="99" cocos2d_y="127" kX="-11.43" kY="-14.12" cX="0.96" cY="1.06" pX="4.2" pY="3.32" z="9" dI="0" twE="0" dr="13"/>
+          <f x="102" y="141.96" cocos2d_x="98" cocos2d_y="139" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="66.36" y="124.96" cocos2d_x="63" cocos2d_y="122" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10" dI="0" twE="0" dr="13"/>
+          <f x="49.56" y="127.16" cocos2d_x="46" cocos2d_y="125" kX="-0.01" kY="-0.01" cX="1.05" cY="0.97" pX="4.12" pY="3.04" z="10" dI="0" twE="0" dr="16"/>
+          <f x="67.32" y="114.16" cocos2d_x="64" cocos2d_y="112" kX="-5.6" kY="-6.95" cX="0.95" cY="1.06" pX="3.96" pY="3.04" z="10" dI="0" twE="0" dr="13"/>
+          <f x="66.36" y="124.96" cocos2d_x="63" cocos2d_y="122" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="52.2" y="93.16" cocos2d_x="47" cocos2d_y="91" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11" dI="0" twE="0" dr="13"/>
+          <f x="36.68" y="94.44" cocos2d_x="31" cocos2d_y="92" kX="3.79" kY="3.24" cX="1.05" cY="0.97" pX="6.12" pY="2.88" z="11" dI="0" twE="0" dr="16"/>
+          <f x="47.2" y="84.56" cocos2d_x="42" cocos2d_y="83" kX="-11.18" kY="-13.81" cX="0.96" cY="1.06" pX="5.92" pY="3.04" z="11" dI="0" twE="0" dr="13"/>
+          <f x="52.2" y="93.16" cocos2d_x="47" cocos2d_y="91" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="69.16" y="66.8" cocos2d_x="47" cocos2d_y="65" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12" dI="0" twE="0" dr="13"/>
+          <f x="60.04" y="69.96" cocos2d_x="37" cocos2d_y="65" kX="11.53" kY="9.91" cX="1.04" cY="0.97" pX="22.72" pY="1.92" z="12" dI="0" twE="0" dr="16"/>
+          <f x="64.36" y="54.12" cocos2d_x="43" cocos2d_y="52" kX="0.88" kY="1.1" cX="0.95" cY="1.06" pX="22.76" pY="1.92" z="12" dI="0" twE="0" dr="13"/>
+          <f x="69.16" y="66.8" cocos2d_x="47" cocos2d_y="65" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="129.56" y="147.4" cocos2d_x="115" cocos2d_y="142" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13" dI="0" twE="0" dr="13"/>
+          <f x="113.88" y="152.16" cocos2d_x="98" cocos2d_y="152" kX="-20.1" kY="-17.39" cX="1.04" cY="0.98" pX="14.84" pY="5.4" z="13" dI="0" twE="0" dr="16"/>
+          <f x="113.36" y="152.24" cocos2d_x="104" cocos2d_y="140" kX="28.32" kY="33.84" cX="0.98" cY="1.03" pX="14.8" pY="5.4" z="13" dI="0" twE="0" dr="13"/>
+          <f x="129.56" y="147.4" cocos2d_x="115" cocos2d_y="142" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="115.96" y="128.76" cocos2d_x="111" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14" dI="0" twE="0" dr="13"/>
+          <f x="98.76" y="134.76" cocos2d_x="94" cocos2d_y="131" kX="-2.62" kY="-2.24" cX="1.05" cY="0.97" pX="5.16" pY="4.6" z="14" dI="0" twE="0" dr="16"/>
+          <f x="102.36" y="129.04" cocos2d_x="99" cocos2d_y="124" kX="6.28" kY="7.79" cX="0.95" cY="1.06" pX="5.16" pY="4.56" z="14" dI="0" twE="0" dr="13"/>
+          <f x="115.96" y="128.76" cocos2d_x="111" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="115.16" y="93.2" cocos2d_x="110" cocos2d_y="90" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" twE="0" dr="13"/>
+          <f x="110.24" y="100.44" cocos2d_x="107" cocos2d_y="96" kX="20.94" kY="18.13" cX="1.04" cY="0.98" pX="5.48" pY="3.48" z="15" dI="0" twE="0" dr="16"/>
+          <f x="109.76" y="89.32" cocos2d_x="106" cocos2d_y="85" kX="12.38" kY="15.27" cX="0.96" cY="1.06" pX="5.32" pY="3.36" z="15" dI="0" twE="0" dr="13"/>
+          <f x="115.16" y="93.2" cocos2d_x="110" cocos2d_y="90" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="87.76" y="62.2" cocos2d_x="83" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16" dI="0" twE="0" dr="13"/>
+          <f x="87.76" y="66.08" cocos2d_x="83" cocos2d_y="64" kX="11.9" kY="10.23" cX="1.04" cY="0.97" pX="5.48" pY="1.84" z="16" dI="0" twE="0" dr="16"/>
+          <f x="86.4" y="53.6" cocos2d_x="82" cocos2d_y="52" kX="5.4" kY="6.71" cX="0.95" cY="1.06" pX="5.4" pY="1.8" z="16" dI="0" twE="0" dr="13"/>
+          <f x="87.76" y="62.2" cocos2d_x="83" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="101.44" y="165.16" cocos2d_x="97" cocos2d_y="158" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17" dI="0" twE="0" dr="13"/>
+          <f x="109.64" y="166.12" cocos2d_x="103" cocos2d_y="161" kX="-17.49" kY="-15.09" cX="1.04" cY="0.98" pX="4.84" pY="7.6" z="17" dI="0" twE="0" dr="16"/>
+          <f x="92.28" y="161.72" cocos2d_x="91" cocos2d_y="153" kX="16.03" kY="19.67" cX="0.96" cY="1.05" pX="4.92" pY="7.56" z="17" dI="0" twE="0" dr="13"/>
+          <f x="101.44" y="165.16" cocos2d_x="97" cocos2d_y="158" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="81.96" y="153.8" cocos2d_x="78" cocos2d_y="151" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18" dI="0" twE="0" dr="13"/>
+          <f x="87.8" y="156.08" cocos2d_x="84" cocos2d_y="154" kX="-3.79" kY="-3.25" cX="1.05" cY="0.97" pX="4.28" pY="3.04" z="18" dI="0" twE="0" dr="16"/>
+          <f x="76.4" y="146.92" cocos2d_x="73" cocos2d_y="143" kX="9.46" kY="11.72" cX="0.96" cY="1.06" pX="4.16" pY="3.04" z="18" dI="0" twE="0" dr="13"/>
+          <f x="81.96" y="153.8" cocos2d_x="78" cocos2d_y="151" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="70.96" y="132.16" cocos2d_x="66" cocos2d_y="130" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19" dI="0" twE="0" dr="13"/>
+          <f x="73.4" y="135.12" cocos2d_x="68" cocos2d_y="134" kX="-4.4" kY="-3.77" cX="1.05" cY="0.97" pX="5.28" pY="2.2" z="19" dI="0" twE="0" dr="16"/>
+          <f x="68.6" y="123.56" cocos2d_x="64" cocos2d_y="121" kX="5.87" kY="7.29" cX="0.95" cY="1.06" pX="5.4" pY="2.16" z="19" dI="0" twE="0" dr="13"/>
+          <f x="70.96" y="132.16" cocos2d_x="66" cocos2d_y="130" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="77.76" y="102.6" cocos2d_x="64" cocos2d_y="100" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" twE="0" dr="13"/>
+          <f x="81.72" y="106.72" cocos2d_x="68" cocos2d_y="104" kX="1.32" kY="1.13" cX="1.05" cY="0.97" pX="13.96" pY="2.64" z="20" dI="0" twE="0" dr="16"/>
+          <f x="77" y="92.24" cocos2d_x="64" cocos2d_y="89" kX="4.51" kY="5.6" cX="0.95" cY="1.06" pX="14" pY="2.68" z="20" dI="0" twE="0" dr="13"/>
+          <f x="77.76" y="102.6" cocos2d_x="64" cocos2d_y="100" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="78.96" y="63.4" cocos2d_x="70" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21" dI="0" twE="0" dr="13"/>
+          <f x="76.04" y="69.44" cocos2d_x="66" cocos2d_y="69" kX="-9.69" kY="-8.32" cX="1.05" cY="0.97" pX="9.4" pY="2.68" z="21" dI="0" twE="0" dr="16"/>
+          <f x="82" y="53.36" cocos2d_x="74" cocos2d_y="50" kX="6.75" kY="8.37" cX="0.95" cY="1.06" pX="9.32" pY="2.52" z="21" dI="0" twE="0" dr="13"/>
+          <f x="78.96" y="63.4" cocos2d_x="70" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="57.96" y="147.8" cocos2d_x="44" cocos2d_y="144" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22" dI="0" twE="0" dr="13"/>
+          <f x="47.08" y="145.72" cocos2d_x="33" cocos2d_y="141" kX="7.81" kY="6.7" cX="1.05" cY="0.97" pX="14.8" pY="3.88" z="22" dI="0" twE="0" dr="16"/>
+          <f x="50.44" y="143.32" cocos2d_x="37" cocos2d_y="140" kX="-1.49" kY="-1.85" cX="0.95" cY="1.06" pX="14.76" pY="3.96" z="22" dI="0" twE="0" dr="13"/>
+          <f x="57.96" y="147.8" cocos2d_x="44" cocos2d_y="144" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="45.16" y="128.36" cocos2d_x="41" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23" dI="0" twE="0" dr="13"/>
+          <f x="33.4" y="126.92" cocos2d_x="29" cocos2d_y="123" kX="-0.28" kY="-0.24" cX="1.05" cY="0.97" pX="4.76" pY="4.08" z="23" dI="0" twE="0" dr="16"/>
+          <f x="41.8" y="120.88" cocos2d_x="38" cocos2d_y="116" kX="9.65" kY="11.95" cX="0.96" cY="1.06" pX="4.84" pY="4" z="23" dI="0" twE="0" dr="13"/>
+          <f x="45.16" y="128.36" cocos2d_x="41" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="51.96" y="96.36" cocos2d_x="38" cocos2d_y="94" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24" dI="0" twE="0" dr="13"/>
+          <f x="47.96" y="96.8" cocos2d_x="35" cocos2d_y="91" kX="15.24" kY="13.12" cX="1.04" cY="0.97" pX="14.08" pY="3.28" z="24" dI="0" twE="0" dr="16"/>
+          <f x="50.44" y="86.92" cocos2d_x="38" cocos2d_y="83" kX="4.12" kY="5.12" cX="0.95" cY="1.06" pX="14" pY="3.16" z="24" dI="0" twE="0" dr="13"/>
+          <f x="51.96" y="96.36" cocos2d_x="38" cocos2d_y="94" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="72.56" y="63.48" cocos2d_x="47" cocos2d_y="62" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25" dI="0" twE="0" dr="13"/>
+          <f x="72.16" y="68.44" cocos2d_x="46" cocos2d_y="63" kX="8.52" kY="7.31" cX="1.05" cY="0.97" pX="26.4" pY="2.36" z="25" dI="0" twE="0" dr="16"/>
+          <f x="71.24" y="53.88" cocos2d_x="47" cocos2d_y="50" kX="2.96" kY="3.69" cX="0.95" cY="1.06" pX="26.4" pY="2.32" z="25" dI="0" twE="0" dr="13"/>
+          <f x="72.56" y="63.48" cocos2d_x="47" cocos2d_y="62" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="83.6" y="36.4" cocos2d_x="32" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" twE="0" dr="13"/>
+          <f x="83.6" y="45.6" cocos2d_x="30" cocos2d_y="12" kX="-3" kY="-3" cX="1" cY="1" pX="52.4" pY="36.36" z="26" dI="0" twE="0" dr="16"/>
+          <f x="83.6" y="29.2" cocos2d_x="32" cocos2d_y="-7" kX="0.03" kY="0.03" cX="1" cY="1" pX="52.36" pY="36.4" z="26" dI="0" twE="0" dr="13"/>
+          <f x="83.6" y="36.4" cocos2d_x="32" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="83.2" y="20.36" cocos2d_x="48" cocos2d_y="2" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" twE="0" dr="13"/>
+          <f x="82.36" y="29.6" cocos2d_x="46" cocos2d_y="14" kX="-3" kY="-3" cX="1" cY="1" pX="35.6" pY="18.36" z="27" dI="0" twE="0" dr="16"/>
+          <f x="83.2" y="13.16" cocos2d_x="48" cocos2d_y="-5" kX="0.03" kY="0.03" cX="1" cY="1" pX="35.6" pY="18.44" z="27" dI="0" twE="0" dr="13"/>
+          <f x="83.2" y="20.36" cocos2d_x="48" cocos2d_y="2" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="68.4" y="46.8" cocos2d_x="60" cocos2d_y="42" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" twE="0" dr="13"/>
+          <f x="68.96" y="56.76" cocos2d_x="59" cocos2d_y="52" kX="-3" kY="-3" cX="1.09" cY="1.09" pX="9.28" pY="5.6" z="28" dI="0" twE="0" dr="16"/>
+          <f x="68.4" y="39.6" cocos2d_x="60" cocos2d_y="35" kX="0.03" kY="0.03" cX="0.93" cY="0.93" pX="9.28" pY="5.6" z="28" dI="0" twE="0" dr="13"/>
+          <f x="68.4" y="46.8" cocos2d_x="60" cocos2d_y="42" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" dr="1"/>
+        </b>
+        <b name="Eff_C4_G006_Daiji" sc="1" dl="0">
+          <f x="67.96" y="46.48" cocos2d_x="68" cocos2d_y="47" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="13"/>
+          <f x="67.96" y="56.08" cocos2d_x="68" cocos2d_y="57" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="16"/>
+          <f x="67.96" y="39.28" cocos2d_x="68" cocos2d_y="40" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="13"/>
+          <f x="67.96" y="46.48" cocos2d_x="68" cocos2d_y="47" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="1"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="30" dI="0" dr="43"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="31" dI="0" dr="43"/>
+        </b>
+      </mov>
+      <mov name="walk" dr="27" to="6" drTW="27" lp="1" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="158.64" y="121.36" cocos2d_x="156" cocos2d_y="110" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="1.6" pY="12.28" z="0" dI="0" twE="0" dr="15"/>
+          <f x="154.32" y="99.92" cocos2d_x="148" cocos2d_y="90" kX="-24.27" kY="-20.25" cX="1.05" cY="0.98" pX="1.64" pY="12.16" z="0" dI="0" twE="0" dr="11"/>
+          <f x="158.64" y="121.36" cocos2d_x="156" cocos2d_y="110" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="1.6" pY="12.28" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="142.68" y="116.2" cocos2d_x="140" cocos2d_y="114" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="3.04" pY="2.92" z="1" dI="0" twE="0" dr="15"/>
+          <f x="136.92" y="97.76" cocos2d_x="133" cocos2d_y="96" kX="-21.03" kY="-17.47" cX="1.05" cY="0.97" pX="3" pY="3" z="1" dI="0" twE="0" dr="11"/>
+          <f x="142.68" y="116.2" cocos2d_x="140" cocos2d_y="114" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="3.04" pY="2.92" z="1" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="131.56" y="99.28" cocos2d_x="128" cocos2d_y="97" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" twE="0" dr="15"/>
+          <f x="123.44" y="80.12" cocos2d_x="119" cocos2d_y="78" kX="-8.79" kY="-7.21" cX="1.06" cY="0.96" pX="3.68" pY="3.68" z="2" dI="0" twE="0" dr="11"/>
+          <f x="131.56" y="99.28" cocos2d_x="128" cocos2d_y="97" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="107.84" y="85" cocos2d_x="104" cocos2d_y="83" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="3.84" pY="2.68" z="3" dI="0" twE="0" dr="15"/>
+          <f x="96.52" y="68.88" cocos2d_x="92" cocos2d_y="68" kX="-16.4" kY="-13.54" cX="1.06" cY="0.97" pX="3.84" pY="2.6" z="3" dI="0" twE="0" dr="11"/>
+          <f x="107.84" y="85" cocos2d_x="104" cocos2d_y="83" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="3.84" pY="2.68" z="3" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="94.8" y="59.12" cocos2d_x="89" cocos2d_y="57" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="5.92" pY="2.96" z="4" dI="0" twE="0" dr="15"/>
+          <f x="87.28" y="41.12" cocos2d_x="82" cocos2d_y="38" kX="2.46" kY="2.01" cX="1.06" cY="0.96" pX="5.88" pY="3" z="4" dI="0" twE="0" dr="11"/>
+          <f x="94.8" y="59.12" cocos2d_x="89" cocos2d_y="57" kX="-7.97" kY="-7.97" cX="1" cY="1" pX="5.92" pY="2.96" z="4" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="131.68" y="113.84" cocos2d_x="106" cocos2d_y="109" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" twE="0" dr="15"/>
+          <f x="129.28" y="92.96" cocos2d_x="104" cocos2d_y="83" kX="-3.32" kY="-2.71" cX="1.06" cY="0.96" pX="23.6" pY="12.36" z="5" dI="0" twE="0" dr="11"/>
+          <f x="131.68" y="113.84" cocos2d_x="106" cocos2d_y="109" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="136.4" y="92.24" cocos2d_x="119" cocos2d_y="94" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="17.56" pY="3.96" z="6" dI="0" twE="0" dr="15"/>
+          <f x="136.2" y="70.28" cocos2d_x="118" cocos2d_y="72" kX="-17.03" kY="-14.07" cX="1.06" cY="0.97" pX="17.56" pY="3.96" z="6" dI="0" twE="0" dr="11"/>
+          <f x="136.4" y="92.24" cocos2d_x="119" cocos2d_y="94" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="17.56" pY="3.96" z="6" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="115.4" y="81.4" cocos2d_x="112" cocos2d_y="80" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" twE="0" dr="15"/>
+          <f x="113.68" y="58.88" cocos2d_x="110" cocos2d_y="58" kX="-17.03" kY="-14.07" cX="1.06" cY="0.97" pX="3.72" pY="2.88" z="7" dI="0" twE="0" dr="11"/>
+          <f x="115.4" y="81.4" cocos2d_x="112" cocos2d_y="80" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="94.36" y="61.76" cocos2d_x="89" cocos2d_y="60" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="5.4" pY="3.36" z="8" dI="0" twE="0" dr="15"/>
+          <f x="86.84" y="43.68" cocos2d_x="81" cocos2d_y="43" kX="-25.59" kY="-21.41" cX="1.05" cY="0.98" pX="5.44" pY="3.4" z="8" dI="0" twE="0" dr="11"/>
+          <f x="94.36" y="61.76" cocos2d_x="89" cocos2d_y="60" kX="-15.49" kY="-15.49" cX="1" cY="1" pX="5.4" pY="3.36" z="8" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="107.52" y="141.32" cocos2d_x="103" cocos2d_y="139" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="4.24" pY="3.24" z="9" dI="0" twE="0" dr="15"/>
+          <f x="89.32" y="121.84" cocos2d_x="86" cocos2d_y="118" kX="17.27" kY="14.28" cX="1.06" cY="0.97" pX="4.28" pY="3.2" z="9" dI="0" twE="0" dr="11"/>
+          <f x="107.52" y="141.32" cocos2d_x="103" cocos2d_y="139" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="4.24" pY="3.24" z="9" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="69.48" y="130.76" cocos2d_x="66" cocos2d_y="129" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="3.96" pY="2.96" z="10" dI="0" twE="0" dr="15"/>
+          <f x="50.32" y="108.16" cocos2d_x="46" cocos2d_y="106" kX="-3.82" kY="-3.13" cX="1.06" cY="0.96" pX="3.96" pY="3" z="10" dI="0" twE="0" dr="11"/>
+          <f x="69.48" y="130.76" cocos2d_x="66" cocos2d_y="129" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="3.96" pY="2.96" z="10" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="50" y="101.92" cocos2d_x="44" cocos2d_y="100" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="5.92" pY="3.08" z="11" dI="0" twE="0" dr="15"/>
+          <f x="31.08" y="79.08" cocos2d_x="25" cocos2d_y="77" kX="-7.68" kY="-6.29" cX="1.06" cY="0.96" pX="5.92" pY="3.04" z="11" dI="0" twE="0" dr="11"/>
+          <f x="50" y="101.92" cocos2d_x="44" cocos2d_y="100" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="5.92" pY="3.08" z="11" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="62.2" y="73" cocos2d_x="40" cocos2d_y="75" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="22.88" pY="1.96" z="12" dI="0" twE="0" dr="15"/>
+          <f x="49.6" y="52.36" cocos2d_x="26" cocos2d_y="51" kX="-0.56" kY="-0.46" cX="1.06" cY="0.96" pX="22.88" pY="1.88" z="12" dI="0" twE="0" dr="11"/>
+          <f x="62.2" y="73" cocos2d_x="40" cocos2d_y="75" kX="-9.94" kY="-9.94" cX="1" cY="1" pX="22.88" pY="1.96" z="12" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="132.92" y="144.4" cocos2d_x="118" cocos2d_y="142" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="14.84" pY="5.48" z="13" dI="0" twE="0" dr="15"/>
+          <f x="123.8" y="120.04" cocos2d_x="108" cocos2d_y="117" kX="-9.59" kY="-7.87" cX="1.06" cY="0.96" pX="14.8" pY="5.44" z="13" dI="0" twE="0" dr="11"/>
+          <f x="132.92" y="144.4" cocos2d_x="118" cocos2d_y="142" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="14.84" pY="5.48" z="13" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="116.64" y="128.04" cocos2d_x="111" cocos2d_y="125" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="5.2" pY="4.68" z="14" dI="0" twE="0" dr="15"/>
+          <f x="105.2" y="106.04" cocos2d_x="99" cocos2d_y="104" kX="-16.71" kY="-13.81" cX="1.06" cY="0.97" pX="5.2" pY="4.6" z="14" dI="0" twE="0" dr="11"/>
+          <f x="116.64" y="128.04" cocos2d_x="111" cocos2d_y="125" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="5.2" pY="4.68" z="14" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="110.44" y="93" cocos2d_x="105" cocos2d_y="91" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" twE="0" dr="15"/>
+          <f x="109.48" y="70.84" cocos2d_x="105" cocos2d_y="67" kX="8.85" kY="7.26" cX="1.06" cY="0.96" pX="5.4" pY="3.44" z="15" dI="0" twE="0" dr="11"/>
+          <f x="110.44" y="93" cocos2d_x="105" cocos2d_y="91" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="78.72" y="66.44" cocos2d_x="74" cocos2d_y="66" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="5.44" pY="1.76" z="16" dI="0" twE="0" dr="15"/>
+          <f x="70.24" y="48.16" cocos2d_x="65" cocos2d_y="49" kX="-19.37" kY="-16.05" cX="1.05" cY="0.97" pX="5.44" pY="1.8" z="16" dI="0" twE="0" dr="11"/>
+          <f x="78.72" y="66.44" cocos2d_x="74" cocos2d_y="66" kX="-8.69" kY="-8.69" cX="1" cY="1" pX="5.44" pY="1.76" z="16" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="110.28" y="163.32" cocos2d_x="105" cocos2d_y="157" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="4.84" pY="7.52" z="17" dI="0" twE="0" dr="15"/>
+          <f x="118.64" y="133.84" cocos2d_x="110" cocos2d_y="132" kX="-43.25" kY="-37.6" cX="1.02" cY="1.01" pX="4.88" pY="7.52" z="17" dI="0" twE="0" dr="11"/>
+          <f x="110.28" y="163.32" cocos2d_x="105" cocos2d_y="157" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="4.84" pY="7.52" z="17" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="89.08" y="155.72" cocos2d_x="85" cocos2d_y="154" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="4.2" pY="3.08" z="18" dI="0" twE="0" dr="15"/>
+          <f x="92.92" y="131.52" cocos2d_x="88" cocos2d_y="131" kX="-25.05" kY="-20.94" cX="1.05" cY="0.98" pX="4.16" pY="3.04" z="18" dI="0" twE="0" dr="11"/>
+          <f x="89.08" y="155.72" cocos2d_x="85" cocos2d_y="154" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="4.2" pY="3.08" z="18" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="74.48" y="136.36" cocos2d_x="69" cocos2d_y="136" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="5.48" pY="2.16" z="19" dI="0" twE="0" dr="15"/>
+          <f x="77.2" y="115.6" cocos2d_x="72" cocos2d_y="115" kX="-15.95" kY="-13.16" cX="1.06" cY="0.97" pX="5.44" pY="2.16" z="19" dI="0" twE="0" dr="11"/>
+          <f x="74.48" y="136.36" cocos2d_x="69" cocos2d_y="136" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="5.48" pY="2.16" z="19" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="75.92" y="106.04" cocos2d_x="62" cocos2d_y="106" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="14.04" pY="2.6" z="20" dI="0" twE="0" dr="15"/>
+          <f x="80.84" y="84.88" cocos2d_x="66" cocos2d_y="84" kX="-6.54" kY="-5.36" cX="1.06" cY="0.96" pX="13.96" pY="2.56" z="20" dI="0" twE="0" dr="11"/>
+          <f x="75.92" y="106.04" cocos2d_x="62" cocos2d_y="106" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="14.04" pY="2.6" z="20" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="70.12" y="67.24" cocos2d_x="61" cocos2d_y="67" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="9.44" pY="2.56" z="21" dI="0" twE="0" dr="15"/>
+          <f x="61.72" y="49.08" cocos2d_x="52" cocos2d_y="52" kX="-29.73" kY="-25.06" cX="1.04" cY="0.98" pX="9.32" pY="2.52" z="21" dI="0" twE="0" dr="11"/>
+          <f x="70.12" y="67.24" cocos2d_x="61" cocos2d_y="67" kX="-10.19" kY="-10.19" cX="1" cY="1" pX="9.44" pY="2.56" z="21" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="76.56" y="151.88" cocos2d_x="62" cocos2d_y="154" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="14.88" pY="4" z="22" dI="0" twE="0" dr="15"/>
+          <f x="54.28" y="128.28" cocos2d_x="39" cocos2d_y="131" kX="-26.43" kY="-22.14" cX="1.05" cY="0.98" pX="14.64" pY="3.96" z="22" dI="0" twE="0" dr="11"/>
+          <f x="76.56" y="151.88" cocos2d_x="62" cocos2d_y="154" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="14.88" pY="4" z="22" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="57.92" y="137.88" cocos2d_x="53" cocos2d_y="136" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="4.8" pY="3.88" z="23" dI="0" twE="0" dr="15"/>
+          <f x="39.2" y="111.24" cocos2d_x="34" cocos2d_y="109" kX="-6.1" kY="-5" cX="1.06" cY="0.96" pX="4.84" pY="3.84" z="23" dI="0" twE="0" dr="11"/>
+          <f x="57.92" y="137.88" cocos2d_x="53" cocos2d_y="136" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="4.8" pY="3.88" z="23" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="53.52" y="105.48" cocos2d_x="40" cocos2d_y="108" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="14.04" pY="3.16" z="24" dI="0" twE="0" dr="15"/>
+          <f x="39.96" y="79.24" cocos2d_x="25" cocos2d_y="79" kX="-11.59" kY="-9.53" cX="1.06" cY="0.97" pX="14.08" pY="3.28" z="24" dI="0" twE="0" dr="11"/>
+          <f x="53.52" y="105.48" cocos2d_x="40" cocos2d_y="108" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="14.04" pY="3.16" z="24" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="61.8" y="67.64" cocos2d_x="37" cocos2d_y="75" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="26.4" pY="2.44" z="25" dI="0" twE="0" dr="15"/>
+          <f x="57.48" y="49" cocos2d_x="30" cocos2d_y="49" kX="-5.82" kY="-4.77" cX="1.06" cY="0.96" pX="26.36" pY="2.52" z="25" dI="0" twE="0" dr="11"/>
+          <f x="61.8" y="67.64" cocos2d_x="37" cocos2d_y="75" kX="-19.71" kY="-19.71" cX="1" cY="1" pX="26.4" pY="2.44" z="25" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="73.88" y="40" cocos2d_x="18" cocos2d_y="10" kX="-6.74" kY="-6.74" cX="1" cY="1" pX="52.4" pY="36.44" z="26" dI="0" twE="0" dr="15"/>
+          <f x="67.08" y="24" cocos2d_x="9" cocos2d_y="-1" kX="-10.96" kY="-10.96" cX="1" cY="1" pX="52.36" pY="36.44" z="26" dI="0" twE="0" dr="11"/>
+          <f x="73.88" y="40" cocos2d_x="18" cocos2d_y="10" kX="-6.74" kY="-6.74" cX="1" cY="1" pX="52.4" pY="36.44" z="26" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="71.6" y="24.08" cocos2d_x="35" cocos2d_y="10" kX="-6.74" kY="-6.74" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" twE="0" dr="15"/>
+          <f x="63.64" y="8.32" cocos2d_x="26" cocos2d_y="-2" kX="-10.96" kY="-10.96" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" twE="0" dr="11"/>
+          <f x="71.6" y="24.08" cocos2d_x="35" cocos2d_y="10" kX="-6.74" kY="-6.74" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="59.96" y="52.08" cocos2d_x="51" cocos2d_y="48" kX="-6.74" kY="-6.74" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" twE="0" dr="15"/>
+          <f x="54.08" y="37.08" cocos2d_x="45" cocos2d_y="34" kX="-10.96" kY="-10.96" cX="1" cY="1" pX="9.12" pY="5.6" z="28" dI="0" twE="0" dr="11"/>
+          <f x="59.96" y="52.08" cocos2d_x="51" cocos2d_y="48" kX="-6.74" kY="-6.74" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" dr="1"/>
+        </b>
+        <b name="Eff_C4_G006_Daiji" sc="1" dl="0">
+          <f x="59.16" y="52.08" cocos2d_x="60" cocos2d_y="53" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="15"/>
+          <f x="53.56" y="36.88" cocos2d_x="54" cocos2d_y="37" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="11"/>
+          <f x="59.16" y="52.08" cocos2d_x="60" cocos2d_y="53" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="1"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" dr="77"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="1" dI="0" dr="77"/>
+        </b>
+      </mov>
+      <mov name="beiji" dr="10" to="6" drTW="10" lp="0" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="164.6" y="134.32" cocos2d_x="167" cocos2d_y="123" kX="17.46" kY="17.46" cX="1" cY="1" pX="1.56" pY="12.16" z="0" dI="0" twE="0" dr="2"/>
+          <f x="148.28" y="134.96" cocos2d_x="155" cocos2d_y="124" kX="34.86" kY="36.34" cX="0.99" cY="1.03" pX="1.68" pY="12.24" z="0" dI="0" twE="0" dr="2"/>
+          <f x="131.88" y="135.48" cocos2d_x="142" cocos2d_y="127" kX="52.43" kY="55.27" cX="0.97" cY="1.06" pX="1.56" pY="12.24" z="0" dI="0" twE="0" dr="2"/>
+          <f x="145.04" y="131.8" cocos2d_x="150" cocos2d_y="121" kX="29.85" kY="31.57" cX="0.98" cY="1.03" pX="1.6" pY="12.24" z="0" dI="0" twE="0" dr="3"/>
+          <f x="162.52" y="126.84" cocos2d_x="161" cocos2d_y="115" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="152.4" y="122.84" cocos2d_x="151" cocos2d_y="120" kX="17.46" kY="17.46" cX="1" cY="1" pX="2.96" pY="2.92" z="1" dI="0" twE="0" dr="2"/>
+          <f x="141.24" y="121.36" cocos2d_x="141" cocos2d_y="118" kX="35.35" kY="36.86" cX="0.99" cY="1.03" pX="2.96" pY="2.96" z="1" dI="0" twE="0" dr="2"/>
+          <f x="130.48" y="119.36" cocos2d_x="132" cocos2d_y="116" kX="53.35" kY="56.34" cX="0.97" cY="1.06" pX="2.92" pY="3" z="1" dI="0" twE="0" dr="2"/>
+          <f x="137.72" y="119.44" cocos2d_x="137" cocos2d_y="116" kX="30.36" kY="32.1" cX="0.98" cY="1.03" pX="2.96" pY="2.92" z="1" dI="0" twE="0" dr="3"/>
+          <f x="147.4" y="119.6" cocos2d_x="145" cocos2d_y="117" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="149.56" y="102.8" cocos2d_x="148" cocos2d_y="99" kX="17.46" kY="17.46" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" twE="0" dr="2"/>
+          <f x="145.24" y="103.24" cocos2d_x="145" cocos2d_y="99" kX="33.33" kY="34.36" cX="0.98" cY="1.03" pX="3.68" pY="3.72" z="2" dI="0" twE="0" dr="2"/>
+          <f x="139.68" y="100.8" cocos2d_x="141" cocos2d_y="96" kX="49.23" kY="51.46" cX="0.97" cY="1.06" pX="3.76" pY="3.76" z="2" dI="0" twE="0" dr="2"/>
+          <f x="139.88" y="102.88" cocos2d_x="139" cocos2d_y="98" kX="27.1" kY="27.1" cX="1" cY="1" pX="3.64" pY="3.8" z="2" dI="0" twE="0" dr="3"/>
+          <f x="138.76" y="101.28" cocos2d_x="136" cocos2d_y="98" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="134.32" y="79.68" cocos2d_x="132" cocos2d_y="77" kX="17.46" kY="17.46" cX="1" cY="1" pX="3.84" pY="2.64" z="3" dI="0" twE="0" dr="2"/>
+          <f x="140.72" y="77.08" cocos2d_x="140" cocos2d_y="73" kX="40.33" kY="42.4" cX="0.99" cY="1.02" pX="3.88" pY="2.64" z="3" dI="0" twE="0" dr="2"/>
+          <f x="147" y="74.44" cocos2d_x="148" cocos2d_y="70" kX="63.08" kY="67.52" cX="0.99" cY="1.04" pX="3.88" pY="2.64" z="3" dI="0" twE="0" dr="2"/>
+          <f x="134.24" y="78.44" cocos2d_x="133" cocos2d_y="74" kX="36.08" kY="38.59" cX="0.99" cY="1.02" pX="3.84" pY="2.64" z="3" dI="0" twE="0" dr="3"/>
+          <f x="117.24" y="83.8" cocos2d_x="114" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="133.72" y="50.72" cocos2d_x="129" cocos2d_y="47" kX="17.46" kY="17.46" cX="1" cY="1" pX="6.04" pY="3" z="4" dI="0" twE="0" dr="2"/>
+          <f x="149.92" y="51.28" cocos2d_x="148" cocos2d_y="46" kX="37.13" kY="39.08" cX="0.99" cY="1.02" pX="6.04" pY="3" z="4" dI="0" twE="0" dr="2"/>
+          <f x="166.08" y="51.8" cocos2d_x="166" cocos2d_y="45" kX="57.01" kY="60.61" cX="0.98" cY="1.05" pX="6.04" pY="2.92" z="4" dI="0" twE="0" dr="2"/>
+          <f x="141.16" y="53.76" cocos2d_x="138" cocos2d_y="48" kX="32.57" kY="34.59" cX="0.99" cY="1.03" pX="6" pY="2.96" z="4" dI="0" twE="0" dr="3"/>
+          <f x="107.96" y="56.4" cocos2d_x="102" cocos2d_y="54" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="140.96" y="116.28" cocos2d_x="121" cocos2d_y="100" kX="11.73" kY="11.73" cX="1" cY="1" pX="23.48" pY="12.4" z="5" dI="0" twE="0" dr="2"/>
+          <f x="135.88" y="118.4" cocos2d_x="117" cocos2d_y="102" kX="14.02" kY="11.81" cX="0.99" cY="1.02" pX="23.52" pY="12.4" z="5" dI="0" twE="0" dr="2"/>
+          <f x="135.56" y="116.48" cocos2d_x="117" cocos2d_y="100" kX="16.32" kY="12.24" cX="0.98" cY="1.05" pX="23.52" pY="12.28" z="5" dI="0" twE="0" dr="2"/>
+          <f x="131.76" y="122.12" cocos2d_x="109" cocos2d_y="110" kX="0.35" kY="0.35" cX="1" cY="1" pX="23.48" pY="12.24" z="5" dI="0" twE="0" dr="3"/>
+          <f x="129.04" y="117.96" cocos2d_x="106" cocos2d_y="106" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="155.16" y="99.32" cocos2d_x="139" cocos2d_y="92" kX="11.73" kY="11.73" cX="1" cY="1" pX="17.64" pY="4.08" z="6" dI="0" twE="0" dr="2"/>
+          <f x="153.32" y="104.44" cocos2d_x="139" cocos2d_y="95" kX="20.82" kY="20.82" cX="1" cY="1" pX="17.56" pY="4.04" z="6" dI="0" twE="0" dr="2"/>
+          <f x="153.76" y="104.84" cocos2d_x="142" cocos2d_y="93" kX="33.32" kY="32.27" cX="0.97" cY="1.06" pX="17.6" pY="4.04" z="6" dI="0" twE="0" dr="2"/>
+          <f x="146.36" y="106.12" cocos2d_x="131" cocos2d_y="99" kX="13.62" kY="13.62" cX="1" cY="1" pX="17.52" pY="4.04" z="6" dI="0" twE="0" dr="3"/>
+          <f x="139.4" y="98.4" cocos2d_x="122" cocos2d_y="95" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="141.44" y="79.96" cocos2d_x="139" cocos2d_y="77" kX="11.73" kY="11.73" cX="1" cY="1" pX="3.76" pY="2.88" z="7" dI="0" twE="0" dr="2"/>
+          <f x="147.04" y="82.16" cocos2d_x="146" cocos2d_y="78" kX="30.05" kY="31.06" cX="0.98" cY="1.03" pX="3.76" pY="2.88" z="7" dI="0" twE="0" dr="2"/>
+          <f x="152.6" y="84.32" cocos2d_x="153" cocos2d_y="80" kX="48.31" kY="50.37" cX="0.97" cY="1.06" pX="3.72" pY="3" z="7" dI="0" twE="0" dr="2"/>
+          <f x="139.6" y="83.4" cocos2d_x="138" cocos2d_y="79" kX="27.57" kY="28.8" cX="0.98" cY="1.03" pX="3.76" pY="2.88" z="7" dI="0" twE="0" dr="3"/>
+          <f x="122.04" y="82.32" cocos2d_x="119" cocos2d_y="80" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="131.64" y="52.88" cocos2d_x="128" cocos2d_y="49" kX="11.73" kY="11.73" cX="1" cY="1" pX="5.4" pY="3.32" z="8" dI="0" twE="0" dr="2"/>
+          <f x="147.4" y="52.84" cocos2d_x="145" cocos2d_y="48" kX="30.81" kY="31.86" cX="0.98" cY="1.03" pX="5.36" pY="3.36" z="8" dI="0" twE="0" dr="2"/>
+          <f x="163.12" y="52.72" cocos2d_x="163" cocos2d_y="47" kX="49.89" kY="52.25" cX="0.97" cY="1.06" pX="5.4" pY="3.36" z="8" dI="0" twE="0" dr="2"/>
+          <f x="139.12" y="54.88" cocos2d_x="137" cocos2d_y="50" kX="28.55" kY="29.82" cX="0.98" cY="1.03" pX="5.36" pY="3.32" z="8" dI="0" twE="0" dr="3"/>
+          <f x="107" y="57.8" cocos2d_x="102" cocos2d_y="55" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="107.24" y="130.84" cocos2d_x="105" cocos2d_y="127" kX="17.46" kY="17.46" cX="1" cY="1" pX="4.24" pY="3.28" z="9" dI="0" twE="0" dr="2"/>
+          <f x="103.76" y="116.28" cocos2d_x="103" cocos2d_y="111" kX="39.37" kY="41.6" cX="0.99" cY="1.02" pX="4.2" pY="3.28" z="9" dI="0" twE="0" dr="2"/>
+          <f x="100.32" y="101.68" cocos2d_x="102" cocos2d_y="97" kX="61.42" kY="65.65" cX="0.98" cY="1.05" pX="4.16" pY="3.16" z="9" dI="0" twE="0" dr="2"/>
+          <f x="102.64" y="120.56" cocos2d_x="102" cocos2d_y="116" kX="35.09" kY="37.57" cX="0.99" cY="1.02" pX="4.16" pY="3.16" z="9" dI="0" twE="0" dr="3"/>
+          <f x="102" y="141.96" cocos2d_x="98" cocos2d_y="139" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="78.28" y="103.92" cocos2d_x="76" cocos2d_y="100" kX="17.46" kY="17.46" cX="1" cY="1" pX="4" pY="2.96" z="10" dI="0" twE="0" dr="2"/>
+          <f x="86.68" y="83" cocos2d_x="86" cocos2d_y="79" kX="35.07" kY="36.37" cX="0.99" cY="1.03" pX="4" pY="3" z="10" dI="0" twE="0" dr="2"/>
+          <f x="95.12" y="62.08" cocos2d_x="96" cocos2d_y="57" kX="52.64" kY="55.5" cX="0.97" cY="1.06" pX="4.08" pY="3.04" z="10" dI="0" twE="0" dr="2"/>
+          <f x="82.8" y="89.04" cocos2d_x="81" cocos2d_y="85" kX="30.07" kY="31.6" cX="0.98" cY="1.03" pX="4.12" pY="3.04" z="10" dI="0" twE="0" dr="3"/>
+          <f x="66.36" y="124.96" cocos2d_x="63" cocos2d_y="122" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="74.28" y="69.36" cocos2d_x="70" cocos2d_y="65" kX="17.46" kY="17.46" cX="1" cY="1" pX="5.96" pY="3" z="11" dI="0" twE="0" dr="2"/>
+          <f x="92.28" y="53.36" cocos2d_x="89" cocos2d_y="48" kX="31.58" kY="32.34" cX="0.98" cY="1.03" pX="6" pY="3.04" z="11" dI="0" twE="0" dr="2"/>
+          <f x="110.28" y="37.24" cocos2d_x="109" cocos2d_y="31" kX="45.76" kY="47.31" cX="0.97" cY="1.06" pX="6" pY="3" z="11" dI="0" twE="0" dr="2"/>
+          <f x="85.48" y="61.24" cocos2d_x="82" cocos2d_y="56" kX="26.07" kY="27.05" cX="0.98" cY="1.03" pX="6.04" pY="3.04" z="11" dI="0" twE="0" dr="3"/>
+          <f x="52.2" y="93.16" cocos2d_x="47" cocos2d_y="91" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="98.36" y="49.32" cocos2d_x="78" cocos2d_y="41" kX="17.46" kY="17.46" cX="1" cY="1" pX="22.84" pY="2" z="12" dI="0" twE="0" dr="2"/>
+          <f x="119.8" y="41.2" cocos2d_x="103" cocos2d_y="27" kX="33.6" kY="34.84" cX="0.98" cY="1.03" pX="22.84" pY="2.08" z="12" dI="0" twE="0" dr="2"/>
+          <f x="141.2" y="32.92" cocos2d_x="130" cocos2d_y="15" kX="49.88" kY="52.24" cX="0.97" cY="1.06" pX="22.8" pY="1.92" z="12" dI="0" twE="0" dr="2"/>
+          <f x="110.32" y="47.44" cocos2d_x="92" cocos2d_y="35" kX="28.54" kY="29.82" cX="0.98" cY="1.03" pX="22.76" pY="1.96" z="12" dI="0" twE="0" dr="3"/>
+          <f x="69.16" y="66.8" cocos2d_x="47" cocos2d_y="65" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="130.12" y="144.48" cocos2d_x="118" cocos2d_y="135" kX="17.46" kY="17.46" cX="1" cY="1" pX="14.8" pY="5.36" z="13" dI="0" twE="0" dr="2"/>
+          <f x="116.8" y="139.44" cocos2d_x="108" cocos2d_y="127" kX="32.57" kY="33.56" cX="0.98" cY="1.03" pX="14.76" pY="5.4" z="13" dI="0" twE="0" dr="2"/>
+          <f x="100.36" y="130.4" cocos2d_x="96" cocos2d_y="116" kX="47.63" kY="49.55" cX="0.97" cY="1.06" pX="14.88" pY="5.32" z="13" dI="0" twE="0" dr="2"/>
+          <f x="118.64" y="140.12" cocos2d_x="108" cocos2d_y="129" kX="26.09" kY="26.09" cX="1" cY="1" pX="14.8" pY="5.36" z="13" dI="0" twE="0" dr="3"/>
+          <f x="129.56" y="147.4" cocos2d_x="115" cocos2d_y="142" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="122.76" y="122.6" cocos2d_x="120" cocos2d_y="117" kX="17.46" kY="17.46" cX="1" cY="1" pX="5.2" pY="4.52" z="14" dI="0" twE="0" dr="2"/>
+          <f x="117.96" y="118.24" cocos2d_x="117" cocos2d_y="112" kX="36.12" kY="37.84" cX="0.99" cY="1.03" pX="5.24" pY="4.6" z="14" dI="0" twE="0" dr="2"/>
+          <f x="109.16" y="107.04" cocos2d_x="111" cocos2d_y="100" kX="54.94" kY="58.2" cX="0.98" cY="1.05" pX="5.28" pY="4.52" z="14" dI="0" twE="0" dr="2"/>
+          <f x="116.4" y="117.48" cocos2d_x="115" cocos2d_y="111" kX="30.81" kY="30.81" cX="1" cY="1" pX="5.16" pY="4.6" z="14" dI="0" twE="0" dr="3"/>
+          <f x="115.96" y="128.76" cocos2d_x="111" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="132.72" y="88.48" cocos2d_x="129" cocos2d_y="84" kX="17.46" kY="17.46" cX="1" cY="1" pX="5.48" pY="3.4" z="15" dI="0" twE="0" dr="2"/>
+          <f x="136.28" y="87.56" cocos2d_x="134" cocos2d_y="82" kX="32.6" kY="32.6" cX="1" cY="1" pX="5.52" pY="3.36" z="15" dI="0" twE="0" dr="2"/>
+          <f x="138.48" y="82.56" cocos2d_x="139" cocos2d_y="77" kX="51.53" kY="54.2" cX="0.97" cY="1.06" pX="5.4" pY="3.44" z="15" dI="0" twE="0" dr="2"/>
+          <f x="131.32" y="89.84" cocos2d_x="129" cocos2d_y="85" kX="28.58" kY="28.58" cX="1" cY="1" pX="5.36" pY="3.44" z="15" dI="0" twE="0" dr="3"/>
+          <f x="115.16" y="93.2" cocos2d_x="110" cocos2d_y="90" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="115.84" y="50.76" cocos2d_x="112" cocos2d_y="48" kX="17.46" kY="17.46" cX="1" cY="1" pX="5.44" pY="1.88" z="16" dI="0" twE="0" dr="2"/>
+          <f x="133.96" y="46.52" cocos2d_x="131" cocos2d_y="42" kX="37.37" kY="39.34" cX="0.99" cY="1.02" pX="5.44" pY="1.88" z="16" dI="0" twE="0" dr="2"/>
+          <f x="152.04" y="42.32" cocos2d_x="152" cocos2d_y="37" kX="57.45" kY="61.12" cX="0.98" cY="1.05" pX="5.32" pY="1.8" z="16" dI="0" twE="0" dr="2"/>
+          <f x="124.48" y="50.88" cocos2d_x="122" cocos2d_y="47" kX="32.83" kY="34.85" cX="0.99" cY="1.03" pX="5.36" pY="1.76" z="16" dI="0" twE="0" dr="3"/>
+          <f x="87.76" y="62.2" cocos2d_x="83" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="102.28" y="153.36" cocos2d_x="100" cocos2d_y="145" kX="14.76" kY="14.76" cX="1" cY="1" pX="4.84" pY="7.68" z="17" dI="0" twE="0" dr="2"/>
+          <f x="89.64" y="141.28" cocos2d_x="91" cocos2d_y="132" kX="33.61" kY="35.1" cX="0.99" cY="1.03" pX="4.84" pY="7.72" z="17" dI="0" twE="0" dr="2"/>
+          <f x="78.28" y="127.64" cocos2d_x="83" cocos2d_y="119" kX="52.64" kY="55.51" cX="0.97" cY="1.06" pX="4.88" pY="7.68" z="17" dI="0" twE="0" dr="2"/>
+          <f x="92.48" y="147.8" cocos2d_x="92" cocos2d_y="139" kX="29.32" kY="29.32" cX="1" cY="1" pX="4.96" pY="7.6" z="17" dI="0" twE="0" dr="3"/>
+          <f x="101.44" y="165.16" cocos2d_x="97" cocos2d_y="158" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="86.32" y="137.44" cocos2d_x="84" cocos2d_y="134" kX="14.76" kY="14.76" cX="1" cY="1" pX="4.16" pY="3.04" z="18" dI="0" twE="0" dr="2"/>
+          <f x="81.6" y="121.52" cocos2d_x="80" cocos2d_y="117" kX="34.35" kY="35.87" cX="0.99" cY="1.03" pX="4.16" pY="3.08" z="18" dI="0" twE="0" dr="2"/>
+          <f x="77.72" y="104.36" cocos2d_x="78" cocos2d_y="100" kX="54.05" kY="57.16" cX="0.97" cY="1.06" pX="4.2" pY="2.84" z="18" dI="0" twE="0" dr="2"/>
+          <f x="81.92" y="128.56" cocos2d_x="80" cocos2d_y="124" kX="30.1" kY="30.1" cX="1" cY="1" pX="4.2" pY="2.92" z="18" dI="0" twE="0" dr="3"/>
+          <f x="81.96" y="153.8" cocos2d_x="78" cocos2d_y="151" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="81.2" y="113.72" cocos2d_x="77" cocos2d_y="111" kX="14.76" kY="14.76" cX="1" cY="1" pX="5.4" pY="2.16" z="19" dI="0" twE="0" dr="2"/>
+          <f x="84.92" y="100.12" cocos2d_x="82" cocos2d_y="96" kX="31.81" kY="32.83" cX="0.98" cY="1.03" pX="5.4" pY="2.12" z="19" dI="0" twE="0" dr="2"/>
+          <f x="87.44" y="84.04" cocos2d_x="86" cocos2d_y="79" kX="48.78" kY="50.93" cX="0.97" cY="1.06" pX="5.52" pY="2.24" z="19" dI="0" twE="0" dr="2"/>
+          <f x="83.56" y="105.88" cocos2d_x="80" cocos2d_y="102" kX="27.82" kY="29.07" cX="0.98" cY="1.03" pX="5.48" pY="2.2" z="19" dI="0" twE="0" dr="3"/>
+          <f x="70.96" y="132.16" cocos2d_x="66" cocos2d_y="130" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="95.28" y="86.84" cocos2d_x="83" cocos2d_y="81" kX="14.76" kY="14.76" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" twE="0" dr="2"/>
+          <f x="105.56" y="77.8" cocos2d_x="96" cocos2d_y="69" kX="30.31" kY="31.07" cX="0.98" cY="1.03" pX="14.04" pY="2.64" z="20" dI="0" twE="0" dr="2"/>
+          <f x="114.56" y="65.76" cocos2d_x="108" cocos2d_y="54" kX="45.86" kY="47.43" cX="0.97" cY="1.06" pX="14" pY="2.64" z="20" dI="0" twE="0" dr="2"/>
+          <f x="101.96" y="82.4" cocos2d_x="91" cocos2d_y="75" kX="25.06" kY="25.06" cX="1" cY="1" pX="14" pY="2.64" z="20" dI="0" twE="0" dr="3"/>
+          <f x="77.76" y="102.6" cocos2d_x="64" cocos2d_y="100" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="106.4" y="49.2" cocos2d_x="99" cocos2d_y="45" kX="14.76" kY="14.76" cX="1" cY="1" pX="9.32" pY="2.56" z="21" dI="0" twE="0" dr="2"/>
+          <f x="126.12" y="42.72" cocos2d_x="120" cocos2d_y="36" kX="29.33" kY="29.86" cX="0.98" cY="1.03" pX="9.32" pY="2.56" z="21" dI="0" twE="0" dr="2"/>
+          <f x="145.76" y="36.08" cocos2d_x="142" cocos2d_y="28" kX="44.03" kY="45.23" cX="0.97" cY="1.06" pX="9.36" pY="2.64" z="21" dI="0" twE="0" dr="2"/>
+          <f x="117.12" y="47.76" cocos2d_x="110" cocos2d_y="42" kX="25.07" kY="25.81" cX="0.98" cY="1.03" pX="9.4" pY="2.64" z="21" dI="0" twE="0" dr="3"/>
+          <f x="78.96" y="63.4" cocos2d_x="70" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="72.16" y="126.48" cocos2d_x="59" cocos2d_y="121" kX="8.77" kY="8.77" cX="1" cY="1" pX="14.84" pY="4.04" z="22" dI="0" twE="0" dr="2"/>
+          <f x="72.32" y="109.16" cocos2d_x="61" cocos2d_y="101" kX="20.28" kY="19.54" cX="0.98" cY="1.03" pX="14.84" pY="4.08" z="22" dI="0" twE="0" dr="2"/>
+          <f x="72.48" y="91.8" cocos2d_x="63" cocos2d_y="81" kX="31.77" kY="30.39" cX="0.97" cY="1.06" pX="14.84" pY="4" z="22" dI="0" twE="0" dr="2"/>
+          <f x="67.48" y="116.64" cocos2d_x="55" cocos2d_y="109" kX="18.06" kY="17.3" cX="0.98" cY="1.03" pX="14.84" pY="3.96" z="22" dI="0" twE="0" dr="3"/>
+          <f x="57.96" y="147.8" cocos2d_x="44" cocos2d_y="144" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="62.44" y="105.32" cocos2d_x="59" cocos2d_y="101" kX="8.77" kY="8.77" cX="1" cY="1" pX="4.76" pY="4" z="23" dI="0" twE="0" dr="2"/>
+          <f x="70.24" y="86.68" cocos2d_x="68" cocos2d_y="81" kX="27.05" kY="27.8" cX="0.98" cY="1.03" pX="4.8" pY="4.04" z="23" dI="0" twE="0" dr="2"/>
+          <f x="78.12" y="67.96" cocos2d_x="79" cocos2d_y="62" kX="45.35" kY="46.82" cX="0.97" cY="1.06" pX="4.76" pY="4.08" z="23" dI="0" twE="0" dr="2"/>
+          <f x="63.12" y="93.12" cocos2d_x="61" cocos2d_y="88" kX="24.8" kY="24.8" cX="1" cY="1" pX="4.64" pY="4" z="23" dI="0" twE="0" dr="3"/>
+          <f x="45.16" y="128.36" cocos2d_x="41" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="74.08" y="74.68" cocos2d_x="61" cocos2d_y="70" kX="8.77" kY="8.77" cX="1" cY="1" pX="14" pY="3.16" z="24" dI="0" twE="0" dr="2"/>
+          <f x="88.72" y="60.52" cocos2d_x="78" cocos2d_y="53" kX="21.84" kY="21.57" cX="0.98" cY="1.03" pX="14" pY="3.2" z="24" dI="0" twE="0" dr="2"/>
+          <f x="102.84" y="45.56" cocos2d_x="94" cocos2d_y="35" kX="35.22" kY="34.56" cX="0.97" cY="1.06" pX="14.08" pY="3.32" z="24" dI="0" twE="0" dr="2"/>
+          <f x="81.08" y="67.32" cocos2d_x="70" cocos2d_y="60" kX="20.05" kY="19.58" cX="0.98" cY="1.03" pX="14" pY="3.2" z="24" dI="0" twE="0" dr="3"/>
+          <f x="51.96" y="96.36" cocos2d_x="38" cocos2d_y="94" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="99.48" y="45.36" cocos2d_x="74" cocos2d_y="39" kX="8.77" kY="8.77" cX="1" cY="1" pX="26.48" pY="2.36" z="25" dI="0" twE="0" dr="2"/>
+          <f x="120.36" y="37.4" cocos2d_x="98" cocos2d_y="25" kX="23.28" kY="23.08" cX="0.98" cY="1.03" pX="26.44" pY="2.36" z="25" dI="0" twE="0" dr="2"/>
+          <f x="141.2" y="29.4" cocos2d_x="123" cocos2d_y="12" kX="37.73" kY="37.6" cX="0.97" cY="1.06" pX="26.4" pY="2.36" z="25" dI="0" twE="0" dr="2"/>
+          <f x="111.84" y="43.96" cocos2d_x="89" cocos2d_y="33" kX="21.54" kY="21.34" cX="0.98" cY="1.03" pX="26.36" pY="2.36" z="25" dI="0" twE="0" dr="3"/>
+          <f x="72.56" y="63.48" cocos2d_x="47" cocos2d_y="62" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="118.52" y="29.56" cocos2d_x="101" cocos2d_y="-31" kX="38.69" kY="38.69" cX="1" cY="1" pX="52.44" pY="36.4" z="26" dI="0" twE="0" dr="4"/>
+          <f x="167.64" y="26.16" cocos2d_x="183" cocos2d_y="-35" kX="68.89" kY="68.89" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" twE="0" dr="5"/>
+          <f x="83.6" y="36.4" cocos2d_x="32" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="124.16" y="14.08" cocos2d_x="108" cocos2d_y="-22" kX="38.69" kY="38.69" cX="1" cY="1" pX="35.56" pY="18.4" z="27" dI="1" twE="0" dr="4"/>
+          <f x="180.44" y="15.16" cocos2d_x="185" cocos2d_y="-24" kX="68.89" kY="68.89" cX="1" cY="1" pX="35.64" pY="18.44" z="27" dI="1" twE="0" dr="4"/>
+          <f x="83.48" y="18.04" cocos2d_x="50" cocos2d_y="-3" kX="4.56" kY="4.56" cX="1" cY="1" pX="35.64" pY="18.36" z="27" dI="1" twE="0" dr="1"/>
+          <f x="83.2" y="20.36" cocos2d_x="48" cocos2d_y="2" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="100.12" y="28.12" cocos2d_x="97" cocos2d_y="18" kX="38.69" kY="38.69" cX="1" cY="1" pX="9.16" pY="5.64" z="28" dI="0" twE="0" dr="4"/>
+          <f x="152.44" y="15.64" cocos2d_x="155" cocos2d_y="6" kX="68.89" kY="68.89" cX="1" cY="1" pX="9.16" pY="5.68" z="28" dI="0" twE="0" dr="5"/>
+          <f x="68.4" y="46.8" cocos2d_x="60" cocos2d_y="42" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" dr="1"/>
+        </b>
+        <b name="Eff_C4_G006_Daiji" sc="1" dl="0">
+          <f x="100.76" y="28.08" cocos2d_x="101" cocos2d_y="29" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="4"/>
+          <f x="153.56" y="16.08" cocos2d_x="154" cocos2d_y="17" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="5"/>
+          <f x="67.96" y="46.48" cocos2d_x="68" cocos2d_y="47" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="1"/>
+        </b>
+        <b name="Eff_Beiji" sc="1" dl="0">
+          <f x="93.56" y="73.68" cocos2d_x="94" cocos2d_y="74" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="30" dI="0" dr="10"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" dr="50"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="1" dI="0" dr="50"/>
+        </b>
+      </mov>
+      <mov name="death" dr="12" to="6" drTW="12" lp="0" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="162.52" y="126.84" cocos2d_x="161" cocos2d_y="115" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0" dI="0" twE="0" dr="9"/>
+          <f x="174.96" y="169.04" cocos2d_x="171" cocos2d_y="158" kX="-12.46" kY="-12.46" cX="1" cY="1" pX="1.64" pY="12.2" z="0" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="147.4" y="119.6" cocos2d_x="145" cocos2d_y="117" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" twE="0" dr="9"/>
+          <f x="158.64" y="165.24" cocos2d_x="156" cocos2d_y="163" kX="-12.46" kY="-12.46" cX="1" cY="1" pX="3.04" pY="3.04" z="1" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="138.76" y="101.28" cocos2d_x="136" cocos2d_y="98" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" twE="0" dr="9"/>
+          <f x="146.24" y="149.2" cocos2d_x="142" cocos2d_y="147" kX="-12.46" kY="-12.46" cX="1" cY="1" pX="3.72" pY="3.72" z="2" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="117.24" y="83.8" cocos2d_x="114" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3" dI="0" twE="0" dr="9"/>
+          <f x="121.48" y="136.84" cocos2d_x="118" cocos2d_y="136" kX="-12.46" kY="-12.46" cX="1" cY="1" pX="3.84" pY="2.64" z="3" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="107.96" y="56.4" cocos2d_x="102" cocos2d_y="54" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4" dI="0" twE="0" dr="9"/>
+          <f x="106.48" y="112.08" cocos2d_x="100" cocos2d_y="111" kX="-12.46" kY="-12.46" cX="1" cY="1" pX="5.96" pY="3.04" z="4" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="129.04" y="117.96" cocos2d_x="106" cocos2d_y="106" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" twE="0" dr="9"/>
+          <f x="136.4" y="172" cocos2d_x="111" cocos2d_y="167" kX="-15.91" kY="-15.91" cX="1" cY="1" pX="23.48" pY="12.44" z="5" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="139.4" y="98.4" cocos2d_x="122" cocos2d_y="95" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6" dI="0" twE="0" dr="9"/>
+          <f x="141.04" y="150.4" cocos2d_x="123" cocos2d_y="152" kX="-15.91" kY="-15.91" cX="1" cY="1" pX="17.6" pY="4.12" z="6" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="122.04" y="82.32" cocos2d_x="119" cocos2d_y="80" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" twE="0" dr="9"/>
+          <f x="119.92" y="139.6" cocos2d_x="116" cocos2d_y="138" kX="-15.91" kY="-15.91" cX="1" cY="1" pX="3.76" pY="2.84" z="7" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="107" y="57.8" cocos2d_x="102" cocos2d_y="55" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8" dI="0" twE="0" dr="9"/>
+          <f x="98.72" y="120.2" cocos2d_x="93" cocos2d_y="119" kX="-15.91" kY="-15.91" cX="1" cY="1" pX="5.36" pY="3.4" z="8" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="102" y="141.96" cocos2d_x="98" cocos2d_y="139" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" twE="0" dr="9"/>
+          <f x="97.6" y="204.92" cocos2d_x="93" cocos2d_y="203" kX="-10.74" kY="-10.74" cX="1" cY="1" pX="4.2" pY="3.28" z="9" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="66.36" y="124.96" cocos2d_x="63" cocos2d_y="122" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10" dI="0" twE="0" dr="9"/>
+          <f x="59.32" y="194.88" cocos2d_x="55" cocos2d_y="193" kX="-10.74" kY="-10.74" cX="1" cY="1" pX="3.92" pY="3" z="10" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="52.2" y="93.16" cocos2d_x="47" cocos2d_y="91" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11" dI="0" twE="0" dr="9"/>
+          <f x="39.6" y="166.2" cocos2d_x="34" cocos2d_y="165" kX="-10.74" kY="-10.74" cX="1" cY="1" pX="6.04" pY="3" z="11" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="69.16" y="66.8" cocos2d_x="47" cocos2d_y="65" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12" dI="0" twE="0" dr="9"/>
+          <f x="51.36" y="137.16" cocos2d_x="29" cocos2d_y="140" kX="-10.74" kY="-10.74" cX="1" cY="1" pX="22.8" pY="1.92" z="12" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="129.56" y="147.4" cocos2d_x="115" cocos2d_y="142" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13" dI="0" twE="0" dr="9"/>
+          <f x="147.84" y="201.64" cocos2d_x="133" cocos2d_y="201" kX="-16.69" kY="-16.69" cX="1" cY="1" pX="14.76" pY="5.36" z="13" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="115.96" y="128.76" cocos2d_x="111" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14" dI="0" twE="0" dr="9"/>
+          <f x="129.44" y="187.68" cocos2d_x="124" cocos2d_y="185" kX="-16.69" kY="-16.69" cX="1" cY="1" pX="5.28" pY="4.56" z="14" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="115.16" y="93.2" cocos2d_x="110" cocos2d_y="90" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" twE="0" dr="9"/>
+          <f x="118.4" y="153.84" cocos2d_x="113" cocos2d_y="153" kX="-16.69" kY="-16.69" cX="1" cY="1" pX="5.32" pY="3.36" z="15" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="87.76" y="62.2" cocos2d_x="83" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16" dI="0" twE="0" dr="9"/>
+          <f x="83.36" y="132.04" cocos2d_x="78" cocos2d_y="132" kX="-16.69" kY="-16.69" cX="1" cY="1" pX="5.44" pY="1.84" z="16" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="101.44" y="165.16" cocos2d_x="97" cocos2d_y="158" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17" dI="0" twE="0" dr="9"/>
+          <f x="113.8" y="230.92" cocos2d_x="108" cocos2d_y="225" kX="-8.19" kY="-8.19" cX="1" cY="1" pX="4.8" pY="7.56" z="17" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="81.96" y="153.8" cocos2d_x="78" cocos2d_y="151" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18" dI="0" twE="0" dr="9"/>
+          <f x="92.88" y="222.44" cocos2d_x="89" cocos2d_y="221" kX="-8.19" kY="-8.19" cX="1" cY="1" pX="4.16" pY="3" z="18" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="70.96" y="132.16" cocos2d_x="66" cocos2d_y="130" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19" dI="0" twE="0" dr="9"/>
+          <f x="78.92" y="202.56" cocos2d_x="74" cocos2d_y="202" kX="-8.19" kY="-8.19" cX="1" cY="1" pX="5.4" pY="2.16" z="19" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="77.76" y="102.6" cocos2d_x="64" cocos2d_y="100" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" twE="0" dr="9"/>
+          <f x="81.44" y="172.36" cocos2d_x="68" cocos2d_y="172" kX="-8.19" kY="-8.19" cX="1" cY="1" pX="13.96" pY="2.6" z="20" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="78.96" y="63.4" cocos2d_x="70" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21" dI="0" twE="0" dr="9"/>
+          <f x="77.04" y="133.4" cocos2d_x="68" cocos2d_y="133" kX="-8.19" kY="-8.19" cX="1" cY="1" pX="9.4" pY="2.64" z="21" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="57.96" y="147.8" cocos2d_x="44" cocos2d_y="144" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22" dI="0" twE="0" dr="9"/>
+          <f x="53.24" y="220.44" cocos2d_x="39" cocos2d_y="217" kX="-1.24" kY="-1.24" cX="1" cY="1" pX="14.8" pY="3.96" z="22" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="45.16" y="128.36" cocos2d_x="41" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23" dI="0" twE="0" dr="9"/>
+          <f x="40.04" y="201.32" cocos2d_x="36" cocos2d_y="198" kX="-1.24" kY="-1.24" cX="1" cY="1" pX="4.8" pY="4.04" z="23" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="51.96" y="96.36" cocos2d_x="38" cocos2d_y="94" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24" dI="0" twE="0" dr="9"/>
+          <f x="46.16" y="169.16" cocos2d_x="33" cocos2d_y="167" kX="-1.24" kY="-1.24" cX="1" cY="1" pX="14.04" pY="3.2" z="24" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="72.56" y="63.48" cocos2d_x="47" cocos2d_y="62" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25" dI="0" twE="0" dr="9"/>
+          <f x="66.08" y="135.88" cocos2d_x="40" cocos2d_y="134" kX="-1.24" kY="-1.24" cX="1" cY="1" pX="26.44" pY="2.48" z="25" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="83.6" y="36.4" cocos2d_x="32" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" twE="0" dr="9"/>
+          <f x="75.56" y="109.2" cocos2d_x="35" cocos2d_y="61" kX="14.73" kY="14.73" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" dr="3"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="83.2" y="20.36" cocos2d_x="48" cocos2d_y="2" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" twE="0" dr="8"/>
+          <f x="75.68" y="85.16" cocos2d_x="46" cocos2d_y="60" kX="13.03" kY="13.03" cX="1" cY="1" pX="35.56" pY="18.44" z="27" dI="0" dr="1"/>
+          <f x="74.76" y="93.24" cocos2d_x="45" cocos2d_y="67" kX="14.73" kY="14.73" cX="1" cY="1" pX="35.64" pY="18.36" z="27" dI="1" dr="3"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="68.4" y="46.8" cocos2d_x="60" cocos2d_y="42" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" twE="0" dr="8"/>
+          <f x="59.32" y="107.76" cocos2d_x="52" cocos2d_y="101" kX="13.03" kY="13.03" cX="1" cY="1" pX="9.16" pY="5.52" z="28" dI="0" dr="1"/>
+          <f x="58.2" y="115.4" cocos2d_x="51" cocos2d_y="108" kX="14.73" kY="14.73" cX="1" cY="1" pX="9.2" pY="5.52" z="28" dI="1" dr="3"/>
+        </b>
+        <b name="Eff_C4_G006_Daiji" sc="1" dl="0">
+          <f x="67.96" y="46.48" cocos2d_x="68" cocos2d_y="47" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="8"/>
+          <f x="59.16" y="107.28" cocos2d_x="60" cocos2d_y="108" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="1"/>
+          <f dr="3" dI="-1"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" dr="40"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="1" dI="0" dr="40"/>
+        </b>
+      </mov>
+      <mov name="gongji" dr="13" to="6" drTW="13" lp="0" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="162.52" y="126.84" cocos2d_x="161" cocos2d_y="115" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0" dI="0" twE="0" dr="11"/>
+          <f x="174.2" y="126.84" cocos2d_x="173" cocos2d_y="116" kX="-0.32" kY="-0.25" cX="1.08" cY="0.96" pX="1.68" pY="12.28" z="0" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="147.4" y="119.6" cocos2d_x="145" cocos2d_y="117" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" twE="0" dr="11"/>
+          <f x="160.16" y="113.24" cocos2d_x="159" cocos2d_y="110" kX="19.85" kY="15.76" cX="1.07" cY="0.97" pX="2.84" pY="3.12" z="1" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="138.76" y="101.28" cocos2d_x="136" cocos2d_y="98" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" twE="0" dr="11"/>
+          <f x="162.92" y="92.72" cocos2d_x="162" cocos2d_y="88" kX="32.55" kY="26.52" cX="1.05" cY="0.99" pX="3.68" pY="3.76" z="2" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="117.24" y="83.8" cocos2d_x="114" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3" dI="0" twE="0" dr="11"/>
+          <f x="152.16" y="66.96" cocos2d_x="150" cocos2d_y="64" kX="32.55" kY="26.52" cX="1.05" cY="0.99" pX="3.84" pY="2.52" z="3" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="107.96" y="56.4" cocos2d_x="102" cocos2d_y="54" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4" dI="0" twE="0" dr="11"/>
+          <f x="154.2" y="40.8" cocos2d_x="150" cocos2d_y="36" kX="25.9" kY="20.78" cX="1.07" cY="0.98" pX="5.96" pY="3.04" z="4" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="129.04" y="117.96" cocos2d_x="106" cocos2d_y="106" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" twE="0" dr="11"/>
+          <f x="165" y="109.32" cocos2d_x="141" cocos2d_y="97" kX="3.9" kY="3.05" cX="1.08" cY="0.96" pX="23.56" pY="12.44" z="5" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="139.4" y="98.4" cocos2d_x="122" cocos2d_y="95" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6" dI="0" twE="0" dr="11"/>
+          <f x="178.92" y="90.6" cocos2d_x="161" cocos2d_y="86" kX="3.9" kY="3.05" cX="1.08" cY="0.96" pX="17.44" pY="4" z="6" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="122.04" y="82.32" cocos2d_x="119" cocos2d_y="80" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" twE="0" dr="11"/>
+          <f x="161.44" y="72.72" cocos2d_x="158" cocos2d_y="70" kX="3.9" kY="3.05" cX="1.08" cY="0.96" pX="3.76" pY="2.96" z="7" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="107" y="57.8" cocos2d_x="102" cocos2d_y="55" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8" dI="0" twE="0" dr="11"/>
+          <f x="142.44" y="50.28" cocos2d_x="137" cocos2d_y="48" kX="-3.96" kY="-3.1" cX="1.08" cY="0.96" pX="5.44" pY="3.4" z="8" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="102" y="141.96" cocos2d_x="98" cocos2d_y="139" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" twE="0" dr="11"/>
+          <f x="106.36" y="124.28" cocos2d_x="104" cocos2d_y="120" kX="25.54" kY="20.49" cX="1.07" cY="0.98" pX="4.24" pY="3.28" z="9" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="66.36" y="124.96" cocos2d_x="63" cocos2d_y="122" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10" dI="0" twE="0" dr="11"/>
+          <f x="74.72" y="99.4" cocos2d_x="72" cocos2d_y="96" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="4" pY="2.96" z="10" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="52.2" y="93.16" cocos2d_x="47" cocos2d_y="91" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11" dI="0" twE="0" dr="11"/>
+          <f x="67.88" y="64.28" cocos2d_x="63" cocos2d_y="60" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="5.96" pY="3" z="11" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="69.16" y="66.8" cocos2d_x="47" cocos2d_y="65" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12" dI="0" twE="0" dr="11"/>
+          <f x="101.24" y="47.72" cocos2d_x="81" cocos2d_y="35" kX="33.29" kY="27.17" cX="1.05" cY="0.99" pX="22.92" pY="2.04" z="12" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="129.56" y="147.4" cocos2d_x="115" cocos2d_y="142" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13" dI="0" twE="0" dr="11"/>
+          <f x="150.36" y="135.96" cocos2d_x="136" cocos2d_y="130" kX="7.54" kY="5.91" cX="1.08" cY="0.96" pX="14.76" pY="5.4" z="13" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="115.96" y="128.76" cocos2d_x="111" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14" dI="0" twE="0" dr="11"/>
+          <f x="137.44" y="116.68" cocos2d_x="133" cocos2d_y="112" kX="5.88" kY="4.61" cX="1.08" cY="0.96" pX="5.2" pY="4.6" z="14" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="115.16" y="93.2" cocos2d_x="110" cocos2d_y="90" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" twE="0" dr="11"/>
+          <f x="144.08" y="82.6" cocos2d_x="140" cocos2d_y="79" kX="13.11" kY="10.31" cX="1.08" cY="0.96" pX="5.36" pY="3.48" z="15" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="87.76" y="62.2" cocos2d_x="83" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16" dI="0" twE="0" dr="11"/>
+          <f x="116.36" y="49.72" cocos2d_x="111" cocos2d_y="48" kX="4.19" kY="3.28" cX="1.08" cY="0.96" pX="5.44" pY="1.72" z="16" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="101.44" y="165.16" cocos2d_x="97" cocos2d_y="158" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17" dI="0" twE="0" dr="11"/>
+          <f x="105.6" y="146.84" cocos2d_x="103" cocos2d_y="139" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="4.8" pY="7.6" z="17" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="81.96" y="153.8" cocos2d_x="78" cocos2d_y="151" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18" dI="0" twE="0" dr="11"/>
+          <f x="88.68" y="131.2" cocos2d_x="86" cocos2d_y="128" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="4.2" pY="2.92" z="18" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="70.96" y="132.16" cocos2d_x="66" cocos2d_y="130" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19" dI="0" twE="0" dr="11"/>
+          <f x="83.64" y="108.4" cocos2d_x="79" cocos2d_y="105" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="5.36" pY="2.24" z="19" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="77.76" y="102.6" cocos2d_x="64" cocos2d_y="100" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" twE="0" dr="11"/>
+          <f x="99.52" y="82.92" cocos2d_x="86" cocos2d_y="77" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="14" pY="2.56" z="20" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="78.96" y="63.4" cocos2d_x="70" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21" dI="0" twE="0" dr="11"/>
+          <f x="112.4" y="47.08" cocos2d_x="104" cocos2d_y="43" kX="17.89" kY="14.16" cX="1.08" cY="0.97" pX="9.4" pY="2.52" z="21" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="57.96" y="147.8" cocos2d_x="44" cocos2d_y="144" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22" dI="0" twE="0" dr="11"/>
+          <f x="63.04" y="114.8" cocos2d_x="48" cocos2d_y="111" kX="3.05" kY="2.38" cX="1.08" cY="0.96" pX="14.84" pY="3.96" z="22" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="45.16" y="128.36" cocos2d_x="41" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23" dI="0" twE="0" dr="11"/>
+          <f x="51.2" y="94.84" cocos2d_x="47" cocos2d_y="91" kX="6.48" kY="5.07" cX="1.08" cY="0.96" pX="4.84" pY="4" z="23" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="51.96" y="96.36" cocos2d_x="38" cocos2d_y="94" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24" dI="0" twE="0" dr="11"/>
+          <f x="67.56" y="65.4" cocos2d_x="55" cocos2d_y="59" kX="19.28" kY="15.29" cX="1.07" cY="0.97" pX="14" pY="3.2" z="24" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="72.56" y="63.48" cocos2d_x="47" cocos2d_y="62" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25" dI="0" twE="0" dr="11"/>
+          <f x="105.76" y="45.48" cocos2d_x="82" cocos2d_y="32" kX="30.08" kY="24.36" cX="1.06" cY="0.99" pX="26.44" pY="2.36" z="25" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="83.6" y="36.4" cocos2d_x="32" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" twE="0" dr="11"/>
+          <f x="121.92" y="23.04" cocos2d_x="76" cocos2d_y="-20" kX="8.43" kY="8.43" cX="1" cY="1" pX="52.4" pY="36.36" z="26" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="83.2" y="20.36" cocos2d_x="48" cocos2d_y="2" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" twE="0" dr="11"/>
+          <f x="123.88" y="7.16" cocos2d_x="92" cocos2d_y="-16" kX="8.43" kY="8.43" cX="1" cY="1" pX="35.68" pY="18.4" z="27" dI="0" dr="2"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="68.4" y="46.8" cocos2d_x="60" cocos2d_y="42" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" twE="0" dr="11"/>
+          <f x="105.4" y="31.12" cocos2d_x="98" cocos2d_y="25" kX="8.43" kY="8.43" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" dr="2"/>
+        </b>
+        <b name="Eff_C4_G006_Daiji" sc="1" dl="0">
+          <f x="67.96" y="46.48" cocos2d_x="68" cocos2d_y="47" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="11"/>
+          <f x="104.76" y="30.48" cocos2d_x="105" cocos2d_y="31" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="2"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" dr="28"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="1" dI="0" dr="28"/>
+        </b>
+        <b name="shootpoint" sc="1" dl="0">
+          <f x="3.2" y="52.32" cocos2d_x="4" cocos2d_y="53" kX="0" kY="0" cX="1.08" cY="0.96" pX="0" pY="0" z="32" dI="0" dr="13"/>
+        </b>
+      </mov>
+      <mov name="action" dr="12" to="6" drTW="12" lp="0" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="149.24" y="129" cocos2d_x="148" cocos2d_y="117" kX="1.21" kY="1.21" cX="1" cY="1" pX="1.6" pY="12.16" z="0" dI="0" twE="0" dr="4"/>
+          <f x="152.96" y="125.28" cocos2d_x="150" cocos2d_y="113" kX="-6.76" kY="-8.8" cX="0.95" cY="1.08" pX="1.64" pY="12.12" z="0" dI="0" twE="0" dr="7"/>
+          <f x="162.52" y="126.84" cocos2d_x="161" cocos2d_y="115" kX="0" kY="0" cX="1" cY="1" pX="1.6" pY="12.2" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="134.24" y="121.44" cocos2d_x="132" cocos2d_y="119" kX="1.21" kY="1.21" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" twE="0" dr="4"/>
+          <f x="137.88" y="119.76" cocos2d_x="135" cocos2d_y="117" kX="-6.76" kY="-8.8" cX="0.95" cY="1.08" pX="3.04" pY="3" z="1" dI="0" twE="0" dr="7"/>
+          <f x="147.4" y="119.6" cocos2d_x="145" cocos2d_y="117" kX="0" kY="0" cX="1" cY="1" pX="3" pY="3" z="1" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="126.04" y="102.96" cocos2d_x="123" cocos2d_y="100" kX="1.21" kY="1.21" cX="1" cY="1" pX="3.68" pY="3.8" z="2" dI="0" twE="0" dr="4"/>
+          <f x="127.4" y="101.36" cocos2d_x="124" cocos2d_y="98" kX="-6.76" kY="-8.8" cX="0.95" cY="1.08" pX="3.6" pY="3.72" z="2" dI="0" twE="0" dr="7"/>
+          <f x="138.76" y="101.28" cocos2d_x="136" cocos2d_y="98" kX="0" kY="0" cX="1" cY="1" pX="3.68" pY="3.72" z="2" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="104.88" y="85" cocos2d_x="102" cocos2d_y="83" kX="1.21" kY="1.21" cX="1" cY="1" pX="3.84" pY="2.64" z="3" dI="0" twE="0" dr="4"/>
+          <f x="104.96" y="85.72" cocos2d_x="102" cocos2d_y="84" kX="-6.76" kY="-8.8" cX="0.95" cY="1.08" pX="3.76" pY="2.56" z="3" dI="0" twE="0" dr="7"/>
+          <f x="117.24" y="83.8" cocos2d_x="114" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="3.8" pY="2.6" z="3" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="96.16" y="57.4" cocos2d_x="91" cocos2d_y="55" kX="1.21" kY="1.21" cX="1" cY="1" pX="5.96" pY="3" z="4" dI="0" twE="0" dr="4"/>
+          <f x="92.8" y="57.72" cocos2d_x="87" cocos2d_y="56" kX="-6.76" kY="-8.8" cX="0.95" cY="1.08" pX="6.04" pY="2.96" z="4" dI="0" twE="0" dr="7"/>
+          <f x="107.96" y="56.4" cocos2d_x="102" cocos2d_y="54" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="4" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="137.72" y="115.32" cocos2d_x="112" cocos2d_y="122" kX="-40.69" kY="-40.69" cX="1" cY="1" pX="23.52" pY="12.44" z="5" dI="0" twE="0" dr="4"/>
+          <f x="131.4" y="113.64" cocos2d_x="107" cocos2d_y="113" kX="-21.9" kY="-27.68" cX="0.97" cY="1.06" pX="23.44" pY="12.4" z="5" dI="0" twE="0" dr="7"/>
+          <f x="129.04" y="117.96" cocos2d_x="106" cocos2d_y="106" kX="0" kY="0" cX="1" cY="1" pX="23.52" pY="12.4" z="5" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="137.12" y="93.84" cocos2d_x="120" cocos2d_y="100" kX="-29.41" kY="-29.41" cX="1" cY="1" pX="17.6" pY="3.96" z="6" dI="0" twE="0" dr="4"/>
+          <f x="132.6" y="89.68" cocos2d_x="116" cocos2d_y="94" kX="-21.9" kY="-27.68" cX="0.97" cY="1.06" pX="17.56" pY="3.92" z="6" dI="0" twE="0" dr="7"/>
+          <f x="139.4" y="98.4" cocos2d_x="122" cocos2d_y="95" kX="0" kY="0" cX="1" cY="1" pX="17.6" pY="4" z="6" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="117.52" y="82.88" cocos2d_x="114" cocos2d_y="81" kX="-14" kY="-14" cX="1" cY="1" pX="3.84" pY="2.88" z="7" dI="0" twE="0" dr="4"/>
+          <f x="111.4" y="81.72" cocos2d_x="107" cocos2d_y="81" kX="-21.9" kY="-27.68" cX="0.97" cY="1.06" pX="3.8" pY="2.88" z="7" dI="0" twE="0" dr="7"/>
+          <f x="122.04" y="82.32" cocos2d_x="119" cocos2d_y="80" kX="0" kY="0" cX="1" cY="1" pX="3.72" pY="2.88" z="7" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="95.2" y="60.96" cocos2d_x="90" cocos2d_y="59" kX="-11.51" kY="-11.51" cX="1" cY="1" pX="5.4" pY="3.32" z="8" dI="0" twE="0" dr="4"/>
+          <f x="88.76" y="64.44" cocos2d_x="83" cocos2d_y="64" kX="-21.9" kY="-27.68" cX="0.97" cY="1.06" pX="5.44" pY="3.4" z="8" dI="0" twE="0" dr="7"/>
+          <f x="107" y="57.8" cocos2d_x="102" cocos2d_y="55" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="8" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="115.32" y="137.6" cocos2d_x="111" cocos2d_y="136" kX="-17.23" kY="-17.23" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" twE="0" dr="4"/>
+          <f x="110.48" y="146.88" cocos2d_x="106" cocos2d_y="145" kX="-14.42" kY="-18.55" cX="0.96" cY="1.07" pX="4.08" pY="3.32" z="9" dI="0" twE="0" dr="7"/>
+          <f x="102" y="141.96" cocos2d_x="98" cocos2d_y="139" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3.32" z="9" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="76.24" y="131.92" cocos2d_x="72" cocos2d_y="131" kX="-17.23" kY="-17.23" cX="1" cY="1" pX="3.96" pY="3" z="10" dI="0" twE="0" dr="4"/>
+          <f x="73.6" y="140.04" cocos2d_x="70" cocos2d_y="139" kX="-14.42" kY="-18.55" cX="0.96" cY="1.07" pX="4" pY="2.96" z="10" dI="0" twE="0" dr="7"/>
+          <f x="66.36" y="124.96" cocos2d_x="63" cocos2d_y="122" kX="0" kY="0" cX="1" cY="1" pX="4" pY="3" z="10" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="53.32" y="105.76" cocos2d_x="47" cocos2d_y="105" kX="-17.23" kY="-17.23" cX="1" cY="1" pX="5.96" pY="3" z="11" dI="0" twE="0" dr="4"/>
+          <f x="52.28" y="111.44" cocos2d_x="47" cocos2d_y="111" kX="-14.42" kY="-18.55" cX="0.96" cY="1.07" pX="6" pY="2.96" z="11" dI="0" twE="0" dr="7"/>
+          <f x="52.2" y="93.16" cocos2d_x="47" cocos2d_y="91" kX="0" kY="0" cX="1" cY="1" pX="6" pY="3" z="11" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="61.72" y="75.56" cocos2d_x="40" cocos2d_y="81" kX="-17.23" kY="-17.23" cX="1" cY="1" pX="22.8" pY="2.04" z="12" dI="0" twE="0" dr="4"/>
+          <f x="60.6" y="78.88" cocos2d_x="40" cocos2d_y="84" kX="-14.42" kY="-18.55" cX="0.96" cY="1.07" pX="22.76" pY="2" z="12" dI="0" twE="0" dr="7"/>
+          <f x="69.16" y="66.8" cocos2d_x="47" cocos2d_y="65" kX="0" kY="0" cX="1" cY="1" pX="22.8" pY="2" z="12" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="132.48" y="148.48" cocos2d_x="117" cocos2d_y="146" kX="-10.98" kY="-10.98" cX="1" cY="1" pX="14.8" pY="5.44" z="13" dI="0" twE="0" dr="4"/>
+          <f x="140.52" y="146.24" cocos2d_x="126" cocos2d_y="145" kX="-14" kY="-18.02" cX="0.96" cY="1.07" pX="14.84" pY="5.48" z="13" dI="0" twE="0" dr="7"/>
+          <f x="129.56" y="147.4" cocos2d_x="115" cocos2d_y="142" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="5.4" z="13" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="116.72" y="131.76" cocos2d_x="111" cocos2d_y="128" kX="-7.51" kY="-7.51" cX="1" cY="1" pX="5.24" pY="4.6" z="14" dI="0" twE="0" dr="4"/>
+          <f x="123.24" y="130.76" cocos2d_x="118" cocos2d_y="128" kX="-14" kY="-18.02" cX="0.96" cY="1.07" pX="5.16" pY="4.6" z="14" dI="0" twE="0" dr="7"/>
+          <f x="115.96" y="128.76" cocos2d_x="111" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="5.2" pY="4.6" z="14" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="110.44" y="95.4" cocos2d_x="105" cocos2d_y="93" kX="-7.51" kY="-7.51" cX="1" cY="1" pX="5.36" pY="3.44" z="15" dI="0" twE="0" dr="4"/>
+          <f x="113.32" y="94.08" cocos2d_x="108" cocos2d_y="93" kX="-14" kY="-18.02" cX="0.96" cY="1.07" pX="5.4" pY="3.44" z="15" dI="0" twE="0" dr="7"/>
+          <f x="115.16" y="93.2" cocos2d_x="110" cocos2d_y="90" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="3.4" z="15" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="82.48" y="65.2" cocos2d_x="78" cocos2d_y="64" kX="-1.82" kY="-1.82" cX="1" cY="1" pX="5.36" pY="1.76" z="16" dI="0" twE="0" dr="4"/>
+          <f x="80.36" y="69.92" cocos2d_x="75" cocos2d_y="70" kX="-14" kY="-18.02" cX="0.96" cY="1.07" pX="5.36" pY="1.76" z="16" dI="0" twE="0" dr="7"/>
+          <f x="87.76" y="62.2" cocos2d_x="83" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="1.8" z="16" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="114.72" y="165.64" cocos2d_x="111" cocos2d_y="158" kX="1.74" kY="1.74" cX="1" cY="1" pX="4.88" pY="7.64" z="17" dI="0" twE="0" dr="4"/>
+          <f x="119.2" y="171.72" cocos2d_x="113" cocos2d_y="166" kX="-13.54" kY="-17.45" cX="0.96" cY="1.07" pX="4.76" pY="7.72" z="17" dI="0" twE="0" dr="7"/>
+          <f x="101.44" y="165.16" cocos2d_x="97" cocos2d_y="158" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="7.6" z="17" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="94.92" y="155.08" cocos2d_x="91" cocos2d_y="153" kX="-2.56" kY="-2.56" cX="1" cY="1" pX="4.16" pY="3.04" z="18" dI="0" twE="0" dr="4"/>
+          <f x="98.56" y="165.4" cocos2d_x="94" cocos2d_y="164" kX="-13.54" kY="-17.45" cX="0.96" cY="1.07" pX="4.16" pY="3" z="18" dI="0" twE="0" dr="7"/>
+          <f x="81.96" y="153.8" cocos2d_x="78" cocos2d_y="151" kX="0" kY="0" cX="1" cY="1" pX="4.2" pY="3" z="18" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="81.68" y="136.48" cocos2d_x="76" cocos2d_y="136" kX="-8.5" kY="-8.5" cX="1" cY="1" pX="5.48" pY="2.2" z="19" dI="0" twE="0" dr="4"/>
+          <f x="83.08" y="145.96" cocos2d_x="78" cocos2d_y="146" kX="-13.54" kY="-17.45" cX="0.96" cY="1.07" pX="5.4" pY="2.16" z="19" dI="0" twE="0" dr="7"/>
+          <f x="70.96" y="132.16" cocos2d_x="66" cocos2d_y="130" kX="0" kY="0" cX="1" cY="1" pX="5.4" pY="2.2" z="19" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="81.04" y="105.6" cocos2d_x="67" cocos2d_y="107" kX="-12.98" kY="-12.98" cX="1" cY="1" pX="14.08" pY="2.6" z="20" dI="0" twE="0" dr="4"/>
+          <f x="81.92" y="113.24" cocos2d_x="69" cocos2d_y="115" kX="-13.54" kY="-17.45" cX="0.96" cY="1.07" pX="14" pY="2.6" z="20" dI="0" twE="0" dr="7"/>
+          <f x="77.76" y="102.6" cocos2d_x="64" cocos2d_y="100" kX="0" kY="0" cX="1" cY="1" pX="14" pY="2.6" z="20" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="76.8" y="66.68" cocos2d_x="68" cocos2d_y="66" kX="-8.5" kY="-8.5" cX="1" cY="1" pX="9.4" pY="2.64" z="21" dI="0" twE="0" dr="4"/>
+          <f x="73.16" y="71.96" cocos2d_x="64" cocos2d_y="72" kX="-13.54" kY="-17.45" cX="0.96" cY="1.07" pX="9.48" pY="2.56" z="21" dI="0" twE="0" dr="7"/>
+          <f x="78.96" y="63.4" cocos2d_x="70" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="9.4" pY="2.6" z="21" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="79.08" y="154.4" cocos2d_x="65" cocos2d_y="159" kX="-29.61" kY="-29.61" cX="1" cY="1" pX="14.88" pY="4.04" z="22" dI="0" twE="0" dr="4"/>
+          <f x="70.88" y="164.16" cocos2d_x="57" cocos2d_y="163" kX="-9.6" kY="-12.44" cX="0.95" cY="1.08" pX="14.76" pY="3.96" z="22" dI="0" twE="0" dr="7"/>
+          <f x="57.96" y="147.8" cocos2d_x="44" cocos2d_y="144" kX="0" kY="0" cX="1" cY="1" pX="14.8" pY="4" z="22" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="62.12" y="138.48" cocos2d_x="57" cocos2d_y="136" kX="-12.73" kY="-12.73" cX="1" cY="1" pX="4.76" pY="3.96" z="23" dI="0" twE="0" dr="4"/>
+          <f x="55.52" y="146.04" cocos2d_x="51" cocos2d_y="143" kX="-9.6" kY="-12.44" cX="0.95" cY="1.08" pX="4.84" pY="3.92" z="23" dI="0" twE="0" dr="7"/>
+          <f x="45.16" y="128.36" cocos2d_x="41" cocos2d_y="125" kX="0" kY="0" cX="1" cY="1" pX="4.8" pY="4" z="23" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="57.32" y="106.4" cocos2d_x="44" cocos2d_y="109" kX="-20.89" kY="-20.89" cX="1" cY="1" pX="14" pY="3.24" z="24" dI="0" twE="0" dr="4"/>
+          <f x="56.12" y="110.84" cocos2d_x="43" cocos2d_y="111" kX="-9.6" kY="-12.44" cX="0.95" cY="1.08" pX="14" pY="3.2" z="24" dI="0" twE="0" dr="7"/>
+          <f x="51.96" y="96.36" cocos2d_x="38" cocos2d_y="94" kX="0" kY="0" cX="1" cY="1" pX="14" pY="3.2" z="24" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="66.32" y="68.24" cocos2d_x="41" cocos2d_y="75" kX="-18.67" kY="-18.67" cX="1" cY="1" pX="26.36" pY="2.36" z="25" dI="0" twE="0" dr="4"/>
+          <f x="69.32" y="71.6" cocos2d_x="45" cocos2d_y="75" kX="-9.6" kY="-12.44" cX="0.95" cY="1.08" pX="26.36" pY="2.28" z="25" dI="0" twE="0" dr="7"/>
+          <f x="72.56" y="63.48" cocos2d_x="47" cocos2d_y="62" kX="0" kY="0" cX="1" cY="1" pX="26.4" pY="2.4" z="25" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="70.96" y="46.8" cocos2d_x="19" cocos2d_y="11" kX="0.13" kY="0.13" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" twE="0" dr="4"/>
+          <f x="67.4" y="48.36" cocos2d_x="14" cocos2d_y="14" kX="-1.99" kY="-1.99" cX="1" cY="1" pX="52.36" pY="36.36" z="26" dI="0" twE="0" dr="7"/>
+          <f x="83.6" y="36.4" cocos2d_x="32" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="70.6" y="30.72" cocos2d_x="36" cocos2d_y="13" kX="0.13" kY="0.13" cX="1" cY="1" pX="35.56" pY="18.4" z="27" dI="0" twE="0" dr="4"/>
+          <f x="66.44" y="32.32" cocos2d_x="31" cocos2d_y="16" kX="-1.99" kY="-1.99" cX="1" cY="1" pX="35.56" pY="18.4" z="27" dI="0" twE="0" dr="7"/>
+          <f x="83.2" y="20.36" cocos2d_x="48" cocos2d_y="2" kX="0" kY="0" cX="1" cY="1" pX="35.6" pY="18.4" z="27" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="46.12" y="54.36" cocos2d_x="37" cocos2d_y="49" kX="0.13" kY="0.13" cX="1" cY="1" pX="9.2" pY="5.64" z="28" dI="2" twE="0" dr="4"/>
+          <f x="42.88" y="56.84" cocos2d_x="34" cocos2d_y="52" kX="-1.99" kY="-1.99" cX="1" cY="1" pX="9.2" pY="5.64" z="28" dI="2" twE="0" dr="1"/>
+          <f x="54" y="57.12" cocos2d_x="45" cocos2d_y="53" kX="-6.77" kY="-6.77" cX="1" cY="1" pX="9.16" pY="5.68" z="28" dI="0" twE="0" dr="6"/>
+          <f x="68.4" y="46.8" cocos2d_x="60" cocos2d_y="42" kX="0" kY="0" cX="1" cY="1" pX="9.2" pY="5.6" z="28" dI="0" dr="1"/>
+        </b>
+        <b name="Eff_C4_G006_Daiji" sc="1" dl="0">
+          <f x="45.56" y="57.68" cocos2d_x="46" cocos2d_y="58" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="4"/>
+          <f x="43.16" y="60.88" cocos2d_x="44" cocos2d_y="61" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" twE="0" dr="7"/>
+          <f x="67.16" y="46.48" cocos2d_x="68" cocos2d_y="47" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="1"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="0" dI="0" dr="15"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="1" dI="0" dr="15"/>
+        </b>
+        <b name="shootpoint" sc="1" dl="0">
+          <f x="3.2" y="52.32" cocos2d_x="4" cocos2d_y="53" kX="0" kY="0" cX="1.08" cY="0.96" pX="0" pY="0" z="32" dI="0" dr="12"/>
+        </b>
+      </mov>
+      <mov name="beiji_air" dr="3" to="6" drTW="3" lp="0" twE="NaN">
+        <b name="C4_G006_f5" sc="1" dl="0">
+          <f x="131.88" y="135.48" cocos2d_x="142" cocos2d_y="127" kX="52.43" kY="55.27" cX="0.97" cY="1.06" pX="1.56" pY="12.24" z="0" dI="0" dr="1"/>
+          <f x="139.56" y="140.8" cocos2d_x="151" cocos2d_y="134" kX="63.9" kY="66.73" cX="0.97" cY="1.06" pX="1.64" pY="12.24" z="0" dI="0" dr="1"/>
+          <f x="149.52" y="154.96" cocos2d_x="161" cocos2d_y="149" kX="66.26" kY="69.09" cX="0.97" cY="1.06" pX="1.68" pY="12.2" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f4" sc="1" dl="0">
+          <f x="130.48" y="119.36" cocos2d_x="132" cocos2d_y="116" kX="53.35" kY="56.34" cX="0.97" cY="1.06" pX="2.92" pY="3" z="1" dI="0" dr="1"/>
+          <f x="141.36" y="124.68" cocos2d_x="144" cocos2d_y="121" kX="64.81" kY="67.8" cX="0.97" cY="1.06" pX="2.92" pY="2.92" z="1" dI="0" dr="1"/>
+          <f x="151.96" y="139" cocos2d_x="154" cocos2d_y="136" kX="67.17" kY="70.16" cX="0.97" cY="1.06" pX="2.92" pY="2.96" z="1" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f3" sc="1" dl="0">
+          <f x="139.68" y="100.8" cocos2d_x="141" cocos2d_y="96" kX="49.23" kY="51.46" cX="0.97" cY="1.06" pX="3.76" pY="3.76" z="2" dI="0" dr="1"/>
+          <f x="154.08" y="108.36" cocos2d_x="156" cocos2d_y="104" kX="60.69" kY="62.93" cX="0.97" cY="1.06" pX="3.76" pY="3.76" z="2" dI="0" dr="1"/>
+          <f x="165.4" y="123.2" cocos2d_x="168" cocos2d_y="119" kX="63.05" kY="65.29" cX="0.97" cY="1.06" pX="3.84" pY="3.72" z="2" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f2" sc="1" dl="0">
+          <f x="147" y="74.44" cocos2d_x="148" cocos2d_y="70" kX="63.08" kY="67.52" cX="0.99" cY="1.04" pX="3.88" pY="2.64" z="3" dI="0" dr="1"/>
+          <f x="166.48" y="84" cocos2d_x="169" cocos2d_y="80" kX="74.54" kY="78.98" cX="0.99" cY="1.04" pX="3.92" pY="2.64" z="3" dI="0" dr="1"/>
+          <f x="178.8" y="99.36" cocos2d_x="181" cocos2d_y="95" kX="76.91" kY="81.34" cX="0.99" cY="1.04" pX="3.96" pY="2.64" z="3" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_f1" sc="1" dl="0">
+          <f x="166.08" y="51.8" cocos2d_x="166" cocos2d_y="45" kX="57.01" kY="60.61" cX="0.98" cY="1.05" pX="6.04" pY="2.92" z="4" dI="0" dr="1"/>
+          <f x="189.68" y="65.56" cocos2d_x="191" cocos2d_y="59" kX="68.47" kY="72.07" cX="0.98" cY="1.05" pX="6.04" pY="3" z="4" dI="0" dr="1"/>
+          <f x="202.72" y="81.96" cocos2d_x="205" cocos2d_y="76" kX="70.83" kY="74.43" cX="0.98" cY="1.05" pX="6.08" pY="2.96" z="4" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e4" sc="1" dl="0">
+          <f x="135.56" y="116.48" cocos2d_x="117" cocos2d_y="100" kX="16.32" kY="12.24" cX="0.98" cY="1.05" pX="23.52" pY="12.28" z="5" dI="0" dr="1"/>
+          <f x="146.96" y="122.88" cocos2d_x="132" cocos2d_y="103" kX="27.79" kY="23.7" cX="0.98" cY="1.05" pX="23.52" pY="12.24" z="5" dI="0" dr="1"/>
+          <f x="158" y="136.6" cocos2d_x="144" cocos2d_y="116" kX="30.15" kY="26.06" cX="0.98" cY="1.05" pX="23.44" pY="12.32" z="5" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e3" sc="1" dl="0">
+          <f x="153.76" y="104.84" cocos2d_x="142" cocos2d_y="93" kX="33.32" kY="32.27" cX="0.97" cY="1.06" pX="17.6" pY="4.04" z="6" dI="0" dr="1"/>
+          <f x="167.04" y="115.12" cocos2d_x="158" cocos2d_y="101" kX="44.78" kY="43.73" cX="0.97" cY="1.06" pX="17.52" pY="4.04" z="6" dI="0" dr="1"/>
+          <f x="178.12" y="130.48" cocos2d_x="170" cocos2d_y="116" kX="47.14" kY="46.09" cX="0.97" cY="1.06" pX="17.6" pY="4.04" z="6" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e2" sc="1" dl="0">
+          <f x="152.6" y="84.32" cocos2d_x="153" cocos2d_y="80" kX="48.31" kY="50.37" cX="0.97" cY="1.06" pX="3.72" pY="3" z="7" dI="0" dr="1"/>
+          <f x="170" y="94.76" cocos2d_x="172" cocos2d_y="90" kX="59.77" kY="61.83" cX="0.97" cY="1.06" pX="3.68" pY="3" z="7" dI="0" dr="1"/>
+          <f x="181.88" y="110.24" cocos2d_x="184" cocos2d_y="106" kX="62.13" kY="64.19" cX="0.97" cY="1.06" pX="3.72" pY="2.92" z="7" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_e1" sc="1" dl="0">
+          <f x="163.12" y="52.72" cocos2d_x="163" cocos2d_y="47" kX="49.89" kY="52.25" cX="0.97" cY="1.06" pX="5.4" pY="3.36" z="8" dI="0" dr="1"/>
+          <f x="186.6" y="65.84" cocos2d_x="188" cocos2d_y="60" kX="61.35" kY="63.72" cX="0.97" cY="1.06" pX="5.36" pY="3.28" z="8" dI="0" dr="1"/>
+          <f x="199.64" y="82.08" cocos2d_x="201" cocos2d_y="76" kX="63.71" kY="66.08" cX="0.97" cY="1.06" pX="5.32" pY="3.36" z="8" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d4" sc="1" dl="0">
+          <f x="100.32" y="101.68" cocos2d_x="102" cocos2d_y="97" kX="61.42" kY="65.65" cX="0.98" cY="1.05" pX="4.16" pY="3.16" z="9" dI="0" dr="1"/>
+          <f x="115.32" y="101.4" cocos2d_x="118" cocos2d_y="97" kX="72.88" kY="77.11" cX="0.98" cY="1.05" pX="4.2" pY="3.24" z="9" dI="0" dr="1"/>
+          <f x="126.96" y="114.6" cocos2d_x="130" cocos2d_y="110" kX="75.24" kY="79.47" cX="0.98" cY="1.05" pX="4.12" pY="3.2" z="9" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d3" sc="1" dl="0">
+          <f x="95.12" y="62.08" cocos2d_x="96" cocos2d_y="57" kX="52.64" kY="55.5" cX="0.97" cY="1.06" pX="4.08" pY="3.04" z="10" dI="0" dr="1"/>
+          <f x="118.08" y="61.52" cocos2d_x="120" cocos2d_y="57" kX="64.1" kY="66.96" cX="0.97" cY="1.06" pX="4.08" pY="3.08" z="10" dI="0" dr="1"/>
+          <f x="131.36" y="74.96" cocos2d_x="133" cocos2d_y="70" kX="66.46" kY="69.32" cX="0.97" cY="1.06" pX="4.04" pY="3.16" z="10" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d2" sc="1" dl="0">
+          <f x="110.28" y="37.24" cocos2d_x="109" cocos2d_y="31" kX="45.76" kY="47.31" cX="0.97" cY="1.06" pX="6" pY="3" z="11" dI="0" dr="1"/>
+          <f x="137.88" y="40.2" cocos2d_x="138" cocos2d_y="34" kX="57.22" kY="58.77" cX="0.97" cY="1.06" pX="5.96" pY="3" z="11" dI="0" dr="1"/>
+          <f x="152.04" y="54.48" cocos2d_x="153" cocos2d_y="48" kX="59.58" kY="61.13" cX="0.97" cY="1.06" pX="5.96" pY="3.04" z="11" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_d1" sc="1" dl="0">
+          <f x="141.2" y="32.92" cocos2d_x="130" cocos2d_y="15" kX="49.88" kY="52.24" cX="0.97" cY="1.06" pX="22.8" pY="1.92" z="12" dI="0" dr="1"/>
+          <f x="169.04" y="42.12" cocos2d_x="162" cocos2d_y="22" kX="61.34" kY="63.7" cX="0.97" cY="1.06" pX="22.8" pY="1.92" z="12" dI="0" dr="1"/>
+          <f x="183.08" y="57.68" cocos2d_x="176" cocos2d_y="37" kX="63.7" kY="66.06" cX="0.97" cY="1.06" pX="22.84" pY="1.92" z="12" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c4" sc="1" dl="0">
+          <f x="100.36" y="130.4" cocos2d_x="96" cocos2d_y="116" kX="47.63" kY="49.55" cX="0.97" cY="1.06" pX="14.88" pY="5.32" z="13" dI="0" dr="1"/>
+          <f x="109.6" y="129.52" cocos2d_x="108" cocos2d_y="115" kX="59.09" kY="61.02" cX="0.97" cY="1.06" pX="14.8" pY="5.4" z="13" dI="0" dr="1"/>
+          <f x="120.04" y="142.52" cocos2d_x="119" cocos2d_y="127" kX="61.45" kY="63.38" cX="0.97" cY="1.06" pX="14.84" pY="5.44" z="13" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c3" sc="1" dl="0">
+          <f x="109.16" y="107.04" cocos2d_x="111" cocos2d_y="100" kX="54.94" kY="58.2" cX="0.98" cY="1.05" pX="5.28" pY="4.52" z="14" dI="0" dr="1"/>
+          <f x="122.92" y="108.4" cocos2d_x="126" cocos2d_y="102" kX="66.4" kY="69.67" cX="0.98" cY="1.05" pX="5.24" pY="4.56" z="14" dI="0" dr="1"/>
+          <f x="134.2" y="121.96" cocos2d_x="138" cocos2d_y="116" kX="68.76" kY="72.03" cX="0.98" cY="1.05" pX="5.2" pY="4.64" z="14" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c2" sc="1" dl="0">
+          <f x="138.48" y="82.56" cocos2d_x="139" cocos2d_y="77" kX="51.53" kY="54.2" cX="0.97" cY="1.06" pX="5.4" pY="3.44" z="15" dI="0" dr="1"/>
+          <f x="156.56" y="90.2" cocos2d_x="158" cocos2d_y="84" kX="62.99" kY="65.66" cX="0.97" cY="1.06" pX="5.36" pY="3.36" z="15" dI="0" dr="1"/>
+          <f x="168.6" y="105.16" cocos2d_x="170" cocos2d_y="99" kX="65.36" kY="68.02" cX="0.97" cY="1.06" pX="5.4" pY="3.4" z="15" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_c1" sc="1" dl="0">
+          <f x="152.04" y="42.32" cocos2d_x="152" cocos2d_y="37" kX="57.45" kY="61.12" cX="0.98" cY="1.05" pX="5.32" pY="1.8" z="16" dI="0" dr="1"/>
+          <f x="177.8" y="53.48" cocos2d_x="178" cocos2d_y="48" kX="68.92" kY="72.58" cX="0.98" cY="1.05" pX="5.28" pY="1.76" z="16" dI="0" dr="1"/>
+          <f x="191.36" y="69.36" cocos2d_x="192" cocos2d_y="64" kX="71.28" kY="74.94" cX="0.98" cY="1.05" pX="5.24" pY="1.8" z="16" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b5" sc="1" dl="0">
+          <f x="78.28" y="127.64" cocos2d_x="83" cocos2d_y="119" kX="52.64" kY="55.51" cX="0.97" cY="1.06" pX="4.88" pY="7.68" z="17" dI="0" dr="1"/>
+          <f x="88.56" y="122.48" cocos2d_x="94" cocos2d_y="115" kX="64.11" kY="66.97" cX="0.97" cY="1.06" pX="5" pY="7.68" z="17" dI="0" dr="1"/>
+          <f x="99.28" y="134.52" cocos2d_x="106" cocos2d_y="127" kX="66.47" kY="69.33" cX="0.97" cY="1.06" pX="4.88" pY="7.68" z="17" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b4" sc="1" dl="0">
+          <f x="77.72" y="104.36" cocos2d_x="78" cocos2d_y="100" kX="54.05" kY="57.16" cX="0.97" cY="1.06" pX="4.2" pY="2.84" z="18" dI="0" dr="1"/>
+          <f x="92.6" y="99.52" cocos2d_x="94" cocos2d_y="95" kX="65.51" kY="68.62" cX="0.97" cY="1.06" pX="4.2" pY="2.92" z="18" dI="0" dr="1"/>
+          <f x="104.36" y="111.84" cocos2d_x="106" cocos2d_y="107" kX="67.87" kY="70.99" cX="0.97" cY="1.06" pX="4.28" pY="2.92" z="18" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b3" sc="1" dl="0">
+          <f x="87.44" y="84.04" cocos2d_x="86" cocos2d_y="79" kX="48.78" kY="50.93" cX="0.97" cY="1.06" pX="5.52" pY="2.24" z="19" dI="0" dr="1"/>
+          <f x="106.2" y="81.52" cocos2d_x="106" cocos2d_y="76" kX="60.24" kY="62.39" cX="0.97" cY="1.06" pX="5.52" pY="2.2" z="19" dI="0" dr="1"/>
+          <f x="118.68" y="94.4" cocos2d_x="119" cocos2d_y="89" kX="62.6" kY="64.75" cX="0.97" cY="1.06" pX="5.44" pY="2.16" z="19" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b2" sc="1" dl="0">
+          <f x="114.56" y="65.76" cocos2d_x="108" cocos2d_y="54" kX="45.86" kY="47.43" cX="0.97" cY="1.06" pX="14" pY="2.64" z="20" dI="0" dr="1"/>
+          <f x="136.4" y="69" cocos2d_x="132" cocos2d_y="56" kX="57.33" kY="58.9" cX="0.97" cY="1.06" pX="14.04" pY="2.6" z="20" dI="0" dr="1"/>
+          <f x="149.32" y="83.16" cocos2d_x="146" cocos2d_y="70" kX="59.69" kY="61.26" cX="0.97" cY="1.06" pX="13.92" pY="2.6" z="20" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_b1" sc="1" dl="0">
+          <f x="145.76" y="36.08" cocos2d_x="142" cocos2d_y="28" kX="44.03" kY="45.23" cX="0.97" cY="1.06" pX="9.36" pY="2.64" z="21" dI="0" dr="1"/>
+          <f x="172.88" y="46.12" cocos2d_x="171" cocos2d_y="37" kX="55.5" kY="56.69" cX="0.97" cY="1.06" pX="9.32" pY="2.64" z="21" dI="0" dr="1"/>
+          <f x="186.84" y="61.76" cocos2d_x="185" cocos2d_y="53" kX="57.86" kY="59.05" cX="0.97" cY="1.06" pX="9.36" pY="2.64" z="21" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a4" sc="1" dl="0">
+          <f x="72.48" y="91.8" cocos2d_x="63" cocos2d_y="81" kX="31.77" kY="30.39" cX="0.97" cY="1.06" pX="14.84" pY="4" z="22" dI="0" dr="1"/>
+          <f x="90" y="86.16" cocos2d_x="83" cocos2d_y="74" kX="43.23" kY="41.86" cX="0.97" cY="1.06" pX="14.88" pY="4" z="22" dI="0" dr="1"/>
+          <f x="102.32" y="98.4" cocos2d_x="95" cocos2d_y="86" kX="45.59" kY="44.22" cX="0.97" cY="1.06" pX="14.92" pY="3.96" z="22" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a3" sc="1" dl="0">
+          <f x="78.12" y="67.96" cocos2d_x="79" cocos2d_y="62" kX="45.35" kY="46.82" cX="0.97" cY="1.06" pX="4.76" pY="4.08" z="23" dI="0" dr="1"/>
+          <f x="100.24" y="63.92" cocos2d_x="102" cocos2d_y="58" kX="56.82" kY="58.28" cX="0.97" cY="1.06" pX="4.72" pY="4.08" z="23" dI="0" dr="1"/>
+          <f x="113.44" y="76.56" cocos2d_x="115" cocos2d_y="71" kX="59.18" kY="60.64" cX="0.97" cY="1.06" pX="4.68" pY="4" z="23" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a2" sc="1" dl="0">
+          <f x="102.84" y="45.56" cocos2d_x="94" cocos2d_y="35" kX="35.22" kY="34.56" cX="0.97" cY="1.06" pX="14.08" pY="3.32" z="24" dI="0" dr="1"/>
+          <f x="128.92" y="46.88" cocos2d_x="123" cocos2d_y="35" kX="46.68" kY="46.03" cX="0.97" cY="1.06" pX="14.04" pY="3.32" z="24" dI="0" dr="1"/>
+          <f x="142.76" y="60.72" cocos2d_x="137" cocos2d_y="49" kX="49.04" kY="48.39" cX="0.97" cY="1.06" pX="14.04" pY="3.28" z="24" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_a1" sc="1" dl="0">
+          <f x="141.2" y="29.4" cocos2d_x="123" cocos2d_y="12" kX="37.73" kY="37.6" cX="0.97" cY="1.06" pX="26.4" pY="2.36" z="25" dI="0" dr="1"/>
+          <f x="169.76" y="38.68" cocos2d_x="155" cocos2d_y="18" kX="49.19" kY="49.06" cX="0.97" cY="1.06" pX="26.36" pY="2.36" z="25" dI="0" dr="1"/>
+          <f x="183.96" y="54.2" cocos2d_x="171" cocos2d_y="33" kX="51.55" kY="51.42" cX="0.97" cY="1.06" pX="26.32" pY="2.32" z="25" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_tou" sc="1" dl="0">
+          <f x="167.64" y="26.16" cocos2d_x="183" cocos2d_y="-35" kX="68.89" kY="68.89" cX="1" cY="1" pX="52.4" pY="36.4" z="26" dI="0" dr="1"/>
+          <f x="196.36" y="40.76" cocos2d_x="224" cocos2d_y="-17" kX="80.35" kY="80.35" cX="1" cY="1" pX="52.48" pY="36.24" z="26" dI="0" dr="1"/>
+          <f x="211.96" y="66.48" cocos2d_x="257" cocos2d_y="21" kX="99.43" kY="99.43" cX="1" cY="1" pX="52.56" pY="36.32" z="26" dI="0" dr="1"/>
+        </b>
+        <b name="C4_G006_yan1" sc="1" dl="0">
+          <f x="180.44" y="15.16" cocos2d_x="185" cocos2d_y="-24" kX="68.89" kY="68.89" cX="1" cY="1" pX="35.64" pY="18.44" z="27" dI="1" dr="1"/>
+          <f x="211.08" y="32.52" cocos2d_x="224" cocos2d_y="-5" kX="80.35" kY="80.35" cX="1" cY="1" pX="35.68" pY="18.36" z="27" dI="1" dr="1"/>
+          <f x="228.52" y="63.4" cocos2d_x="253" cocos2d_y="32" kX="99.43" kY="99.43" cX="1" cY="1" pX="35.6" pY="18.48" z="27" dI="1" dr="1"/>
+        </b>
+        <b name="C4_G006_zui" sc="1" dl="0">
+          <f x="152.44" y="15.64" cocos2d_x="155" cocos2d_y="6" kX="68.89" kY="68.89" cX="1" cY="1" pX="9.16" pY="5.68" z="28" dI="0" dr="1"/>
+          <f x="183.48" y="27.4" cocos2d_x="188" cocos2d_y="18" kX="80.35" kY="80.35" cX="1" cY="1" pX="9.08" pY="5.72" z="28" dI="0" dr="1"/>
+          <f x="204.2" y="49.56" cocos2d_x="212" cocos2d_y="42" kX="99.43" kY="99.43" cX="1" cY="1" pX="9.08" pY="5.64" z="28" dI="0" dr="1"/>
+        </b>
+        <b name="deathpoint" sc="1" dl="0">
+          <f x="78.4" y="159.6" cocos2d_x="79" cocos2d_y="160" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="29" dI="0" dr="3"/>
+        </b>
+        <b name="talkpoint" sc="1" dl="0">
+          <f x="80" y="14.72" cocos2d_x="80" cocos2d_y="15" kX="0" kY="0" cX="1" cY="1" pX="0" pY="0" z="30" dI="0" dr="3"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="C4_G006" width="256" height="256">
+    <SubTexture name="shootpoint" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="252" y="0"/>
+    <SubTexture name="C4_G006_Eff_Beiji" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="252" y="2"/>
+    <SubTexture name="C1_G001_talkpoint" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="254" y="0"/>
+    <SubTexture name="Eff_C4_G006_deathpoint" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="254" y="2"/>
+    <SubTexture name="Eff_C4_G006_Daiji" width="0" height="0" cocos2d_pX="0" cocos2d_pY="0" x="252" y="4"/>
+    <SubTexture name="C4_G006_zui2" width="20" height="20" cocos2d_pX="0" cocos2d_pY="0" x="203" y="143"/>
+    <SubTexture name="C4_G006_zui3" width="22" height="17" cocos2d_pX="0" cocos2d_pY="0" x="225" y="143"/>
+    <SubTexture name="C4_G006_zui" width="19" height="12" cocos2d_pX="0" cocos2d_pY="0" x="153" y="144"/>
+    <SubTexture name="C4_G006_yan2" width="80" height="37" cocos2d_pX="0" cocos2d_pY="0" x="107" y="0"/>
+    <SubTexture name="C4_G006_yan1" width="72" height="37" cocos2d_pX="0" cocos2d_pY="0" x="107" y="39"/>
+    <SubTexture name="C4_G006_tou" width="105" height="73" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="C4_G006_a1" width="36" height="43" cocos2d_pX="0" cocos2d_pY="0" x="189" y="0"/>
+    <SubTexture name="C4_G006_a2" width="20" height="39" cocos2d_pX="0" cocos2d_pY="0" x="135" y="78"/>
+    <SubTexture name="C4_G006_a3" width="20" height="26" cocos2d_pX="0" cocos2d_pY="0" x="131" y="119"/>
+    <SubTexture name="C4_G006_a4" width="20" height="24" cocos2d_pX="0" cocos2d_pY="0" x="106" y="139"/>
+    <SubTexture name="C4_G006_b1" width="23" height="48" cocos2d_pX="0" cocos2d_pY="0" x="227" y="0"/>
+    <SubTexture name="C4_G006_b2" width="20" height="40" cocos2d_pX="0" cocos2d_pY="0" x="81" y="75"/>
+    <SubTexture name="C4_G006_b3" width="25" height="30" cocos2d_pX="0" cocos2d_pY="0" x="212" y="92"/>
+    <SubTexture name="C4_G006_b4" width="28" height="18" cocos2d_pX="0" cocos2d_pY="0" x="0" y="126"/>
+    <SubTexture name="C4_G006_b5" width="29" height="16" cocos2d_pX="0" cocos2d_pY="0" x="30" y="138"/>
+    <SubTexture name="C4_G006_c1" width="37" height="37" cocos2d_pX="0" cocos2d_pY="0" x="181" y="45"/>
+    <SubTexture name="C4_G006_c2" width="12" height="43" cocos2d_pX="0" cocos2d_pY="0" x="239" y="92"/>
+    <SubTexture name="C4_G006_c3" width="20" height="26" cocos2d_pX="0" cocos2d_pY="0" x="157" y="116"/>
+    <SubTexture name="C4_G006_c4" width="22" height="20" cocos2d_pX="0" cocos2d_pY="0" x="179" y="141"/>
+    <SubTexture name="C4_G006_d1" width="31" height="38" cocos2d_pX="0" cocos2d_pY="0" x="48" y="75"/>
+    <SubTexture name="C4_G006_d2" width="30" height="40" cocos2d_pX="0" cocos2d_pY="0" x="220" y="50"/>
+    <SubTexture name="C4_G006_d3" width="46" height="24" cocos2d_pX="0" cocos2d_pY="0" x="0" y="75"/>
+    <SubTexture name="C4_G006_d4" width="22" height="26" cocos2d_pX="0" cocos2d_pY="0" x="62" y="117"/>
+    <SubTexture name="C4_G006_e1" width="30" height="34" cocos2d_pX="0" cocos2d_pY="0" x="103" y="78"/>
+    <SubTexture name="C4_G006_e2" width="26" height="23" cocos2d_pX="0" cocos2d_pY="0" x="103" y="114"/>
+    <SubTexture name="C4_G006_e3" width="23" height="28" cocos2d_pX="0" cocos2d_pY="0" x="180" y="111"/>
+    <SubTexture name="C4_G006_e4" width="27" height="21" cocos2d_pX="0" cocos2d_pY="0" x="33" y="115"/>
+    <SubTexture name="C4_G006_f1" width="21" height="36" cocos2d_pX="0" cocos2d_pY="0" x="157" y="78"/>
+    <SubTexture name="C4_G006_f2" width="30" height="25" cocos2d_pX="0" cocos2d_pY="0" x="180" y="84"/>
+    <SubTexture name="C4_G006_f3" width="18" height="27" cocos2d_pX="0" cocos2d_pY="0" x="86" y="139"/>
+    <SubTexture name="C4_G006_f4" width="30" height="17" cocos2d_pX="0" cocos2d_pY="0" x="205" y="124"/>
+    <SubTexture name="C4_G006_f5" width="31" height="23" cocos2d_pX="0" cocos2d_pY="0" x="0" y="101"/>
+  </TextureAtlas>
+</skeleton>

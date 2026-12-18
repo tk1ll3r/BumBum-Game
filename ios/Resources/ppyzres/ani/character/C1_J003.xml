@@ -1,0 +1,118 @@
+<skeleton name="C1_J003" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="C1_J003">
+      <b name="zhangpeng" x="143.6" y="155.2" kX="0" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0">
+        <d name="zhangpeng" pX="0" pY="0"/>
+      </b>
+      <b name="z01" x="192.8" y="120.8" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="1">
+        <d name="z" pX="0" pY="0"/>
+      </b>
+      <b name="z02" x="192.8" y="120.8" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2">
+        <d name="z" pX="0" pY="0"/>
+      </b>
+      <b name="z03" x="192.8" y="120.8" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2">
+        <d name="z" pX="0" pY="0"/>
+      </b>
+      <b name="z04" x="192.8" y="120.8" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2">
+        <d name="z" pX="0" pY="0"/>
+      </b>
+      <b name="z05" x="192.8" y="120.8" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2">
+        <d name="z" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="C1_J003">
+      <mov name="daiji" dr="40" to="6" drTW="40" lp="0" twE="NaN">
+        <b name="zhangpeng" sc="1" dl="0">
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0" dI="0" twE="0" dr="19"/>
+          <f x="143.6" y="155.2" cocos2d_x="2" cocos2d_y="4" kX="0.6" kY="0" cX="1" cY="0.98" pX="143.6" pY="155.16" z="0" dI="0" twE="0" dr="20"/>
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="z01" sc="1" dl="0">
+          <f x="192.8" y="120.8" cocos2d_x="181" cocos2d_y="111" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="1" dI="0" twE="0" dr="3">
+            <colorTransform a="0" r="0" g="0" b="0" aM="70" rM="100" gM="100" bM="100"/>
+          </f>
+          <f x="205.28" y="102.48" cocos2d_x="192" cocos2d_y="91" kX="0" kY="0" cX="0.7" cY="0.7" pX="19.2" pY="16.84" z="1" dI="0" twE="0" dr="6"/>
+          <f x="236.48" y="56.64" cocos2d_x="220" cocos2d_y="42" kX="0" kY="0" cX="0.89" cY="0.89" pX="19.2" pY="16.88" z="1" dI="0" twE="0" dr="4"/>
+          <f x="255.2" y="29.16" cocos2d_x="236" cocos2d_y="13" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="16.8" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="26" dI="-1"/>
+        </b>
+        <b name="z02" sc="1" dl="0">
+          <f dr="6" dI="-1"/>
+          <f x="192.8" y="120.8" cocos2d_x="181" cocos2d_y="111" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2" dI="0" twE="0" dr="3">
+            <colorTransform a="0" r="0" g="0" b="0" aM="70" rM="100" gM="100" bM="100"/>
+          </f>
+          <f x="205.28" y="102.48" cocos2d_x="192" cocos2d_y="91" kX="0" kY="0" cX="0.7" cY="0.7" pX="19.2" pY="16.84" z="1" dI="0" twE="0" dr="6"/>
+          <f x="236.48" y="56.64" cocos2d_x="220" cocos2d_y="42" kX="0" kY="0" cX="0.89" cY="0.89" pX="19.2" pY="16.88" z="1" dI="0" twE="0" dr="4"/>
+          <f x="255.2" y="29.16" cocos2d_x="236" cocos2d_y="13" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="16.8" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="20" dI="-1"/>
+        </b>
+        <b name="z03" sc="1" dl="0">
+          <f dr="13" dI="-1"/>
+          <f x="192.8" y="120.8" cocos2d_x="181" cocos2d_y="111" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2" dI="0" twE="0" dr="3">
+            <colorTransform a="0" r="0" g="0" b="0" aM="70" rM="100" gM="100" bM="100"/>
+          </f>
+          <f x="205.28" y="102.48" cocos2d_x="192" cocos2d_y="91" kX="0" kY="0" cX="0.7" cY="0.7" pX="19.2" pY="16.84" z="1" dI="0" twE="0" dr="6"/>
+          <f x="236.48" y="56.64" cocos2d_x="220" cocos2d_y="42" kX="0" kY="0" cX="0.89" cY="0.89" pX="19.2" pY="16.88" z="1" dI="0" twE="0" dr="4"/>
+          <f x="255.2" y="29.16" cocos2d_x="236" cocos2d_y="13" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="16.8" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="13" dI="-1"/>
+        </b>
+        <b name="z04" sc="1" dl="0">
+          <f dr="21" dI="-1"/>
+          <f x="192.8" y="120.8" cocos2d_x="181" cocos2d_y="111" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2" dI="0" twE="0" dr="3">
+            <colorTransform a="0" r="0" g="0" b="0" aM="70" rM="100" gM="100" bM="100"/>
+          </f>
+          <f x="205.28" y="102.48" cocos2d_x="192" cocos2d_y="91" kX="0" kY="0" cX="0.7" cY="0.7" pX="19.2" pY="16.84" z="1" dI="0" twE="0" dr="6"/>
+          <f x="236.48" y="56.64" cocos2d_x="220" cocos2d_y="42" kX="0" kY="0" cX="0.89" cY="0.89" pX="19.2" pY="16.88" z="1" dI="0" twE="0" dr="4"/>
+          <f x="255.2" y="29.16" cocos2d_x="236" cocos2d_y="13" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="16.8" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="5" dI="-1"/>
+        </b>
+        <b name="z05" sc="1" dl="0">
+          <f dr="26" dI="-1"/>
+          <f x="192.8" y="120.8" cocos2d_x="181" cocos2d_y="111" kX="0" kY="0" cX="0.63" cY="0.63" pX="19.2" pY="16.84" z="2" dI="0" twE="0" dr="3">
+            <colorTransform a="0" r="0" g="0" b="0" aM="70" rM="100" gM="100" bM="100"/>
+          </f>
+          <f x="205.28" y="102.48" cocos2d_x="192" cocos2d_y="91" kX="0" kY="0" cX="0.7" cY="0.7" pX="19.2" pY="16.84" z="2" dI="0" twE="0" dr="6"/>
+          <f x="236.48" y="56.64" cocos2d_x="220" cocos2d_y="42" kX="0" kY="0" cX="0.89" cY="0.89" pX="19.2" pY="16.88" z="1" dI="0" twE="0" dr="4"/>
+          <f x="255.2" y="29.16" cocos2d_x="236" cocos2d_y="13" kX="0" kY="0" cX="1" cY="1" pX="19.2" pY="16.8" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+          </f>
+        </b>
+      </mov>
+      <mov name="beiji" dr="10" to="6" drTW="10" lp="0" twE="NaN">
+        <b name="zhangpeng" sc="1" dl="0">
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0" dI="0" dr="2"/>
+          <f x="143.6" y="155.2" cocos2d_x="30" cocos2d_y="-1" kX="10.8" kY="0" cX="1" cY="1.03" pX="143.6" pY="155.2" z="0" dI="0" twE="0" dr="2"/>
+          <f x="143.64" y="155.2" cocos2d_x="34" cocos2d_y="-2" kX="12.06" kY="0" cX="1" cY="1.04" pX="143.68" pY="155.2" z="0" dI="0" twE="0" dr="3"/>
+          <f x="143.6" y="155.2" cocos2d_x="-3" cocos2d_y="0" kX="-1.18" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0" dI="0" twE="0" dr="2"/>
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0" dI="0" dr="1"/>
+        </b>
+      </mov>
+      <mov name="death" dr="23" to="6" drTW="23" lp="0" twE="NaN">
+        <b name="zhangpeng" sc="1" dl="0">
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="143.6" pY="155.2" z="0" dI="0" twE="0" dr="11"/>
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="25" kX="0" kY="0" cX="1" cY="0.84" pX="143.6" pY="155.24" z="0" dI="0" twE="0" dr="6"/>
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="38" kX="0" kY="0" cX="1" cY="0.76" pX="143.6" pY="155.2" z="0" dI="0" twE="0" dr="5">
+            <colorTransform a="0" r="0" g="0" b="0" aM="50" rM="100" gM="100" bM="100"/>
+          </f>
+          <f x="143.6" y="155.2" cocos2d_x="0" cocos2d_y="38" kX="0" kY="0" cX="1" cY="0.76" pX="143.6" pY="155.2" z="0" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="C1_J003" width="512" height="256">
+    <SubTexture name="z" width="39" height="34" cocos2d_pX="0" cocos2d_pY="0" x="291" y="0"/>
+    <SubTexture name="zhangpeng" width="289" height="159" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

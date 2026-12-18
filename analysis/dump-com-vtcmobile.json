@@ -1,0 +1,276 @@
+{
+  "prefix": "com.vtcmobile",
+  "count": 54,
+  "manifest": [
+    {
+      "class_name": "com.vtcmobile.gamesdk.AddIDActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/AddIDActivity.java",
+      "bytes": 2317
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.AddPhoneActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/AddPhoneActivity.java",
+      "bytes": 2138
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.AdvanceSecurityActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/AdvanceSecurityActivity.java",
+      "bytes": 3349
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.AuthenActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/AuthenActivity.java",
+      "bytes": 3528
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.ComposeSupportActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/ComposeSupportActivity.java",
+      "bytes": 2072
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.CreateAccB4RemoveOpenIdAccActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/CreateAccB4RemoveOpenIdAccActivity.java",
+      "bytes": 1781
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.FloatActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/FloatActivity.java",
+      "bytes": 6270
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.ListSupportChatActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/ListSupportChatActivity.java",
+      "bytes": 2332
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.PaymentActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/PaymentActivity.java",
+      "bytes": 2494
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.QuickLoginUserUpdateActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/QuickLoginUserUpdateActivity.java",
+      "bytes": 1755
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.R",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/R.java",
+      "bytes": 202696
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.RemoveOpenIdAccActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/RemoveOpenIdAccActivity.java",
+      "bytes": 2430
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.SDKBaseActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/SDKBaseActivity.java",
+      "bytes": 4076
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.UnusedStub",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/UnusedStub.java",
+      "bytes": 101
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.UpdatePassActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/UpdatePassActivity.java",
+      "bytes": 1468
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.UpdatePhoneActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/UpdatePhoneActivity.java",
+      "bytes": 1851
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.UserInfoActivity",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/UserInfoActivity.java",
+      "bytes": 5914
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnGetGameRatingListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnGetGameRatingListener.java",
+      "bytes": 180
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnGetGameReminderListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnGetGameReminderListener.java",
+      "bytes": 182
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnGetGameStateListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnGetGameStateListener.java",
+      "bytes": 179
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnGetUserBalanceListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnGetUserBalanceListener.java",
+      "bytes": 181
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnInviteFBListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnInviteFBListener.java",
+      "bytes": 192
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnPublishFBFeedListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnPublishFBFeedListener.java",
+      "bytes": 190
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.OnUploadImageListener",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/OnUploadImageListener.java",
+      "bytes": 178
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.callback.TransactionStatusCallback",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/callback/TransactionStatusCallback.java",
+      "bytes": 292
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.common.ScoinAction",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/common/ScoinAction.java",
+      "bytes": 518
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.core.InstallReceiver",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/core/InstallReceiver.java",
+      "bytes": 2231
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.core.ScoinGameSDK",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/core/ScoinGameSDK.java",
+      "bytes": 27225
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.core.ScoinGameSDKVersion",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/core/ScoinGameSDKVersion.java",
+      "bytes": 163
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.core.ScoinReceiver",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/core/ScoinReceiver.java",
+      "bytes": 1296
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.models.NotificationModel",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/models/NotificationModel.java",
+      "bytes": 3571
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.models.QuestModel",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/models/QuestModel.java",
+      "bytes": 5125
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.models.ScoinSession",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/models/ScoinSession.java",
+      "bytes": 3892
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.models.ScoinTransResult",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/models/ScoinTransResult.java",
+      "bytes": 3053
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.notification.GcmBroadcastReceiver",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/notification/GcmBroadcastReceiver.java",
+      "bytes": 574
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.notification.GcmIntentService",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/notification/GcmIntentService.java",
+      "bytes": 17833
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.BadgeView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/BadgeView.java",
+      "bytes": 6022
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.CircularImageView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/CircularImageView.java",
+      "bytes": 8132
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.CustomProgressBar",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/CustomProgressBar.java",
+      "bytes": 566
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.FloatButton",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/FloatButton.java",
+      "bytes": 5726
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.IcsLinearLayout",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/IcsLinearLayout.java",
+      "bytes": 4975
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.PhotoImageView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/PhotoImageView.java",
+      "bytes": 696
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.RelativeTimeTextView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/RelativeTimeTextView.java",
+      "bytes": 4537
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.ScoinActionEditText",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/ScoinActionEditText.java",
+      "bytes": 2122
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.ScoinButton",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/ScoinButton.java",
+      "bytes": 1181
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.ScoinCheckedTextView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/ScoinCheckedTextView.java",
+      "bytes": 766
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.ScoinEditText",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/ScoinEditText.java",
+      "bytes": 724
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.ScoinSwipeRefreshLayout",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/ScoinSwipeRefreshLayout.java",
+      "bytes": 2076
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.ScoinTextView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/ScoinTextView.java",
+      "bytes": 1899
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.TExpandableTextView",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/TExpandableTextView.java",
+      "bytes": 4812
+    },
+    {
+      "class_name": "com.vtcmobile.gamesdk.widgets.TabPageIndicator",
+      "file": "analysis/decompiled/com/vtcmobile/gamesdk/widgets/TabPageIndicator.java",
+      "bytes": 6633
+    },
+    {
+      "class_name": "com.vtcmobile.genkihero.BuildConfig",
+      "file": "analysis/decompiled/com/vtcmobile/genkihero/BuildConfig.java",
+      "bytes": 157
+    },
+    {
+      "class_name": "com.vtcmobile.genkihero.Manifest",
+      "file": "analysis/decompiled/com/vtcmobile/genkihero/Manifest.java",
+      "bytes": 253
+    },
+    {
+      "class_name": "com.vtcmobile.genkihero.R",
+      "file": "analysis/decompiled/com/vtcmobile/genkihero/R.java",
+      "bytes": 194955
+    }
+  ]
+}

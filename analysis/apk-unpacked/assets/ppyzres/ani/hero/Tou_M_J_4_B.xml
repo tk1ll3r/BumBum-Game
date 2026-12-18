@@ -1,0 +1,21 @@
+<skeleton name="Tou_M_J_4_B" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Tou_M_J_4_B">
+      <b name="FX00" x="92.35" y="153.28" kX="0" kY="0" cX="1" cY="1" pX="92.35" pY="153.28" z="0">
+        <d name="Tou_M_J_4_B_maozi" pX="-3.2" pY="-19.2"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Tou_M_J_4_B">
+      <mov name="maozi" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="92.35" y="153.28" cocos2d_x="0" cocos2d_y="0" kX="0" kY="0" cX="1" cY="1" pX="92.35" pY="153.28" z="0" dI="0" dr="5"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Tou_M_J_4_B" width="256" height="128">
+    <SubTexture name="Tou_M_J_4_B_maozi" width="139" height="124" cocos2d_pX="-3" cocos2d_pY="-19" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

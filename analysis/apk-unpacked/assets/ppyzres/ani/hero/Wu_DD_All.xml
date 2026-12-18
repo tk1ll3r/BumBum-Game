@@ -1,0 +1,21 @@
+<skeleton name="Wu_DD_All" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Wu_DD_All">
+      <b name="FX00" x="64.38" y="154.43" kX="-4.23" kY="-4.23" cX="1.24" cY="1.24" pX="114.88" pY="64.86" z="0">
+        <d name="Wai_DD_All_A_wuqi" pX="-34.82" pY="-16.77"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Wu_DD_All">
+      <mov name="DD" dr="5" to="6" drTW="5" lp="0" twE="NaN">
+        <b name="FX00" sc="1" dl="0">
+          <f x="64.38" y="154.43" cocos2d_x="-83" cocos2d_y="85" kX="-4.23" kY="-4.23" cX="1.24" cY="1.24" pX="114.88" pY="64.86" z="0" dI="0" dr="5"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Wu_DD_All" width="256" height="128">
+    <SubTexture name="Wai_DD_All_A_wuqi" width="179" height="111" cocos2d_pX="-34" cocos2d_pY="-16" x="0" y="0"/>
+  </TextureAtlas>
+</skeleton>

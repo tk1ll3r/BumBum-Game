@@ -1,0 +1,98 @@
+name: BumBum-Game
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - 'ios/**'
+      - 'analysis/**'
+      - '.github/workflows/BumBum-Game.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  core-validation:
+    name: BumBum-Game core validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate reverse artefacts
+        run: python3 analysis/tools/validate.py
+
+      - name: Validate staged iOS assets
+        run: python3 ios/scripts/validate_stage.py ios/Resources/ppyzres
+
+      - name: Build C++ core
+        run: |
+          cmake -S ios -B build-core -DBUMCHIU_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build-core --parallel 2
+          ctest --test-dir build-core --output-on-failure
+
+  ios-build:
+    name: BumBum-Game iOS arm64
+    runs-on: macos-14
+    needs: core-validation
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: '15.4'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Ensure staged assets
+        run: |
+          if [ ! -d ios/Resources/ppyzres ]; then
+            python3 ios/scripts/stage_assets.py \
+              --source analysis/apk-unpacked/assets/ppyzres \
+              --destination ios/Resources/ppyzres \
+              --lua-mode decoded
+          fi
+          python3 ios/scripts/validate_stage.py ios/Resources/ppyzres
+
+      - name: Fetch Cocos2d-x 3.17
+        run: |
+          git clone --depth 1 --branch cocos2d-x-3.17 \
+            https://github.com/cocos2d/cocos2d-x.git "$RUNNER_TEMP/cocos2d-x"
+
+      - name: Configure Cocos2d-x iOS game
+        run: |
+          cmake -S ios -B ios/build -G Xcode \
+            -DCMAKE_SYSTEM_NAME=iOS \
+            -DCMAKE_OSX_SYSROOT=iphoneos \
+            -DCMAKE_OSX_ARCHITECTURES=arm64 \
+            -DCOCOS2DX_ROOT="$RUNNER_TEMP/cocos2d-x" \
+            -DBUMCHIU_STANDALONE_IOS=OFF \
+            -DBUMCHIU_BUILD_TESTS=OFF \
+            -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED=NO \
+            -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_REQUIRED=NO
+
+      - name: Build iOS app
+        run: |
+          cmake --build ios/build --config Release -- \
+            -sdk iphoneos \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+
+      - name: Package unsigned app
+        run: |
+          APP_PATH="$(find ios/build -type d -name 'BumBum-Game.app' -print -quit)"
+          test -n "$APP_PATH"
+          ditto -c -k --sequesterRsrc --keepParent "$APP_PATH" BumBum-Game-ios-unsigned.app.zip
+
+      - name: Upload iOS artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BumBum-Game-ios-unsigned
+          path: BumBum-Game-ios-unsigned.app.zip
+          if-no-files-found: error

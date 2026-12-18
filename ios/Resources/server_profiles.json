@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "ip": "47.89.24.106",
+    "port": "30001",
+    "area": "TW",
+    "down_url": "http://47.89.24.106:4004/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_0",
+    "channel_id": "31",
+    "dis_ver": "1.0.0",
+    "backup_host": "47.89.24.106"
+  },
+  {
+    "id": "2",
+    "ip": "agreement.ohlime.com",
+    "port": "30001",
+    "area": "JP",
+    "down_url": "http://down.ohlime.com:4004/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_0",
+    "channel_id": "33",
+    "dis_ver": "1.0.0",
+    "backup_host": "agreement.ohlime.com"
+  },
+  {
+    "id": "3",
+    "ip": "link.mbbpt.oasgames.com",
+    "port": "30006",
+    "area": "POR",
+    "down_url": "http://download.mbbpt.oasgames.com:4005/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_4",
+    "channel_id": "32",
+    "dis_ver": "1.0.5",
+    "backup_host": "link.mbbpt.oasgames.com"
+  },
+  {
+    "id": "4",
+    "ip": "gs1.bumchiu.vn",
+    "port": "30001",
+    "area": "VN",
+    "down_url": "http://download.bumchiu.vn:4004/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_0",
+    "channel_id": "0",
+    "dis_ver": "1.0.0",
+    "backup_host": "gs1.bumchiu.vn"
+  },
+  {
+    "id": "5",
+    "ip": "192.168.0.160",
+    "port": "6887",
+    "area": "CN",
+    "down_url": "http://192.168.0.160:4000/",
+    "down_id": "ppyz",
+    "down_ver": "1_7_0",
+    "channel_id": "0",
+    "dis_ver": "1.0.0",
+    "backup_host": "192.168.0.160"
+  },
+  {
+    "id": "6",
+    "ip": "login.genki.jollity.asia",
+    "port": "30001",
+    "area": "XMT",
+    "down_url": "http://login.genki.jollity.asia:4004/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_2",
+    "channel_id": "34",
+    "dis_ver": "1.0.5",
+    "backup_host": "login.genki.jollityasia.com"
+  },
+  {
+    "id": "7",
+    "ip": "192.168.0.150",
+    "port": "7887",
+    "area": "CN",
+    "down_url": "http://192.168.0.160:4000/",
+    "down_id": "ppyz",
+    "down_ver": "1_7_0",
+    "channel_id": "1",
+    "dis_ver": "1.0.0",
+    "backup_host": "192.168.0.150"
+  },
+  {
+    "id": "8",
+    "ip": "game.gh.zeptolab.com",
+    "port": "30001",
+    "area": "RUS",
+    "down_url": "http://download.gh.zeptolab.com:4004/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_0",
+    "channel_id": "35",
+    "dis_ver": "1.0.0",
+    "backup_host": "game.gh.zeptolab.com"
+  },
+  {
+    "id": "9",
+    "ip": "ddyxgamelogin.lunplay.com",
+    "port": "30001",
+    "area": "HK",
+    "down_url": "http://ddyxgamedown.lunplay.com:4004/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_0",
+    "channel_id": "36",
+    "dis_ver": "1.0.0",
+    "backup_host": "ddyxgamelogin.lunplay.com"
+  },
+  {
+    "id": "10",
+    "ip": "ddyxyngame1.aseugame.com",
+    "port": "30001",
+    "area": "ID",
+    "down_url": "http://ddyxyngame1.aseugame.com:30002/",
+    "down_id": "ppyz",
+    "down_ver": "3_0_0",
+    "channel_id": "37",
+    "dis_ver": "1.0.1",
+    "backup_host": "ddyxyngame1.aseugame.com"
+  }
+]

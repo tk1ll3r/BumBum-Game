@@ -1,0 +1,128 @@
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "status"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "status"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "load_apk"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "load_apk"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "unload_apk"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "unload_apk"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_app_info"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_app_info"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_android_manifest"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_android_manifest"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_main_activity_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_main_activity_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "list_classes"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "list_classes"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_main_application_classes_names"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_main_application_classes_names"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_class_source"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_class_source"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_class_summary"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_class_summary"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_smali_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_smali_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_fields_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_fields_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_inner_classes"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_inner_classes"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "resolve_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "resolve_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_methods_of_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_methods_of_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_body"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_body"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_method_smali"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_method_smali"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "search_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "search_method_by_name"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "search_classes_by_keyword"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "search_classes_by_keyword"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_class"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_class"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_method"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_method"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_xrefs_to_field"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_xrefs_to_field"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_strings"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_strings"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "list_resource_files"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "list_resource_files"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO FeatureRegistry[Tool] - Adding Tool: "get_resource_file"
+[main] INFO FeatureRegistry[Tool] - Added Tool: "get_resource_file"
+[main] INFO FeatureRegistry[Tool] - Notifying listeners on feature update
+[main] INFO io.modelcontextprotocol.kotlin.sdk.shared.Protocol - Starting transport
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.ServerSessionRegistry - Adding session: 966872c6-3fbb-4f89-ae85-774bab8553f1
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.FeatureNotificationService - Subscribing session for notifications sessionId: 966872c6-3fbb-4f89-ae85-774bab8553f1
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.SessionNotificationJob - Starting notification job from timestamp 1797566964507 for sessionId: 966872c6-3fbb-4f89-ae85-774bab8553f1 
+[main] INFO io.modelcontextprotocol.kotlin.sdk.server.FeatureNotificationService - Subscribed session for notifications sessionId: 966872c6-3fbb-4f89-ae85-774bab8553f1
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "load_apk"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "load_apk"
+[jhmcp] loading APK: /home/tk1ll3r/Thuong/BumBum/Bùm+Chíu_1.0.0_APKPure.apk (threads=1 resources=full)
+[DefaultDispatcher-worker-2] INFO jadx.api.JadxDecompiler - loading ...
+[DefaultDispatcher-worker-2] INFO jadx.core.dex.nodes.RootNode - Loaded classes: 4519, methods: 29976, instructions: 653599
+[jhmcp] loaded in 3730ms, classes=2625
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "list_classes"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "list_classes"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.AndroidHelper
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.CrashHandler
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.PlayVideo
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.VideoView
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.dnd
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.error.CryptionUtil
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.error.ErrorHelper
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.sdk.AbstractSdk
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.sdk.impl.DefaultSDK
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-4] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.sdk.impl.VnSdk
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-3] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.sdkutils.SdkUtil
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Getting Tool: "get_class_source"
+[DefaultDispatcher-worker-2] INFO FeatureRegistry[Tool] - Got Tool: "get_class_source"
+dumped com.wsg.dnd.trackingsdk.AbstractTrackingSdk

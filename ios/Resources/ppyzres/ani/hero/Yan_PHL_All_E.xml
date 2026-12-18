@@ -1,0 +1,153 @@
+<skeleton name="Yan_PHL_All_E" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Yan_PHL_All_E">
+      <b name="yan" x="0.03" y="-149.15" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.1" z="0">
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_yan" pX="0" pY="0"/>
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_banzheng" pX="0" pY="0"/>
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_zhayan" pX="0" pY="0"/>
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_weixiao" pX="0" pY="0"/>
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_xiao" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_PHL_All_A_beiji" x="117.12" y="112.22" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="1">
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_beiji" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_PHL_All_A_dengyan" x="108.48" y="92.38" kX="0" kY="0" cX="1" cY="1" pX="24.96" pY="11.2" z="2">
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_dengyan" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_PHL_All_A_ku" x="117.12" y="112.22" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="3">
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_ku" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_PHL_All_A_xiao" x="117.12" y="112.22" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="4">
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_xiao" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_PHL_All_A_yun" x="117.12" y="112.22" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="5">
+        <d name="nvjian_yuanjian-Yan_PHL_All_A_yun" pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Yan_PHL_All_E">
+      <mov name="daiji_piao" dr="40" to="6" drTW="40" lp="0" twE="NaN">
+        <b name="yan" sc="1" dl="0">
+          <f x="0.03" y="-149.15" cocos2d_x="-38" cocos2d_y="-173" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.1" z="0" dI="0" twE="0" dr="16"/>
+          <f x="2.78" y="-132.32" cocos2d_x="-34" cocos2d_y="-158" kX="-8.58" kY="-8.58" cX="1" cY="1" pX="33.54" pY="31.14" z="0" dI="0" dr="1"/>
+          <f x="3.23" y="-131.58" cocos2d_x="-34" cocos2d_y="-157" kX="-8.07" kY="-8.07" cX="1" cY="1" pX="33.57" pY="31.04" z="0" dI="1" dr="1"/>
+          <f x="3.23" y="-130.62" cocos2d_x="-34" cocos2d_y="-156" kX="-8.07" kY="-8.07" cX="1" cY="1" pX="33.6" pY="31.04" z="0" dI="1" dr="1"/>
+          <f x="3.65" y="-129.5" cocos2d_x="-33" cocos2d_y="-155" kX="-7.77" kY="-7.77" cX="1" cY="1" pX="33.6" pY="31.04" z="0" dI="2" dr="1"/>
+          <f x="3.49" y="-130.46" cocos2d_x="-34" cocos2d_y="-156" kX="-7.77" kY="-7.77" cX="1" cY="1" pX="33.63" pY="31.07" z="0" dI="2" dr="1"/>
+          <f x="3.07" y="-131.58" cocos2d_x="-34" cocos2d_y="-157" kX="-8.12" kY="-8.12" cX="1" cY="1" pX="33.6" pY="31.07" z="0" dI="1" dr="1"/>
+          <f x="3.07" y="-132.54" cocos2d_x="-34" cocos2d_y="-158" kX="-8.12" kY="-8.12" cX="1" cY="1" pX="33.63" pY="31.07" z="0" dI="1" dr="1"/>
+          <f x="2.59" y="-133.06" cocos2d_x="-35" cocos2d_y="-158" kX="-9.07" kY="-9.07" cX="1" cY="1" pX="33.47" pY="31.14" z="0" dI="0" twE="0" dr="16"/>
+          <f x="0.03" y="-149.15" cocos2d_x="-38" cocos2d_y="-173" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.1" z="0" dI="0" dr="1"/>
+        </b>
+        <b name="Yan_PHL_All_A_beiji" sc="1" dl="0">
+          <f x="117.12" y="112.22" cocos2d_x="84" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+        <b name="Yan_PHL_All_A_dengyan" sc="1" dl="0">
+          <f x="108.48" y="92.38" cocos2d_x="84" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="24.96" pY="11.2" z="2" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+        <b name="Yan_PHL_All_A_ku" sc="1" dl="0">
+          <f x="117.12" y="112.22" cocos2d_x="84" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="3" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+        <b name="Yan_PHL_All_A_xiao" sc="1" dl="0">
+          <f x="117.12" y="112.22" cocos2d_x="84" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="4" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+        <b name="Yan_PHL_All_A_yun" sc="1" dl="0">
+          <f x="117.12" y="112.22" cocos2d_x="84" cocos2d_y="82" kX="0" kY="0" cX="1" cY="1" pX="33.6" pY="31.04" z="5" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+      </mov>
+      <mov name="run_piao" dr="40" to="6" drTW="40" lp="0" twE="NaN">
+        <b name="yan" sc="1" dl="0">
+          <f x="17.79" y="-148.83" cocos2d_x="-14" cocos2d_y="-181" kX="2.72" kY="2.72" cX="1" cY="1" pX="33.47" pY="31.14" z="0" dI="0" twE="0" dr="16"/>
+          <f x="16.7" y="-132" cocos2d_x="-14" cocos2d_y="-165" kX="4.92" kY="4.92" cX="1" cY="1" pX="33.57" pY="31.1" z="0" dI="0" dr="1"/>
+          <f x="17.79" y="-130.78" cocos2d_x="-13" cocos2d_y="-164" kX="4.82" kY="4.82" cX="1" cY="1" pX="33.66" pY="31.1" z="0" dI="1" dr="1"/>
+          <f x="17.63" y="-129.66" cocos2d_x="-13" cocos2d_y="-163" kX="4.82" kY="4.82" cX="1" cY="1" pX="33.66" pY="31.07" z="0" dI="1" dr="1"/>
+          <f x="17.57" y="-128.83" cocos2d_x="-13" cocos2d_y="-162" kX="5.1" kY="5.1" cX="1" cY="1" pX="33.6" pY="31.04" z="0" dI="2" dr="1"/>
+          <f x="17.57" y="-129.63" cocos2d_x="-13" cocos2d_y="-163" kX="5.1" kY="5.1" cX="1" cY="1" pX="33.6" pY="31.04" z="0" dI="2" dr="1"/>
+          <f x="17.79" y="-130.78" cocos2d_x="-13" cocos2d_y="-164" kX="4.82" kY="4.82" cX="1" cY="1" pX="33.66" pY="31.1" z="0" dI="1" dr="1"/>
+          <f x="17.79" y="-131.58" cocos2d_x="-13" cocos2d_y="-165" kX="4.82" kY="4.82" cX="1" cY="1" pX="33.66" pY="31.1" z="0" dI="1" dr="1"/>
+          <f x="16.35" y="-132.58" cocos2d_x="-14" cocos2d_y="-166" kX="4.64" kY="4.64" cX="1" cY="1" pX="33.54" pY="31.07" z="0" dI="0" twE="0" dr="16"/>
+          <f x="17.79" y="-148.83" cocos2d_x="-14" cocos2d_y="-181" kX="2.72" kY="2.72" cX="1" cY="1" pX="33.47" pY="31.14" z="0" dI="0" twE="0" dr="1"/>
+        </b>
+      </mov>
+      <mov name="zhaohu_piao" dr="71" to="6" drTW="71" lp="0" twE="NaN">
+        <b name="yan" sc="1" dl="0">
+          <f x="-0.06" y="-149.22" cocos2d_x="-38" cocos2d_y="-173" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.14" z="0" dI="0" twE="0" dr="4"/>
+          <f x="8.19" y="-136" cocos2d_x="-26" cocos2d_y="-165" kX="-2.85" kY="-2.85" cX="1" cY="1" pX="33.54" pY="31.1" z="0" dI="0" twE="0" dr="4"/>
+          <f x="12.86" y="-132.67" cocos2d_x="-20" cocos2d_y="-164" kX="0.81" kY="0.81" cX="1" cY="1" pX="33.47" pY="31.04" z="0" dI="0" twE="0" dr="4"/>
+          <f x="30.91" y="-108.22" cocos2d_x="15" cocos2d_y="-150" kX="26.12" kY="26.12" cX="1" cY="1" pX="33.5" pY="31.04" z="0" dI="0" twE="0" dr="6"/>
+          <f x="15.58" y="-110.27" cocos2d_x="-14" cocos2d_y="-144" kX="5.75" kY="5.75" cX="1" cY="1" pX="33.54" pY="31.07" z="0" dI="0" dr="1"/>
+          <f x="12.64" y="-108.7" cocos2d_x="-20" cocos2d_y="-140" kX="1.27" kY="1.27" cX="1" cY="1" pX="33.57" pY="31.01" z="0" dI="3" twE="0" dr="8"/>
+          <f x="14.88" y="-130.3" cocos2d_x="-17" cocos2d_y="-163" kX="2.97" kY="2.97" cX="1" cY="1" pX="33.54" pY="31.01" z="0" dI="3" twE="0" dr="8"/>
+          <f x="12.8" y="-148.06" cocos2d_x="-20" cocos2d_y="-179" kX="1.27" kY="1.27" cX="1" cY="1" pX="33.57" pY="31.01" z="0" dI="3" twE="0" dr="8"/>
+          <f x="14.88" y="-137.34" cocos2d_x="-17" cocos2d_y="-170" kX="2.97" kY="2.97" cX="1" cY="1" pX="33.54" pY="31.01" z="0" dI="3" twE="0" dr="8"/>
+          <f x="12.64" y="-130.78" cocos2d_x="-20" cocos2d_y="-162" kX="1.27" kY="1.27" cX="1" cY="1" pX="33.57" pY="31.01" z="0" dI="3" twE="0" dr="6"/>
+          <f x="28.03" y="-103.87" cocos2d_x="10" cocos2d_y="-145" kX="22.98" kY="22.98" cX="1" cY="1" pX="33.57" pY="31.07" z="0" dI="3" dr="1"/>
+          <f x="30.94" y="-100.93" cocos2d_x="15" cocos2d_y="-143" kX="26.69" kY="26.69" cX="1" cY="1" pX="33.54" pY="31.14" z="0" dI="0" twE="0" dr="4"/>
+          <f x="12.86" y="-128.7" cocos2d_x="-20" cocos2d_y="-160" kX="0.78" kY="0.78" cX="1" cY="1" pX="33.54" pY="31.17" z="0" dI="0" twE="0" dr="4"/>
+          <f x="7.65" y="-134.78" cocos2d_x="-27" cocos2d_y="-163" kX="-4.01" kY="-4.01" cX="1" cY="1" pX="33.54" pY="31.17" z="0" dI="0" twE="0" dr="4"/>
+          <f x="-0.06" y="-149.22" cocos2d_x="-38" cocos2d_y="-173" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.14" z="0" dI="0" dr="1"/>
+        </b>
+      </mov>
+      <mov name="zhanshi_piao" dr="89" to="6" drTW="89" lp="0" twE="NaN">
+        <b name="yan" sc="1" dl="0">
+          <f x="0.03" y="-152.26" cocos2d_x="-38" cocos2d_y="-176" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.1" z="0" dI="0" twE="0" dr="8"/>
+          <f x="27.1" y="-129.06" cocos2d_x="6" cocos2d_y="-169" kX="18.97" kY="18.97" cX="1" cY="1" pX="33.5" pY="31.14" z="0" dI="0" twE="0" dr="3"/>
+          <f x="-2.88" y="-140.8" cocos2d_x="-42" cocos2d_y="-163" kX="-13.51" kY="-13.51" cX="1" cY="1" pX="33.5" pY="31.1" z="0" dI="0" twE="0" dr="3"/>
+          <f x="10.88" y="-133.31" cocos2d_x="-23" cocos2d_y="-163" kX="-1.27" kY="-1.27" cX="1" cY="1" pX="33.5" pY="31.17" z="0" dI="0" dr="1"/>
+          <f x="16.8" y="-129.92" cocos2d_x="-17" cocos2d_y="-160" kX="-1.2" kY="-1.2" cX="1" cY="1" pX="33.57" pY="31.07" z="0" dI="4" twE="0" dr="4"/>
+          <f x="11.2" y="-136.32" cocos2d_x="-25" cocos2d_y="-164" kX="-5.22" kY="-5.22" cX="1" cY="1" pX="33.6" pY="31.1" z="0" dI="4" twE="0" dr="4"/>
+          <f x="13.12" y="-143.1" cocos2d_x="-22" cocos2d_y="-171" kX="-4.04" kY="-4.04" cX="1" cY="1" pX="33.57" pY="31.1" z="0" dI="4" twE="0" dr="2"/>
+          <f x="12.96" y="-150.82" cocos2d_x="-22" cocos2d_y="-179" kX="-4.04" kY="-4.04" cX="1" cY="1" pX="33.57" pY="31.1" z="0" dI="4" twE="0" dr="5"/>
+          <f x="16.74" y="-138.94" cocos2d_x="-17" cocos2d_y="-169" kX="-1.35" kY="-1.35" cX="1" cY="1" pX="33.63" pY="31.07" z="0" dI="4" twE="0" dr="5"/>
+          <f x="-0.48" y="-140.06" cocos2d_x="-42" cocos2d_y="-158" kX="-18.75" kY="-18.75" cX="1" cY="1" pX="33.63" pY="31.07" z="0" dI="4" twE="0" dr="5"/>
+          <f x="10.78" y="-131.26" cocos2d_x="-26" cocos2d_y="-157" kX="-7.55" kY="-7.55" cX="1" cY="1" pX="33.7" pY="31.1" z="0" dI="4" twE="0" dr="4"/>
+          <f x="13.38" y="-136.42" cocos2d_x="-22" cocos2d_y="-165" kX="-3.9" kY="-3.9" cX="1" cY="1" pX="33.63" pY="31.14" z="0" dI="4" twE="0" dr="2"/>
+          <f x="13.09" y="-142.98" cocos2d_x="-22" cocos2d_y="-171" kX="-3.9" kY="-3.9" cX="1" cY="1" pX="33.63" pY="31.17" z="0" dI="4" twE="0" dr="4"/>
+          <f x="10.11" y="-149.73" cocos2d_x="-27" cocos2d_y="-176" kX="-7.41" kY="-7.41" cX="1" cY="1" pX="33.66" pY="31.2" z="0" dI="4" twE="0" dr="5"/>
+          <f x="19.46" y="-141.76" cocos2d_x="-11" cocos2d_y="-175" kX="4.32" kY="4.32" cX="1" cY="1" pX="33.6" pY="31.23" z="0" dI="4" twE="0" dr="4"/>
+          <f x="16.9" y="-134.98" cocos2d_x="-17" cocos2d_y="-164" kX="-2.22" kY="-2.22" cX="1" cY="1" pX="33.63" pY="31.26" z="0" dI="4" twE="0" dr="4"/>
+          <f x="10.75" y="-134.11" cocos2d_x="-26" cocos2d_y="-161" kX="-6.93" kY="-6.93" cX="1" cY="1" pX="33.63" pY="31.26" z="0" dI="4" twE="0" dr="4"/>
+          <f x="13.15" y="-136.06" cocos2d_x="-22" cocos2d_y="-164" kX="-3.9" kY="-3.9" cX="1" cY="1" pX="33.63" pY="31.17" z="0" dI="4" twE="0" dr="2"/>
+          <f x="12.83" y="-142.46" cocos2d_x="-22" cocos2d_y="-171" kX="-3.9" kY="-3.9" cX="1" cY="1" pX="33.63" pY="31.17" z="0" dI="4" twE="0" dr="5"/>
+          <f x="17.31" y="-147.9" cocos2d_x="-18" cocos2d_y="-177" kX="-3.19" kY="-3.19" cX="1" cY="1" pX="33.63" pY="31.17" z="0" dI="4" twE="0" dr="3"/>
+          <f x="3.87" y="-146.3" cocos2d_x="-37" cocos2d_y="-166" kX="-16.56" kY="-16.56" cX="1" cY="1" pX="33.63" pY="31.23" z="0" dI="4" dr="1"/>
+          <f x="-1.79" y="-145.31" cocos2d_x="-41" cocos2d_y="-168" kX="-12.92" kY="-12.92" cX="1" cY="1" pX="33.44" pY="31.1" z="0" dI="0" twE="0" dr="3"/>
+          <f x="26.75" y="-119.78" cocos2d_x="5" cocos2d_y="-159" kX="18.07" kY="18.07" cX="1" cY="1" pX="33.5" pY="31.17" z="0" dI="0" twE="0" dr="7"/>
+          <f x="0.03" y="-152.26" cocos2d_x="-38" cocos2d_y="-176" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.1" z="0" dI="0" dr="1"/>
+        </b>
+      </mov>
+      <mov name="huanzhuang_piao" dr="1" to="6">
+        <b name="yan" sc="1" dl="0">
+          <f x="0.03" y="-149.15" cocos2d_x="-38" cocos2d_y="-173" kX="-11.21" kY="-11.21" cX="1" cY="1" pX="33.5" pY="31.1" z="0" dI="0" dr="1"/>
+        </b>
+      </mov>
+    </animation>
+  </animations>
+  <TextureAtlas name="Yan_PHL_All_E" width="256" height="256">
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_yun" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="70" y="130"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_ku" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="140" y="0"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_dengyan" width="50" height="23" cocos2d_pX="0" cocos2d_pY="0" x="140" y="130"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_beiji" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="70" y="65"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_xiao" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_weixiao" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="70" y="0"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_zhayan" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="0" y="65"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_banzheng" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="140" y="65"/>
+    <SubTexture name="nvjian_yuanjian-Yan_PHL_All_A_yan" width="68" height="63" cocos2d_pX="0" cocos2d_pY="0" x="0" y="130"/>
+  </TextureAtlas>
+</skeleton>

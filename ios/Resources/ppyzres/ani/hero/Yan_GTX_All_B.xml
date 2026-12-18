@@ -1,0 +1,72 @@
+<skeleton name="Yan_GTX_All_B" frameRate="30" version="2.2">
+  <armatures>
+    <armature name="Yan_GTX_All_B">
+      <b name="Yan_GTX_All_A_banzheng" x="132.13" y="129.89" kX="0" kY="0" cX="1" cY="1" pX="28.8" pY="23.36" z="0">
+        <d name="yuanjian-Yan_GTX_All_A_banzheng" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_GTX_All_A_biyan" x="132.13" y="129.89" kX="0" kY="0" cX="1" cY="1" pX="28.8" pY="23.36" z="1">
+        <d name="yuanjian-Yan_GTX_All_A_biyan" pX="0" pY="0"/>
+      </b>
+      <b name="Yan_GTX_All_A_yan" x="130.21" y="130.43" kX="0" kY="0" cX="1" cY="1" pX="26.88" pY="23.9" z="2">
+        <d name="yuanjian-Yan_GTX_All_A_yan" pX="1.92" pY="-0.54"/>
+      </b>
+      <b name="yan" x="9.63" y="-108.22" kX="0" kY="0" cX="1" cY="1" pX="26.56" pY="23.04" z="0">
+        <d name="yuanjian-Yan_GTX_All_A_xiao " pX="0" pY="0"/>
+      </b>
+    </armature>
+  </armatures>
+  <animations>
+    <animation name="Yan_GTX_All_B">
+      <mov name="daiji" dr="40" to="6" drTW="40" lp="0" twE="NaN">
+        <b name="Yan_GTX_All_A_banzheng" sc="1" dl="0">
+          <f x="132.13" y="129.89" cocos2d_x="104" cocos2d_y="107" kX="0" kY="0" cX="1" cY="1" pX="28.8" pY="23.36" z="0" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+        <b name="Yan_GTX_All_A_biyan" sc="1" dl="0">
+          <f x="132.13" y="129.89" cocos2d_x="104" cocos2d_y="107" kX="0" kY="0" cX="1" cY="1" pX="28.8" pY="23.36" z="1" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+        <b name="Yan_GTX_All_A_yan" sc="1" dl="0">
+          <f x="130.21" y="130.43" cocos2d_x="104" cocos2d_y="107" kX="0" kY="0" cX="1" cY="1" pX="26.88" pY="23.9" z="2" dI="0" dr="1">
+            <colorTransform a="0" r="0" g="0" b="0" aM="0" rM="100" gM="100" bM="100"/>
+          </f>
+          <f dr="39" dI="-1"/>
+        </b>
+      </mov>
+      <mov name="walk" dr="24" to="6" drTW="24" lp="0" twE="NaN"/>
+      <mov name="beiji" dr="14" to="6" drTW="14" lp="0" twE="NaN"/>
+      <mov name="beiji1" dr="43" to="6" drTW="43" lp="0" twE="NaN"/>
+      <mov name="death" dr="21" to="6" drTW="21" lp="0" twE="NaN"/>
+      <mov name="win" dr="12" to="6" drTW="12" lp="0" twE="NaN"/>
+      <mov name="win2" dr="41" to="6" drTW="41" lp="0" twE="NaN">
+        <b name="yan" sc="1" dl="0">
+          <f x="9.63" y="-108.22" cocos2d_x="-16" cocos2d_y="-131" kX="0" kY="0" cX="1" cY="1" pX="26.56" pY="23.04" z="0" dI="0" twE="0" dr="2"/>
+          <f x="9.63" y="-108.22" cocos2d_x="-16" cocos2d_y="-131" kX="0" kY="0" cX="1" cY="1" pX="26.56" pY="23.04" z="0" dI="0" twE="0" dr="10"/>
+          <f x="17.79" y="-81.38" cocos2d_x="13" cocos2d_y="-116" kX="41.21" kY="41.21" cX="1" cY="1" pX="26.53" pY="23.04" z="0" dI="0" twE="0" dr="9"/>
+          <f x="22.43" y="-73.06" cocos2d_x="25" cocos2d_y="-108" kX="52.4" kY="52.4" cX="1" cY="1" pX="26.59" pY="23.07" z="0" dI="0" twE="0" dr="6"/>
+          <f x="22.43" y="-73.06" cocos2d_x="25" cocos2d_y="-108" kX="52.4" kY="52.4" cX="1" cY="1" pX="26.59" pY="23.07" z="0" dI="0" twE="0" dr="13"/>
+          <f x="9.63" y="-108.22" cocos2d_x="-16" cocos2d_y="-131" kX="0" kY="0" cX="1" cY="1" pX="26.56" pY="23.04" z="0" dI="0" dr="1"/>
+        </b>
+      </mov>
+      <mov name="lose" dr="8" to="6" drTW="8" lp="0" twE="NaN"/>
+      <mov name="lose2" dr="21" to="6" drTW="21" lp="0" twE="NaN"/>
+      <mov name="feixing" dr="25" to="6" drTW="25" lp="0" twE="NaN"/>
+      <mov name="jiyun" dr="24" to="6" drTW="24" lp="0" twE="NaN"/>
+      <mov name="daoju" dr="36" to="6" drTW="36" lp="0" twE="NaN"/>
+      <mov name="gongji_quxiao " dr="14" to="6" drTW="14" lp="0" twE="NaN"/>
+      <mov name="gongji_chixu" dr="10" to="6" drTW="10" lp="0" twE="NaN"/>
+      <mov name="gongji_fashe" dr="9" to="6" drTW="9" lp="0" twE="NaN"/>
+      <mov name="gongji_over" dr="11" to="6" drTW="11" lp="0" twE="NaN"/>
+    </animation>
+  </animations>
+  <TextureAtlas name="Yan_GTX_All_B" width="128" height="128">
+    <SubTexture name="yuanjian-Yan_GTX_All_A_xiao " width="54" height="47" cocos2d_pX="0" cocos2d_pY="0" x="60" y="49"/>
+    <SubTexture name="yuanjian-Yan_GTX_All_A_yan" width="58" height="47" cocos2d_pX="2" cocos2d_pY="0" x="0" y="49"/>
+    <SubTexture name="yuanjian-Yan_GTX_All_A_biyan" width="58" height="47" cocos2d_pX="0" cocos2d_pY="0" x="0" y="0"/>
+    <SubTexture name="yuanjian-Yan_GTX_All_A_banzheng" width="58" height="47" cocos2d_pX="0" cocos2d_pY="0" x="60" y="0"/>
+  </TextureAtlas>
+</skeleton>

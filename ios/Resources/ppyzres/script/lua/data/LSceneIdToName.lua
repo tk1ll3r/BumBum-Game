@@ -1,0 +1,95 @@
+-- region *.lua
+-- Date
+-- 此文件由[BabeLua]插件自动生成
+local tSceneIdToName = { }
+
+
+tSceneIdToName["SCENEID_ISLAND"] = "Map chính";
+tSceneIdToName["SCENEID_PVP"] = "PVP";
+tSceneIdToName["SCENEID_COPY"] = "Phụ bản";
+tSceneIdToName["SCENEID_PVE"] = "PVE";
+tSceneIdToName["SCENEID_TASK"] = "Nhiệm vụ";
+tSceneIdToName["SCENEID_SMITHY"] = "Lò rèn";
+tSceneIdToName["SCENEID_SKILL"] = "Bảng kỹ năng";
+tSceneIdToName["SCENEID_PLAYERINFO"] = "Bảng thông tin user";
+tSceneIdToName["SCENEID_FRIENDFRAME"] = "Trang hảo hữu";
+tSceneIdToName["SCENEID_MAIL"] = "Thư";
+tSceneIdToName["SCENEID_LOGIN"] = "Giao diện đăng nhập";
+tSceneIdToName["SCENEID_EXERCISE"] = "Thí luyện";
+tSceneIdToName["SCENEID_MALL"] = "Tạp hóa";
+tSceneIdToName["SCENEID_ROULETTE"] = "Rút thăm";
+tSceneIdToName["SCENEID_RECHARGE"] = "Nạp tiền";
+tSceneIdToName["SCENEID_DOWNLOAD"] = "Tải về";
+tSceneIdToName["SCENEID_TEST"] = "Test";
+tSceneIdToName["SCENEID_PVE_GAMEFRONT"] = "Chiến đấu PvE";
+tSceneIdToName["SCENEID_PVP_GAMEFRONT"] = "Chiến đấu PvP";
+tSceneIdToName["SCENEID_PVE_ECS"] = "Phụ bản tinh anh";
+tSceneIdToName["SCENETAG_PLAYERITEM"] = "Túi đồ";
+tSceneIdToName["SCENEID_SMITHY_REFINE"] = "铁匠铺/炼化";
+tSceneIdToName["SCENEID_PLAYERINFO_DRESS"] = "Nhân vật / Thời trang";
+tSceneIdToName["SCENEID_PLAYERINFO_MEDAL"] = "Nhân vật / Huy chương";
+tSceneIdToName["SCENEID_PET"] = "Pet / Nhận nuôi";
+tSceneIdToName["SCENEID_PET_INFO"] = "Pet / Xuất chiến";
+tSceneIdToName["SCENEID_PET_UPDATE"] = "Pet / Tăng cấp";
+tSceneIdToName["SCENEID_PET_ADVANCED"] = "Pet / Tăng ★";
+tSceneIdToName["SCENEID_RANKINGS"] = "Xếp hạng";
+tSceneIdToName["SCENEID_PKBOSS"] = "挑战BOSS";
+tSceneIdToName["SCENEID_MYGOTOSTRENGTHEN"] = "Tăng cấp";
+tSceneIdToName["SCENEID_THEMIDASTOUCH"] = "Dùng Kim Cương đổi Vàng";
+tSceneIdToName["SCENEID_PLAYERINFO_WING"] = "Nhân vật -> Cánh";
+tSceneIdToName["SCENEID_SMITHY_BREAK"] = "Lò rèn -> Đột phá";
+tSceneIdToName["SCENEID_SMITHY_INSET"] = "Lò rèn -> Khảm";
+tSceneIdToName["SCENEID_BUYPOWER"] = "Mua hoạt lực";
+tSceneIdToName["SCENEID_SIGNIN"] = "Ký tên";
+tSceneIdToName["SCENEID_PVP_ROOM"] = "Phòng PVP";
+tSceneIdToName["SCENEID_PVP_LOADING"] = "Tải giao diện PVP";
+tSceneIdToName["SCENEID_SELECT_BDY"] = "Chọn ngoại trang";
+tSceneIdToName["SCENEID_FINDTREASURE"] = "Pet / Tầm bảo";
+tSceneIdToName["SCENEID_FRIENDONLINE"] = "Hảo hữu / Người chơi online";
+tSceneIdToName["SCENEID_PLAYERINFONEW"] = "Thông tin người chơi (Phiên bản mới)";
+tSceneIdToName["SCENEID_ACTIVITY"] = "Hoạt động";
+tSceneIdToName["SCENETAG_CREATEACTOR"] = "Tạo nhân vật";
+tSceneIdToName["SCENEID_CHOOSEACCOUNT"] = "Đăng ký và chọn tài khoản";
+tSceneIdToName["SECETAG_SELECTACTOR"] = "Chọn nhân vật";
+tSceneIdToName["SCENEID_TASKB"] = "Nhiệm vụ ngày";
+tSceneIdToName["SCENEID_BUYDRESS"] = "Mua ngoại trang";
+tSceneIdToName["SCENEID_NOTICE"] = "Thông báo";
+tSceneIdToName["SCENEID_DRGIFTS"] = "Quà đăng nhập";
+tSceneIdToName["SCENEID_SJGIFTS"] = "Quà tăng cấp";
+tSceneIdToName["SCENEID_SUPPLY"] = "Ăn đùi gà";
+tSceneIdToName["SCENEID_CONVERT"] = "Đổi";
+tSceneIdToName["SCENEID_RESETEXERCD"] = "Thiết lập lại thời gian chờ";
+tSceneIdToName["SCENEID_PLAYERUPGRADE"] = "User tăng Lv";
+tSceneIdToName["SCENEID_BUYPVPTIME"] = "Số lần mua PVP";
+tSceneIdToName["SCENEID_EVENTREWARDS"] = "Thưởng sự kiện:";
+tSceneIdToName["SCENEID_SPLASH"] = "Kết nối máy chủ";
+tSceneIdToName["SCENEID_CHATMSG"] = "Thông tin chat";
+tSceneIdToName["SCENEID_INVITATIONMSG"] = "Thông tin mời";
+tSceneIdToName["SCENEID_INVITATIO"] = "Giao diện mời";
+tSceneIdToName["SCENEID_CHATNOMAL"] = "Chat thường";
+tSceneIdToName["SCENEID_CHATROOM"] = "Phòng chat";
+tSceneIdToName["SCENEID_ROOMMSG"] = "Thông tin phòng";
+tSceneIdToName["SCENEID_FIRSTRECHARGE"] = "Nạp lần đầu";
+tSceneIdToName["SCENEID_RESETLOGIN"] = "Lần đăng nhập";
+tSceneIdToName["SCENEID_BOSSMAP_CREATETEAM"] = "Tạo đội ngũ phó bản";
+tSceneIdToName["SCENEID_PARTYENTER"] = "Vào tổ đội";
+tSceneIdToName["SCENEID_PVEGAMESCENE"] = "Map chiến đấu PVE";
+tSceneIdToName["SCENEID_BOSSMAPROOM"] = "Phòng phó bản";
+tSceneIdToName["SCENEID_MERGE"] = "Hợp thành, được giao diện";
+tSceneIdToName["SCENEID_ARTIFACT"] = "Thần khí";
+tSceneIdToName["SCENEID_PRETEND"] = "外装";
+tSceneIdToName["SCENEID_DRESSUPDATE"] = "外装升级";
+tSceneIdToName["SCENEID_PVPGAMESCENE"] = "Map chiến đấu PVP";
+tSceneIdToName["SCENEID_PVEMAPITEM"] = "Giao diện đạo cụ Map PVP";
+tSceneIdToName["SCENEID_WBATTILELOADING"] = "Giao diện tải chiến đấu PVP";
+tSceneIdToName["SCENEID_GVEBATTLELOADING"] = "Giao diện tải chiến đấu phó bản";
+tSceneIdToName["SCENEID_PVEWBOSSBATTILELOADING"] = "Giao diện tải chiến đấu PVE";
+tSceneIdToName["SCENEID_HERODRESS"] = "Giao diện thời trang hero";
+tSceneIdToName["SCENEID_PVEBOSSSETTLEMENT"] = "Giao diện Clear Boss PVE";
+tSceneIdToName["SCENEID_BOSSSETTLEMENT"] = "Giao diện Clear Boss";
+tSceneIdToName["SCENEID_SETTLEMENT"] = "Giao diện Clear PVP";
+tSceneIdToName["SCENEID_BOSSREWARD"] = "Giao diện rút thăm bảo rương";
+tSceneIdToName["SCENEID_GUILD_SELECTHERO"] = "Giao diện điều chỉnh trận hình Guild";
+
+return tSceneIdToName
+-- endregion

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "errors": [],
+  "checks": {
+    "apk_entries": 8415,
+    "apk_bytes": 190024832,
+    "lua_files": 542,
+    "java_files": 2625,
+    "assets": 7536,
+    "ccbi": 1038,
+    "ccbi_magic_ok": 1038,
+    "native_libraries": 2,
+    "character_xml_bundles": 37,
+    "hero_xml_bundles": 383,
+    "pet_xml_bundles": 9
+  }
+}

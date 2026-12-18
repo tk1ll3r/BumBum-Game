@@ -1,0 +1,57 @@
+{
+  "apk_entries": 8415,
+  "asset_entries": 7536,
+  "java_sources": 2625,
+  "lua_modules": 542,
+  "ccbi": 1038,
+  "ccbi_magic_ok": 1038,
+  "ccbi_refs": 11165,
+  "ccbi_resolved": 11115,
+  "ccbi_unique_unresolved": [
+    "(1).png",
+    "(2).png",
+    "(3).png",
+    "(4).png",
+    "Capple_body.png",
+    "Capple_lshou.png",
+    "Capple_tou.png",
+    "Capple_wshou.png",
+    "Capple_yan1.png",
+    "Capple_yan2.png",
+    "Capple_ye.png",
+    "Capple_zui.png",
+    "cankaotu/C4_g004.png",
+    "cankaotu/Wai_AL_All_B.png",
+    "cyxiang_03.png",
+    "cyxiang_04.png",
+    "plist/huodong/capple_xm.plist",
+    "plist/huodong/vivo_juese.plist",
+    "texture/daodan1.png",
+    "texture/g020a.png",
+    "texture/kulo1_zi.png",
+    "texture/kulou_zi.png",
+    "texture/paodan.png",
+    "vivo_shen.png",
+    "vivo_shoushang.png",
+    "vivo_shouxia.png",
+    "vivo_tou.png",
+    "vivo_yan01.png",
+    "vivo_yan02.png",
+    "vivo_yingzi.png"
+  ],
+  "logical_bundles": {
+    "character": {
+      "count": 37,
+      "complete": 37
+    },
+    "hero": {
+      "count": 413,
+      "complete": 188
+    },
+    "pet": {
+      "count": 9,
+      "complete": 9
+    }
+  },
+  "native_libraries": 2
+}
