@@ -114,6 +114,12 @@ if(APPLE)
         target_include_directories(BumChiu PRIVATE
             ${COCOS2DX_ROOT}/cocos
             ${COCOS2DX_ROOT}/external
+            # The Lua binding target keeps these directory-level include paths
+            # private.  The app includes CCLuaEngine.h directly, so expose the
+            # same LuaJIT headers to the application target as well.
+            ${COCOS2DX_ROOT}/external/lua
+            ${COCOS2DX_ROOT}/external/lua/luajit/include
+            ${COCOS2DX_ROOT}/external/lua/tolua
         )
     endif()
     target_link_libraries(BumChiu PRIVATE BumChiuCore
