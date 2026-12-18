@@ -34,7 +34,9 @@ jobs:
 
   ios-build:
     name: BumBum-Game iOS arm64
-    runs-on: macos-14
+    # macOS 14 is retired on GitHub-hosted runners. The Intel macOS 15 image
+    # still provides Xcode and can cross-compile the app for iPhone arm64.
+    runs-on: macos-15-intel
     needs: core-validation
     steps:
       - name: Checkout
@@ -43,7 +45,7 @@ jobs:
       - name: Select Xcode
         uses: maxim-lobanov/setup-xcode@v1
         with:
-          xcode-version: '15.4'
+          xcode-version: '16.4'
 
       - name: Setup Python
         uses: actions/setup-python@v5
