@@ -5,11 +5,6 @@
 #include "platform/ios/CCGLViewImpl-ios.h"
 #include "scripting/lua-bindings/manual/CCLuaEngine.h"
 
-// The Android binary exposes this generated native binding, while the iOS
-// port does not have its implementation yet.  A Darwin weak import lets the
-// MVP start without forcing an unresolved linker symbol and still invokes the
-// binding automatically when an iOS implementation is added.
-extern "C" void tolua_dndInit() __attribute__((weak_import));
 #endif
 
 namespace bumchiu {
@@ -24,7 +19,9 @@ void bootstrapCocos2d() {
     director->setAnimationInterval(1.0 / 60.0);
     auto* luaEngine = cocos2d::LuaEngine::getInstance();
     cocos2d::ScriptEngineManager::getInstance()->setScriptEngine(luaEngine);
-    if (tolua_dndInit) tolua_dndInit();
+    // The Android binary has a generated tolua_dndInit binding. Its iOS
+    // implementation is intentionally deferred until the native gameplay
+    // bindings are ported, so the standard Cocos/Lua modules remain usable.
 #endif
 }
 
