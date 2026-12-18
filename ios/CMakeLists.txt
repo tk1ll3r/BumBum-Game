@@ -39,6 +39,15 @@ if(APPLE)
         set(BUILD_JS_LIBS OFF CACHE BOOL "Build Cocos2d-x JavaScript bindings" FORCE)
         set(BUILD_TESTS OFF CACHE BOOL "Skip Cocos2d-x test targets" FORCE)
         set(CMAKE_MODULE_PATH "${COCOS2DX_ROOT}/cmake/Modules" ${CMAKE_MODULE_PATH})
+        if(IOS)
+            # The 3.17 audio CMake list forces its iOS .m files to LANGUAGE C.
+            # Patch that temporary checkout before it is added to this build.
+            set(COCOS_AUDIO_CMAKE "${COCOS2DX_ROOT}/cocos/audio/CMakeLists.txt")
+            file(READ "${COCOS_AUDIO_CMAKE}" COCOS_AUDIO_CMAKE_TEXT)
+            string(REPLACE "PROPERTIES LANGUAGE C" "PROPERTIES LANGUAGE OBJC"
+                COCOS_AUDIO_CMAKE_TEXT "${COCOS_AUDIO_CMAKE_TEXT}")
+            file(WRITE "${COCOS_AUDIO_CMAKE}" "${COCOS_AUDIO_CMAKE_TEXT}")
+        endif()
         include("${COCOS2DX_ROOT}/cmake/Modules/CocosBuildSet.cmake")
         add_subdirectory("${COCOS2DX_ROOT}/cocos" "${ENGINE_BINARY_PATH}/cocos/core")
         if(IOS)
