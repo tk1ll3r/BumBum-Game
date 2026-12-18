@@ -5,7 +5,11 @@
 #include "platform/ios/CCGLViewImpl-ios.h"
 #include "scripting/lua-bindings/manual/CCLuaEngine.h"
 
-extern "C" void tolua_dndInit() __attribute__((weak));
+// The Android binary exposes this generated native binding, while the iOS
+// port does not have its implementation yet.  A Darwin weak import lets the
+// MVP start without forcing an unresolved linker symbol and still invokes the
+// binding automatically when an iOS implementation is added.
+extern "C" void tolua_dndInit() __attribute__((weak_import));
 #endif
 
 namespace bumchiu {
