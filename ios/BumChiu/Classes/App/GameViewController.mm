@@ -19,7 +19,7 @@
 - (void)viewDidLoad {
     [super viewDidLoad];
     self.view.backgroundColor = [UIColor blackColor];
-    bumchiu::bootstrapCocos2d();
+    bumchiu::bootstrapCocos2d((__bridge void*)self.view);
 
     auto platform = bumchiu::makeIOSPlatformBridge();
     _runtime = std::make_shared<bumchiu::GameRuntime>(platform);
